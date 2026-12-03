@@ -337,6 +337,7 @@ select{border-radius:0;border:0;border-bottom:1px solid var(--muted);background:
 .langbtn{position:absolute;top:0;inset-inline-end:0;padding:6px 12px;border:1px solid var(--card-line);border-radius:999px;background:var(--card);color:var(--fg);font:600 .8rem var(--display),var(--body);cursor:pointer}
 .langbtn{display:inline-flex;align-items:center;gap:7px;direction:ltr}.langbtn .lf{height:13px;width:auto;border-radius:2px;display:block;box-shadow:0 0 0 1px rgba(255,255,255,.25)}
 @media (max-width:560px){.langbtn{position:static;align-self:flex-end;margin-bottom:-6px}}
+.how.about{margin-top:-6px}.how.about summary{padding:5px 13px;font-size:.84rem;color:var(--muted)}
 .langbtn:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
 html.en body{direction:ltr}
 html.en .ends{direction:rtl}
@@ -357,6 +358,12 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
     <p>הקריטריון זהה לשני הצדדים: ידוען מוכר שתועדו לו מעשה או התבטאות פומביים. לא נעשה ניסיון להשוות את המספרים בין הצדדים, ומי ששתק אינו מופיע.</p>
     <p>חתימה על מכתב Artists4Ceasefire דורגה בדרגה הנמוכה, כי המכתב קורא גם לשחרור החטופים ומגנה הרג אזרחים משני הצדדים. מי שחתום על מכתבים משני הצדדים מוצג עם שני עיגולים.</p>
     <p>הנתונים והמקורות המלאים נמצאים ב<a href="https://claude.ai/artifact/YXf1hsSDpu5HgixPEaMGKN">מסמך הרשימה</a>. נכון ל-20 בנובמבר 2026.</p>
+      </div>
+    </details>
+    <details class="how about">
+      <summary>אודות</summary>
+      <div class="how-body">
+    <p>אתר זה הוקם כדי לעשות סדר ולעזור לכולנו להבין מי עומד לצידנו ומה מקדמים האנשים שאנחנו מעריכים. לי אישית קשה להמשיך להעריך ולתמוך, גם כלכלית, במי שמשתמש בבמה שלו כדי לפגוע בשמנו ובמעמדנו כיהודים בעולם, או כדי להפיץ טענות שכבר הופרכו. המטרה היא לתת לכל אחד מאיתנו את המידע הדרוש כדי להחליט בעצמו במי הוא רוצה לתמוך.</p>
       </div>
     </details>
     <p class="hint" id="scan">הרשימה מתעדכנת בסריקת חדשות שבועית.</p>
@@ -1577,7 +1584,9 @@ X (טוויטר)|X (Twitter)
 אסרה כניסה על # מתנחלים קיצוניים (פברואר #)|Banned # extremist settlers from entry (February #)
 הקפיאה נכסים של # מתנחלים (יולי #)|Froze the assets of # settlers (July #)
 אסרה כניסה על מתנחלים קיצוניים (פברואר #)|Banned extremist settlers from entry (February #)
-הפנתה את המצב בפלסטין לבית הדין הפלילי הבינלאומי|Referred the situation in Palestine to the International Criminal Court`;
+הפנתה את המצב בפלסטין לבית הדין הפלילי הבינלאומי|Referred the situation in Palestine to the International Criminal Court
+אודות|About
+אתר זה הוקם כדי לעשות סדר ולעזור לכולנו להבין מי עומד לצידנו ומה מקדמים האנשים שאנחנו מעריכים. לי אישית קשה להמשיך להעריך ולתמוך, גם כלכלית, במי שמשתמש בבמה שלו כדי לפגוע בשמנו ובמעמדנו כיהודים בעולם, או כדי להפיץ טענות שכבר הופרכו. המטרה היא לתת לכל אחד מאיתנו את המידע הדרוש כדי להחליט בעצמו במי הוא רוצה לתמוך.|This site was created to sort things out and help all of us understand who stands with us and what the people we admire are promoting. Personally, I find it hard to keep admiring and supporting, financially too, those who use their platform to harm our name and our standing as Jews in the world, or to spread claims that have already been debunked. The goal is to give each of us the information needed to decide for ourselves whom we want to support.`;
 const WS_T=(()=>{
   if(WS_LANG!=='en')return s=>s;
   const D={};WS_DICT.split('\n').forEach(l=>{const i=l.indexOf('|');if(i>0)D[l.slice(0,i)]=l.slice(i+1)});
