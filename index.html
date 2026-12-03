@@ -512,6 +512,7 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
         <button type="button" data-v="n" aria-pressed="false">נגד ישראל</button>
         <button type="button" data-v="f" aria-pressed="false">בעד ישראל</button>
         <button type="button" data-v="m" aria-pressed="false">מעורב</button>
+        <button type="button" data-v="san" aria-pressed="false">סנקציות ואמברגו</button>
       </div>
     </div>
     <ul class="list" id="clist"></ul>
@@ -1604,7 +1605,8 @@ X (טוויטר)|X (Twitter)
 ציר זמן|Timeline
 עוצמה ושתיקה|Depth and silence
 השפעה|Influence
-רשתות|Networks`;
+רשתות|Networks
+סנקציות ואמברגו|Sanctions and embargoes`;
 const WS_NAMES=new Map(WS_LANG==='he'?`Aaron Sorkin|אהרון סורקין
 Aasif Mandvi|אסיף מנדווי
 Abbi Jacobson|אבי ג'ייקובסון
@@ -5423,7 +5425,7 @@ $('ftoggle').addEventListener('click',()=>{
 });
 $('langbtn').innerHTML=WS_LANG==='en'?'<svg class="lf" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#fff"/><rect y="4" width="60" height="5" fill="#0038b8"/><rect y="31" width="60" height="5" fill="#0038b8"/><path d="M30 12.5l6.5 11.25h-13zM30 27.5l-6.5-11.25h13z" fill="none" stroke="#0038b8" stroke-width="1.6"/></svg><span>עב</span>':'<svg class="lf" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span>';
 // site version and database date: bump WS_VER on every site update, WS_DB when the data changes
-const WS_VER='3.8', WS_DB='2026-12';
+const WS_VER='3.9', WS_DB='2026-12';
 {const [y,m]=WS_DB.split('-').map(Number);const d=new Date(y,m-1,1).toLocaleDateString(WS_LANG==='en'?'en':'he',{month:'long',year:'numeric'});
  $('ver').textContent=WS_LANG==='en'?`Version ${WS_VER} · Database updated: ${d}`:`גרסה ${WS_VER} · המאגר עודכן: ${d}`;}
 // insights sub-navigation: one section at a time
@@ -5778,7 +5780,8 @@ function renderCountries(){
     $('clegend').innerHTML=[['var(--pal)','אמברגו, ניתוק, סנקציות'],['color-mix(in srgb,var(--pal) 68%,#0c1437)','הכרה, האג, הגבלות נשק וסחר'],['color-mix(in srgb,var(--pal) 36%,#0c1437)','הצבעה בעד הפסקת אש'],['var(--mix)','מעורב'],['color-mix(in srgb,var(--isr) 36%,#0c1437)','הצבעה נגד או הימנעות'],['color-mix(in srgb,var(--isr) 68%,#0c1437)','התנגדות לתביעה'],['var(--isr)','נשק או שגרירות בירושלים'],['#fff','ישראל']].map(([c,l])=>`<span><i style="background:${c}"></i>${l}</span>`).join('');
   }
   const base=o=>o.m.length===1&&o.n===1&&!o.f;
-  const shown=all.filter(o=>!base(o)&&(cFilter==='all'||cside(o)===cFilter)).sort((a,b)=>(a.f-a.n)-(b.f-b.n)||b.m.length-a.m.length);
+  const SAN=/סנקצי|אמברגו|אסרה|עצרה|השעתה|הקפיאה|סגרה את נמליה|משכה השקעות|הגבלות על סחר|להגביל סחר|איסור יבוא|הפסיקה לאשר|נעילה כפולה/;
+  const shown=(cFilter==='san'?all.map(o=>({...o,m:o.m.filter(([s,t])=>s==='n'&&SAN.test(t))})).filter(o=>o.m.length):all.filter(o=>!base(o)&&(cFilter==='all'||cside(o)===cFilter))).sort((a,b)=>(a.f-a.n)-(b.f-b.n)||b.m.length-a.m.length);
   $('clist').innerHTML=shown.map(ccard).join('');
   $('cnote').textContent=`ברשימה מוצגות רק מדינות שנקטו צעד מעבר להצבעה. עוד ${all.filter(base).length} מדינות רק הצביעו בעד הפסקת אש בדצמבר 2023, והן צבועות במפה באדום בהיר.`;
 }
