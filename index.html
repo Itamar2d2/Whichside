@@ -344,6 +344,10 @@ select{border-radius:0;border:0;border-bottom:1px solid var(--muted);background:
 .subnav button{padding:8px 14px;border:1px solid var(--card-line);border-radius:999px;background:transparent;color:var(--muted);font:500 .9rem var(--body);cursor:pointer}
 .subnav button[aria-pressed="true"]{background:var(--card);color:var(--fg);border-color:var(--fg);font-weight:700}
 .subnav button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+.howrow{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;width:100%}
+.howrow .how{max-width:62ch;margin:0}
+.howrow .how[open]{flex-basis:100%;order:2;margin-inline:auto}
+.howrow .how.about summary{padding:8px 16px;font-size:inherit;color:var(--fg)}
 .langbtn:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
 html.en body{direction:ltr}
 html.en .ends{direction:rtl}
@@ -356,8 +360,9 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
     <button type="button" class="langbtn" id="langbtn" aria-label="Switch language">EN</button>
     <h1 class="brand" dir="ltr" lang="en"><span class="bw">which</span><span class="bs2">side</span></h1>
     <p class="deck">המאגר המקיף שעושה סדר בנושא ומגלה עם הוכחות מי בעדנו ומי לא</p>
+    <div class="howrow">
     <details class="how">
-      <summary>איך קוראים את זה</summary>
+      <summary>הסבר - כדאי לקרוא</summary>
       <div class="how-body">
     <p>מי התבטא או פעל בפומבי בעד הצד הפלסטיני, ומי בעד ישראל. כל שורה היא אדם או הרכב אחד, והעיגול מסמן את המעשה החזק ביותר שתועד לו: ככל שהוא רחוק יותר מהמרכז, המעשה חזק יותר.</p>
     <p><strong>איך לקרוא את הסקאלה.</strong> הדירוג משקף את המעשה הפומבי החזק ביותר שתועד לכל אדם, ולא את דעותיו. שלוש דרגות לכל צד: בצד הפלסטיני הפסקת אש וסיוע, תמיכה מוצהרת, וחרם או משט. בצד הישראלי גינוי חד-פעמי, חתימה על מכתב או הצהרת תמיכה, ופעילות מתמשכת.</p>
@@ -367,11 +372,12 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
       </div>
     </details>
     <details class="how about">
-      <summary>אודות</summary>
+      <summary>אבל למה?</summary>
       <div class="how-body">
     <p>אתר זה הוקם כדי לעשות סדר ולעזור לכולנו להבין מי עומד לצידנו ומה מקדמים האנשים שאנחנו מעריכים. לי אישית קשה להמשיך להעריך ולתמוך, גם כלכלית, במי שמשתמש בבמה שלו כדי לפגוע בשמנו ובמעמדנו כיהודים בעולם, או כדי להפיץ טענות שכבר הופרכו. המטרה היא לתת לכל אחד מאיתנו את המידע הדרוש כדי להחליט בעצמו במי הוא רוצה לתמוך.</p>
       </div>
     </details>
+    </div>
     <p class="hint" id="scan">הרשימה מתעדכנת בסריקת חדשות שבועית.</p>
   </header>
 
@@ -1347,7 +1353,7 @@ Free Palestine מעל הבמה בגלסטונברי #|Free Palestine from the st
 הושעה מ-Twitch אחרי שאמר שהפלסטינים באים מ"תרבות נחותה" (אוקטובר #)|Suspended from Twitch after saying Palestinians come from an "inferior culture" (October #)
 חתימה על מכתב היוצרים היהודים המגנה את נאום האוסקר של ג׳ונתן גלייזר (מרץ #)|Signed the Jewish creatives' letter denouncing Jonathan Glazer's Oscars speech (March #)
 המאגר המקיף שעושה סדר בנושא ומגלה עם הוכחות מי בעדנו ומי לא|The comprehensive database that sorts it all out and reveals, with proof, who is with us and who is not
-איך קוראים את זה|How to read this
+הסבר - כדאי לקרוא|Explanation - worth reading
 מי התבטא או פעל בפומבי בעד הצד הפלסטיני, ומי בעד ישראל. כל שורה היא אדם או הרכב אחד, והעיגול מסמן את המעשה החזק ביותר שתועד לו: ככל שהוא רחוק יותר מהמרכז, המעשה חזק יותר.|Who has spoken or acted publicly for the Palestinian side, and who for Israel. Each row is one person or group, and the dot marks the strongest act documented for them: the further from the center, the stronger the act.
 איך לקרוא את הסקאלה.|How to read the scale.
 הדירוג משקף את המעשה הפומבי החזק ביותר שתועד לכל אדם, ולא את דעותיו. שלוש דרגות לכל צד: בצד הפלסטיני הפסקת אש וסיוע, תמיכה מוצהרת, וחרם או משט. בצד הישראלי גינוי חד-פעמי, חתימה על מכתב או הצהרת תמיכה, ופעילות מתמשכת.|The ranking reflects the strongest public act documented for each person, not their opinions. Three levels per side: on the Palestinian side, ceasefire and aid, declared support, and boycott or flotilla. On the Israeli side, a one-off condemnation, signing a letter or statement of support, and sustained activity.
@@ -1599,7 +1605,7 @@ X (טוויטר)|X (Twitter)
 הקפיאה נכסים של # מתנחלים (יולי #)|Froze the assets of # settlers (July #)
 אסרה כניסה על מתנחלים קיצוניים (פברואר #)|Banned extremist settlers from entry (February #)
 הפנתה את המצב בפלסטין לבית הדין הפלילי הבינלאומי|Referred the situation in Palestine to the International Criminal Court
-אודות|About
+אבל למה?|But why?
 אתר זה הוקם כדי לעשות סדר ולעזור לכולנו להבין מי עומד לצידנו ומה מקדמים האנשים שאנחנו מעריכים. לי אישית קשה להמשיך להעריך ולתמוך, גם כלכלית, במי שמשתמש בבמה שלו כדי לפגוע בשמנו ובמעמדנו כיהודים בעולם, או כדי להפיץ טענות שכבר הופרכו. המטרה היא לתת לכל אחד מאיתנו את המידע הדרוש כדי להחליט בעצמו במי הוא רוצה לתמוך.|This site was created to sort things out and help all of us understand who stands with us and what the people we admire are promoting. Personally, I find it hard to keep admiring and supporting, financially too, those who use their platform to harm our name and our standing as Jews in the world, or to spread claims that have already been debunked. The goal is to give each of us the information needed to decide for ourselves whom we want to support.
 שיאים|Highlights
 ציר זמן|Timeline
@@ -5425,7 +5431,7 @@ $('ftoggle').addEventListener('click',()=>{
 });
 $('langbtn').innerHTML=WS_LANG==='en'?'<svg class="lf" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#fff"/><rect y="4" width="60" height="5" fill="#0038b8"/><rect y="31" width="60" height="5" fill="#0038b8"/><path d="M30 12.5l6.5 11.25h-13zM30 27.5l-6.5-11.25h13z" fill="none" stroke="#0038b8" stroke-width="1.6"/></svg><span>עב</span>':'<svg class="lf" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span>';
 // site version and database date: bump WS_VER on every site update, WS_DB when the data changes
-const WS_VER='4.0', WS_DB='2026-12';
+const WS_VER='4.1', WS_DB='2026-12';
 {const [y,m]=WS_DB.split('-').map(Number);const d=new Date(y,m-1,1).toLocaleDateString(WS_LANG==='en'?'en':'he',{month:'long',year:'numeric'});
  $('ver').textContent=WS_LANG==='en'?`Version ${WS_VER} · Database updated: ${d}`:`גרסה ${WS_VER} · המאגר עודכן: ${d}`;}
 // insights sub-navigation: one section at a time
