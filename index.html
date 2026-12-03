@@ -1665,7 +1665,9 @@ X (טוויטר)|X (Twitter)
 חתימה על מכתב הסופרים והיוצרים נגד החרם על סופרים ומוסדות ספרות ישראליים (אוקטובר #)|Signed the writers' and creatives' letter against the boycott of Israeli authors and literary institutions (October #)
 מכתב הסופרים נגד החרם (אוקטובר #)|Writers' letter against the boycott (October #)
 מכתב London Review of Books (אוקטובר #)|London Review of Books letter (October #)
-מכתב Writers for Gaza (מאי #)|Writers for Gaza letter (May #)`;
+מכתב Writers for Gaza (מאי #)|Writers for Gaza letter (May #)
+גוף השידור הציבורי החרים את אירוויזיון # בגלל השתתפות ישראל (מאי #)|The public broadcaster boycotted Eurovision # over Israel's participation (May #)
+חרם תרבות וספורט|Cultural and sports boycott`;
 const WS_NAMES=new Map(WS_LANG==='he'?`Aaron Sorkin|אהרון סורקין
 Aasif Mandvi|אסיף מנדווי
 Abbi Jacobson|אבי ג'ייקובסון
@@ -6549,7 +6551,7 @@ $('ftoggle').addEventListener('click',()=>{
 });
 $('langbtn').innerHTML=WS_LANG==='en'?'<svg class="lf" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#fff"/><rect y="4" width="60" height="5" fill="#0038b8"/><rect y="31" width="60" height="5" fill="#0038b8"/><path d="M30 12.5l6.5 11.25h-13zM30 27.5l-6.5-11.25h13z" fill="none" stroke="#0038b8" stroke-width="1.6"/></svg><span>עב</span>':'<svg class="lf" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span>';
 // site version and database date: bump WS_VER on every site update, WS_DB when the data changes
-const WS_VER='5.2', WS_DB='2026-12';
+const WS_VER='5.3', WS_DB='2026-12';
 {const [y,m]=WS_DB.split('-').map(Number);const d=new Date(y,m-1,1).toLocaleDateString(WS_LANG==='en'?'en':'he',{month:'long',year:'numeric'});
  $('ver').textContent=WS_LANG==='en'?`Version ${WS_VER} · Database updated: ${d}`:`גרסה ${WS_VER} · המאגר עודכן: ${d}`;}
 // update notice for returning visitors: raise id and rewrite the text only on a meaningful update
@@ -6895,6 +6897,7 @@ cadd('FR','n',2,'אסרה כניסה על 28 מתנחלים קיצוניים (פ
 cadd('JP','n',2,'הקפיאה נכסים של 4 מתנחלים (יולי 2024)');
 cadd('NZ','n',2,'אסרה כניסה על מתנחלים קיצוניים (פברואר 2024)');
 cadd('ZA BD BO KM DJ CL MX','n',2,'הפנתה את המצב בפלסטין לבית הדין הפלילי הבינלאומי');
+cadd('ES NL IE IS SI','n',2,'גוף השידור הציבורי החרים את אירוויזיון 2026 בגלל השתתפות ישראל (מאי 2026)');
 cadd('IR','n',3,'עימות צבאי ישיר עם ישראל (2024, 2025)');
 cadd('AT CZ FR DE GT HU IT PY US GB','f',2,'התנגדה פומבית לתביעת רצח העם בהאג');
 cadd('DE','f',3,'ספקית הנשק השנייה בגודלה לישראל; הגבילה חלק מהיצוא בין אוגוסט לנובמבר 2025');
@@ -6919,7 +6922,7 @@ function renderCountries(){
     $('clegend').innerHTML=[['var(--pal)','אמברגו, ניתוק, סנקציות'],['color-mix(in srgb,var(--pal) 68%,#0c1437)','הכרה, האג, הגבלות נשק וסחר'],['color-mix(in srgb,var(--pal) 36%,#0c1437)','הצבעה בעד הפסקת אש'],['var(--mix)','מעורב'],['color-mix(in srgb,var(--isr) 36%,#0c1437)','הצבעה נגד או הימנעות'],['color-mix(in srgb,var(--isr) 68%,#0c1437)','התנגדות לתביעה'],['var(--isr)','נשק או שגרירות בירושלים'],['#fff','ישראל']].map(([c,l])=>`<span><i style="background:${c}"></i>${l}</span>`).join('');
   }
   const base=o=>o.m.length===1&&o.n===1&&!o.f;
-  const SAN=/סנקצי|אמברגו|אסרה|עצרה|השעתה|הקפיאה|סגרה את נמליה|משכה השקעות|הגבלות על סחר|להגביל סחר|איסור יבוא|הפסיקה לאשר|נעילה כפולה/;
+  const SAN=/אירוויזיון|סנקצי|אמברגו|אסרה|עצרה|השעתה|הקפיאה|סגרה את נמליה|משכה השקעות|הגבלות על סחר|להגביל סחר|איסור יבוא|הפסיקה לאשר|נעילה כפולה/;
   const shown=(cFilter==='san'?all.map(o=>({...o,m:o.m.filter(([s,t])=>s==='n'&&SAN.test(t))})).filter(o=>o.m.length):all.filter(o=>!base(o)&&(cFilter==='all'||cside(o)===cFilter))).sort((a,b)=>(a.f-a.n)-(b.f-b.n)||b.m.length-a.m.length);
   $('clist').innerHTML=shown.map(ccard).join('');
   $('cnote').textContent=`ברשימה מוצגות רק מדינות שנקטו צעד מעבר להצבעה. עוד ${all.filter(base).length} מדינות רק הצביעו בעד הפסקת אש בדצמבר 2023, והן צבועות במפה באדום בהיר.`;
@@ -6966,7 +6969,8 @@ const SCAT=[['אמברגו נשק והגבלות יצוא',/אמברגו|יצו�
 ['סנקציות על שרים ומתנחלים',/השרים בן גביר|מתנחלים/],
 ['הגבלות סחר והשקעות',/מוצרי התנחלויות|סחר עם ההתנחלויות|עצרה את הסחר|שיחות הסחר|יצוא פחם|משכה השקעות/],
 ['ניתוק והורדת יחסים',/ניתקה את היחסים|השעתה את היחסים|החזירה את השגריר/],
-['נמלים, מרחב אווירי וכניסה',/עגינת|נמליה|בעלי דרכון|לדרכוניה/]];
+['נמלים, מרחב אווירי וכניסה',/עגינת|נמליה|בעלי דרכון|לדרכוניה/],
+['חרם תרבות וספורט',/אירוויזיון/]];
 function renderSanctions(){
   const cats=SCAT.map(([t])=>({t,m:new Map(),plan:new Set()}));const any=new Set();
   for(const o of CM.values())for(const [s,x] of o.m){if(s!=='n')continue;const i=SCAT.findIndex(([,r])=>r.test(x));if(i<0)continue;
