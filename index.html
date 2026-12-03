@@ -338,6 +338,7 @@ select{border-radius:0;border:0;border-bottom:1px solid var(--muted);background:
 .langbtn{display:inline-flex;align-items:center;gap:7px;direction:ltr}.langbtn .lf{height:13px;width:auto;border-radius:2px;display:block;box-shadow:0 0 0 1px rgba(255,255,255,.25)}
 @media (max-width:560px){.langbtn{position:static;align-self:flex-end;margin-bottom:-6px}}
 .how.about{margin-top:-6px}.how.about summary{padding:5px 13px;font-size:.84rem;color:var(--muted)}
+.ver{margin-top:6px;font-size:.78rem;opacity:.75;font-variant-numeric:tabular-nums}
 .langbtn:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
 html.en body{direction:ltr}
 html.en .ends{direction:rtl}
@@ -505,7 +506,7 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
     <p class="hint" id="cnote"></p>
     <p class="hint">מדיניות משתנה עם חילופי ממשלות, ולכן לכל צעד מצוין תאריך. מקורות: ויקיפדיה (הכרה בפלסטין, התביעה בהאג, החלטת העצרת ES-10/22, התגובות הבינלאומיות), JINSA ו-Wikiwand לגבי אמברגו נשק, מפת הסנקציות של JPPI, ודיווחי חדשות על שגרירויות בירושלים. נכון לדצמבר 2026.</p>
   </div>
-  <footer class="credit">עוד פרוייקט מבית היוצר של איתמר ורעמסס</footer>
+  <footer class="credit">עוד פרוייקט מבית היוצר של איתמר ורעמסס<div class="ver" id="ver"></div></footer>
   <div id="tip" role="status" hidden></div>
 
 </div>
@@ -4014,6 +4015,10 @@ $('ftoggle').addEventListener('click',()=>{
   const open=$('filters').hidden;$('filters').hidden=!open;$('ftoggle').setAttribute('aria-expanded',open);
 });
 $('langbtn').innerHTML=WS_LANG==='en'?'<svg class="lf" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#fff"/><rect y="4" width="60" height="5" fill="#0038b8"/><rect y="31" width="60" height="5" fill="#0038b8"/><path d="M30 12.5l6.5 11.25h-13zM30 27.5l-6.5-11.25h13z" fill="none" stroke="#0038b8" stroke-width="1.6"/></svg><span>עב</span>':'<svg class="lf" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span>';
+// site version and database date: bump WS_VER on every site update, WS_DB when the data changes
+const WS_VER='3.5', WS_DB='2026-12';
+{const [y,m]=WS_DB.split('-').map(Number);const d=new Date(y,m-1,1).toLocaleDateString(WS_LANG==='en'?'en':'he',{month:'long',year:'numeric'});
+ $('ver').textContent=WS_LANG==='en'?`Version ${WS_VER} · Database updated: ${d}`:`גרסה ${WS_VER} · המאגר עודכן: ${d}`;}
 $('langbtn').addEventListener('click',()=>{
   const n=WS_LANG==='en'?'he':'en';try{localStorage.setItem('ws_lang',n)}catch(e){}
   if(/lang=/.test(location.search)||!/claude|anthropic/.test(location.hostname)){try{const u=new URL(location.href);u.searchParams.set('lang',n);location.replace(u.toString());return}catch(e){}}
