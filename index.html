@@ -371,7 +371,7 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
   </header>
 
   <nav class="tabs" aria-label="תצוגה">
-    <a href="#names" id="tab-list">רשימה</a>
+    <a href="#names" id="tab-list">כל השמות</a>
     <a href="#summary" id="tab-summary">סיכום</a>
     <a href="#biggest" id="tab-biggest">מדגמים</a>
     <a href="#insights" id="tab-insights">תובנות</a>
@@ -1344,7 +1344,7 @@ Free Palestine מעל הבמה בגלסטונברי #|Free Palestine from the st
 מסמך הרשימה|list document
 . נכון ל-# בנובמבר #|. As of November {0}, {1}
 הרשימה מתעדכנת בסריקת חדשות שבועית.|The list is updated by a weekly news scan.
-רשימה|List
+כל השמות|All names
 סיכום|Summary
 מדגמים|Samples
 תובנות|Insights
@@ -4016,7 +4016,7 @@ $('ftoggle').addEventListener('click',()=>{
 });
 $('langbtn').innerHTML=WS_LANG==='en'?'<svg class="lf" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#fff"/><rect y="4" width="60" height="5" fill="#0038b8"/><rect y="31" width="60" height="5" fill="#0038b8"/><path d="M30 12.5l6.5 11.25h-13zM30 27.5l-6.5-11.25h13z" fill="none" stroke="#0038b8" stroke-width="1.6"/></svg><span>עב</span>':'<svg class="lf" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span>';
 // site version and database date: bump WS_VER on every site update, WS_DB when the data changes
-const WS_VER='3.5', WS_DB='2026-12';
+const WS_VER='3.6', WS_DB='2026-12';
 {const [y,m]=WS_DB.split('-').map(Number);const d=new Date(y,m-1,1).toLocaleDateString(WS_LANG==='en'?'en':'he',{month:'long',year:'numeric'});
  $('ver').textContent=WS_LANG==='en'?`Version ${WS_VER} · Database updated: ${d}`:`גרסה ${WS_VER} · המאגר עודכן: ${d}`;}
 $('langbtn').addEventListener('click',()=>{
