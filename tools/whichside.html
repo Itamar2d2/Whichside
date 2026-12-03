@@ -387,7 +387,6 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
     <a href="#summary" id="tab-summary">סיכום</a>
     <a href="#biggest" id="tab-biggest">מדגמים</a>
     <a href="#insights" id="tab-insights">תובנות</a>
-    <a href="#countries" id="tab-countries">מדינות</a>
     <a href="#sanctions" id="tab-sanctions">סנקציות ואמברגו</a>
   </nav>
 
@@ -476,6 +475,7 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
       <button type="button" data-v="depth" aria-pressed="false">עוצמה ושתיקה</button>
       <button type="button" data-v="inf" aria-pressed="false">השפעה</button>
       <button type="button" data-v="nets" aria-pressed="false">רשתות</button>
+      <button type="button" data-v="cty" aria-pressed="false">מדינות</button>
     </div>
     <div class="ins-grid" id="ins-stats" data-sec="hi"></div>
     <section class="ins-card" data-sec="time">
@@ -507,14 +507,7 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
       <div id="ins-nets"></div>
     </section>
     <p class="hint" data-sec="hi">כל המספרים מחושבים מהמאגר עצמו ומתעדכנים איתו. אזור או תחום נכללים בדירוג רק אם יש בהם 20 שמות לפחות.</p>
-  </div>
-  <div class="view" id="view-sanctions" hidden>
-    <p class="lead">צעדי ענישה והגבלה שמדינות נקטו נגד ישראל מאז 7 באוקטובר 2023, מקובצים לפי סוג הצעד. צעדים שהוכרזו וטרם נכנסו לתוקף מסומנים "מתוכנן".</p>
-    <div class="ins-grid" id="san-stats"></div>
-    <div id="san-cards" class="san-cards"></div>
-    <p class="hint">המקור העיקרי: מפת הסנקציות של JPPI, בתוספת דיווחי חדשות. סנקציות האיחוד האירופי על מתנחלים התקבלו פה אחד ולכן לא שויכו למדינות בודדות. נכון לדצמבר 2026.</p>
-  </div>
-  <div class="view" id="view-countries" hidden>
+  <div id="view-countries" data-sec="cty" hidden>
     <p class="lead">עמדות רשמיות של מדינות מאז 7 באוקטובר 2023: הצבעות באו"ם, הכרה במדינה פלסטינית, התביעה בהאג, אמברגו נשק, סנקציות, הגבלות סחר, ניתוק יחסים ושגרירויות בירושלים. המדינות נספרות בנפרד ממאגר האנשים.</p>
     <div class="dist" id="cdist"></div>
     <div class="cmapwrap"><svg id="cmap" viewBox="0 0 800 410" role="img" aria-label="מפת העולם לפי עמדת כל מדינה"></svg></div>
@@ -532,6 +525,13 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
     <ul class="list" id="clist"></ul>
     <p class="hint" id="cnote"></p>
     <p class="hint">מדיניות משתנה עם חילופי ממשלות, ולכן לכל צעד מצוין תאריך. מקורות: ויקיפדיה (הכרה בפלסטין, התביעה בהאג, החלטת העצרת ES-10/22, התגובות הבינלאומיות), JINSA ו-Wikiwand לגבי אמברגו נשק, מפת הסנקציות של JPPI, ודיווחי חדשות על שגרירויות בירושלים. נכון לדצמבר 2026.</p>
+  </div>
+  </div>
+  <div class="view" id="view-sanctions" hidden>
+    <p class="lead">צעדי ענישה והגבלה שמדינות נקטו נגד ישראל מאז 7 באוקטובר 2023, מקובצים לפי סוג הצעד. צעדים שהוכרזו וטרם נכנסו לתוקף מסומנים "מתוכנן".</p>
+    <div class="ins-grid" id="san-stats"></div>
+    <div id="san-cards" class="san-cards"></div>
+    <p class="hint">המקור העיקרי: מפת הסנקציות של JPPI, בתוספת דיווחי חדשות. סנקציות האיחוד האירופי על מתנחלים התקבלו פה אחד ולכן לא שויכו למדינות בודדות. נכון לדצמבר 2026.</p>
   </div>
   <footer class="credit">עוד פרוייקט מבית היוצר של איתמר ורעמסס<div class="ver" id="ver"></div></footer>
   <div id="tip" role="status" hidden></div>
@@ -5453,11 +5453,11 @@ $('ftoggle').addEventListener('click',()=>{
 });
 $('langbtn').innerHTML=WS_LANG==='en'?'<svg class="lf" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#fff"/><rect y="4" width="60" height="5" fill="#0038b8"/><rect y="31" width="60" height="5" fill="#0038b8"/><path d="M30 12.5l6.5 11.25h-13zM30 27.5l-6.5-11.25h13z" fill="none" stroke="#0038b8" stroke-width="1.6"/></svg><span>עב</span>':'<svg class="lf" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span>';
 // site version and database date: bump WS_VER on every site update, WS_DB when the data changes
-const WS_VER='4.8', WS_DB='2026-12';
+const WS_VER='4.9', WS_DB='2026-12';
 {const [y,m]=WS_DB.split('-').map(Number);const d=new Date(y,m-1,1).toLocaleDateString(WS_LANG==='en'?'en':'he',{month:'long',year:'numeric'});
  $('ver').textContent=WS_LANG==='en'?`Version ${WS_VER} · Database updated: ${d}`:`גרסה ${WS_VER} · המאגר עודכן: ${d}`;}
 // update notice for returning visitors: raise id and rewrite the text only on a meaningful update
-const WS_NEWS={id:2,he:'הלשונית סנקציות נקראת מעכשיו סנקציות ואמברגו.',en:'The Sanctions tab is now called Sanctions and embargoes.'};
+const WS_NEWS={id:3,he:'עמדות המדינות והמפה עברו לתוך תובנות, תחת מדינות.',en:'Country positions and the map moved into Insights, under Countries.'};
 {let seen=null;try{seen=localStorage.getItem('ws_news')}catch(e){}
  const mark=()=>{try{localStorage.setItem('ws_news',String(WS_NEWS.id))}catch(e){}};
  if(seen===null)mark();
@@ -5472,8 +5472,8 @@ const WS_NEWS={id:2,he:'הלשונית סנקציות נקראת מעכשיו ס
   });
  }}
 // insights sub-navigation: one section at a time
-{const show=v=>{document.querySelectorAll('#view-insights [data-sec]').forEach(e=>{e.hidden=e.dataset.sec!==v});
-  document.querySelectorAll('#ins-nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v))};
+let insShow;{const show=insShow=v=>{document.querySelectorAll('#view-insights [data-sec]').forEach(e=>{e.hidden=e.dataset.sec!==v});
+  document.querySelectorAll('#ins-nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));if(v==='cty')renderCountries()};
  $('ins-nav').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.v)});show('hi');}
 $('langbtn').addEventListener('click',()=>{
   const n=WS_LANG==='en'?'he':'en';try{localStorage.setItem('ws_lang',n)}catch(e){}
@@ -5881,8 +5881,8 @@ function renderSanctions(){
     [...c.m.entries()].sort((a,b)=>CN(a[0]).localeCompare(CN(b[0]),WS_LANG)).map(([k,xs])=>`<li><b>${esc(CN(k))}</b>${xs.map(x=>`<span>${esc(x)}${/מתוכנן/.test(x)?' <em class="plan">מתוכנן</em>':''}</span>`).join('')}</li>`).join('')+`</ul></section>`).join('');
 }
 function route(){
-  const v=location.hash==='#summary'?'summary':location.hash==='#biggest'?'biggest':location.hash==='#insights'?'insights':location.hash==='#countries'?'countries':location.hash==='#sanctions'?'sanctions':'list';
-  ['list','summary','biggest','insights','countries','sanctions'].forEach(n=>{
+  const v=location.hash==='#summary'?'summary':location.hash==='#biggest'?'biggest':location.hash==='#insights'||location.hash==='#countries'?'insights':location.hash==='#sanctions'?'sanctions':'list';
+  ['list','summary','biggest','insights','sanctions'].forEach(n=>{
     $('view-'+n).hidden=n!==v;
     if(n===v)$('tab-'+n).setAttribute('aria-current','page');else $('tab-'+n).removeAttribute('aria-current');
   });
@@ -5890,8 +5890,7 @@ function route(){
   {const t=$('tab-'+v),n=t.parentElement;const a=t.getBoundingClientRect(),b=n.getBoundingClientRect();if(a.left<b.left||a.right>b.right)n.scrollLeft+=a.left<b.left?a.left-b.left-12:a.right-b.right+12}
   if(v==='summary')renderSummary();
   if(v==='biggest')renderTop();
-  if(v==='insights')renderInsights();
-  if(v==='countries')renderCountries();
+  if(v==='insights'){renderInsights();if(location.hash==='#countries')insShow('cty')}
   if(v==='sanctions')renderSanctions();
 }
 addEventListener('hashchange',route);
