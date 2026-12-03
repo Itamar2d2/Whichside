@@ -338,7 +338,7 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
   <header class="mast">
     <button type="button" class="langbtn" id="langbtn" aria-label="Switch language">EN</button>
     <h1 class="brand" dir="ltr" lang="en"><span class="bw">which</span><span class="bs2">side</span></h1>
-    <p class="deck">המאגר המקיף שעושה סדר בנושא</p>
+    <p class="deck">המאגר המקיף שעושה סדר בנושא ומגלה עם הוכחות מי בעדנו ומי לא</p>
     <details class="how">
       <summary>איך קוראים את זה</summary>
       <div class="how-body">
@@ -1329,7 +1329,7 @@ Free Palestine מעל הבמה בגלסטונברי #|Free Palestine from the st
 היה בישראל ב-# באוקטובר ומופיע למען הקהילה היהודית מאז|Was in Israel on October # and has performed for the Jewish community since
 הושעה מ-Twitch אחרי שאמר שהפלסטינים באים מ"תרבות נחותה" (אוקטובר #)|Suspended from Twitch after saying Palestinians come from an "inferior culture" (October #)
 חתימה על מכתב היוצרים היהודים המגנה את נאום האוסקר של ג׳ונתן גלייזר (מרץ #)|Signed the Jewish creatives' letter denouncing Jonathan Glazer's Oscars speech (March #)
-המאגר המקיף שעושה סדר בנושא|The comprehensive database that sorts it all out
+המאגר המקיף שעושה סדר בנושא ומגלה עם הוכחות מי בעדנו ומי לא|The comprehensive database that sorts it all out and reveals, with proof, who is with us and who is not
 איך קוראים את זה|How to read this
 מי התבטא או פעל בפומבי בעד הצד הפלסטיני, ומי בעד ישראל. כל שורה היא אדם או הרכב אחד, והעיגול מסמן את המעשה החזק ביותר שתועד לו: ככל שהוא רחוק יותר מהמרכז, המעשה חזק יותר.|Who has spoken or acted publicly for the Palestinian side, and who for Israel. Each row is one person or group, and the dot marks the strongest act documented for them: the further from the center, the stronger the act.
 איך לקרוא את הסקאלה.|How to read the scale.
@@ -5408,7 +5408,7 @@ $('ftoggle').addEventListener('click',()=>{
 });
 $('langbtn').innerHTML=WS_LANG==='en'?'<svg class="lf" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#fff"/><rect y="4" width="60" height="5" fill="#0038b8"/><rect y="31" width="60" height="5" fill="#0038b8"/><path d="M30 12.5l6.5 11.25h-13zM30 27.5l-6.5-11.25h13z" fill="none" stroke="#0038b8" stroke-width="1.6"/></svg><span>עב</span>':'<svg class="lf" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span>';
 // site version and database date: bump WS_VER on every site update, WS_DB when the data changes
-const WS_VER='3.9', WS_DB='2026-12';
+const WS_VER='4.0', WS_DB='2026-12';
 {const [y,m]=WS_DB.split('-').map(Number);const d=new Date(y,m-1,1).toLocaleDateString(WS_LANG==='en'?'en':'he',{month:'long',year:'numeric'});
  $('ver').textContent=WS_LANG==='en'?`Version ${WS_VER} · Database updated: ${d}`:`גרסה ${WS_VER} · המאגר עודכן: ${d}`;}
 // insights sub-navigation: one section at a time
