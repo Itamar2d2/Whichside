@@ -323,6 +323,10 @@ select{border-radius:0;border:0;border-bottom:1px solid var(--muted);background:
 .how.about{margin-top:-6px}.how.about summary{padding:5px 13px;font-size:.84rem;color:var(--muted)}
 .ver{margin-top:6px;font-size:.78rem;opacity:.75;font-variant-numeric:tabular-nums}
 .nm small.en{display:block;font:500 .78rem var(--body);color:var(--muted);letter-spacing:0;margin-top:1px;text-align:right}.nm .rk+small.en{display:block}
+.subnav{display:flex;flex-wrap:wrap;gap:8px}
+.subnav button{padding:8px 14px;border:1px solid var(--card-line);border-radius:999px;background:transparent;color:var(--muted);font:500 .9rem var(--body);cursor:pointer}
+.subnav button[aria-pressed="true"]{background:var(--card);color:var(--fg);border-color:var(--fg);font-weight:700}
+.subnav button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
 .langbtn:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
 html.en body{direction:ltr}
 html.en .ends{direction:rtl}
@@ -441,36 +445,43 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
     <ul class="list" id="toplist"></ul>
   </div>
   <div class="view" id="view-insights" hidden>
-    <div class="ins-grid" id="ins-stats"></div>
-    <section class="ins-card">
+    <div class="subnav" id="ins-nav" role="group" aria-label="תובנות">
+      <button type="button" data-v="hi" aria-pressed="true">שיאים</button>
+      <button type="button" data-v="time" aria-pressed="false">ציר זמן</button>
+      <button type="button" data-v="depth" aria-pressed="false">עוצמה ושתיקה</button>
+      <button type="button" data-v="inf" aria-pressed="false">השפעה</button>
+      <button type="button" data-v="nets" aria-pressed="false">רשתות</button>
+    </div>
+    <div class="ins-grid" id="ins-stats" data-sec="hi"></div>
+    <section class="ins-card" data-sec="time">
       <h2>מתי התבטאו</h2>
       <p class="ins-sub">מספר ההתבטאויות בכל רבעון, לפי התאריך של המכתב, האירוע או ההצהרה שרשומים במאגר.</p>
       <div class="ins-legend"><span><i style="background:var(--pal)"></i>פרו-פלסטיני</span><span><i style="background:var(--isr)"></i>פרו-ישראלי</span></div>
       <div class="ins-time" id="ins-time"></div>
       <p class="ins-sub" id="ins-time-note"></p>
     </section>
-    <section class="ins-card">
+    <section class="ins-card" data-sec="depth">
       <h2>כמה רחוק הלכו</h2>
       <p class="ins-sub">חלוקת כל צד לפי עוצמת המעורבות, מהצהרה חד-פעמית ועד פעולה מתמשכת.</p>
       <div id="ins-depth"></div>
     </section>
-    <section class="ins-card">
+    <section class="ins-card" data-sec="depth">
       <h2>רוב הגדולים שותקים</h2>
       <p class="ins-sub">שיעור מי שלא נמצאה להם שום התבטאות, בשני המדגמים הסגורים. אלה המדגמים היחידים שלא נבחרו לפי מי שהתבטא.</p>
       <div id="ins-silent"></div>
     </section>
-    <section class="ins-card">
+    <section class="ins-card" data-sec="inf">
       <h2>בעלי ההשפעה הגדולה ביותר בכל צד</h2>
       <p class="ins-sub">עשרת בעלי קהל העוקבים הגדול ביותר בכל צד, במיליוני עוקבים ברשת העיקרית שלהם. נכללים רק מי שיש לגביהם מספר עוקבים.</p>
       <label class="check"><input type="checkbox" id="ins-all"> לכלול גם דרגה 1 (הפסקת אש, גינוי חד-פעמי)</label>
       <div class="ins-two"><div><h3 class="p">פרו-פלסטיני</h3><ol class="ins-top" id="ins-top-p"></ol></div><div><h3 class="i">פרו-ישראלי</h3><ol class="ins-top" id="ins-top-i"></ol></div></div>
     </section>
-    <section class="ins-card">
+    <section class="ins-card" data-sec="nets">
       <h2>איזה צד חזק באיזו רשת</h2>
       <p class="ins-sub">חלוקת האנשים המשויכים לכל רשת בין שני הצדדים, ומתחת סך העוקבים של כל צד.</p>
       <div id="ins-nets"></div>
     </section>
-    <p class="hint">כל המספרים מחושבים מהמאגר עצמו ומתעדכנים איתו. אזור או תחום נכללים בדירוג רק אם יש בהם 20 שמות לפחות.</p>
+    <p class="hint" data-sec="hi">כל המספרים מחושבים מהמאגר עצמו ומתעדכנים איתו. אזור או תחום נכללים בדירוג רק אם יש בהם 20 שמות לפחות.</p>
   </div>
   <div class="view" id="view-countries" hidden>
     <p class="lead">עמדות רשמיות של מדינות מאז 7 באוקטובר 2023: הצבעות באו"ם, הכרה במדינה פלסטינית, התביעה בהאג, אמברגו נשק, סנקציות, הגבלות סחר, ניתוק יחסים ושגרירויות בירושלים. המדינות נספרות בנפרד ממאגר האנשים.</p>
@@ -1571,7 +1582,12 @@ X (טוויטר)|X (Twitter)
 אסרה כניסה על מתנחלים קיצוניים (פברואר #)|Banned extremist settlers from entry (February #)
 הפנתה את המצב בפלסטין לבית הדין הפלילי הבינלאומי|Referred the situation in Palestine to the International Criminal Court
 אודות|About
-אתר זה הוקם כדי לעשות סדר ולעזור לכולנו להבין מי עומד לצידנו ומה מקדמים האנשים שאנחנו מעריכים. לי אישית קשה להמשיך להעריך ולתמוך, גם כלכלית, במי שמשתמש בבמה שלו כדי לפגוע בשמנו ובמעמדנו כיהודים בעולם, או כדי להפיץ טענות שכבר הופרכו. המטרה היא לתת לכל אחד מאיתנו את המידע הדרוש כדי להחליט בעצמו במי הוא רוצה לתמוך.|This site was created to sort things out and help all of us understand who stands with us and what the people we admire are promoting. Personally, I find it hard to keep admiring and supporting, financially too, those who use their platform to harm our name and our standing as Jews in the world, or to spread claims that have already been debunked. The goal is to give each of us the information needed to decide for ourselves whom we want to support.`;
+אתר זה הוקם כדי לעשות סדר ולעזור לכולנו להבין מי עומד לצידנו ומה מקדמים האנשים שאנחנו מעריכים. לי אישית קשה להמשיך להעריך ולתמוך, גם כלכלית, במי שמשתמש בבמה שלו כדי לפגוע בשמנו ובמעמדנו כיהודים בעולם, או כדי להפיץ טענות שכבר הופרכו. המטרה היא לתת לכל אחד מאיתנו את המידע הדרוש כדי להחליט בעצמו במי הוא רוצה לתמוך.|This site was created to sort things out and help all of us understand who stands with us and what the people we admire are promoting. Personally, I find it hard to keep admiring and supporting, financially too, those who use their platform to harm our name and our standing as Jews in the world, or to spread claims that have already been debunked. The goal is to give each of us the information needed to decide for ourselves whom we want to support.
+שיאים|Highlights
+ציר זמן|Timeline
+עוצמה ושתיקה|Depth and silence
+השפעה|Influence
+רשתות|Networks`;
 const WS_NAMES=new Map(WS_LANG==='he'?`Aaron Sorkin|אהרון סורקין
 Aasif Mandvi|אסיף מנדווי
 Abbi Jacobson|אבי ג'ייקובסון
@@ -5390,9 +5406,13 @@ $('ftoggle').addEventListener('click',()=>{
 });
 $('langbtn').innerHTML=WS_LANG==='en'?'<svg class="lf" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#fff"/><rect y="4" width="60" height="5" fill="#0038b8"/><rect y="31" width="60" height="5" fill="#0038b8"/><path d="M30 12.5l6.5 11.25h-13zM30 27.5l-6.5-11.25h13z" fill="none" stroke="#0038b8" stroke-width="1.6"/></svg><span>עב</span>':'<svg class="lf" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span>';
 // site version and database date: bump WS_VER on every site update, WS_DB when the data changes
-const WS_VER='3.7', WS_DB='2026-12';
+const WS_VER='3.8', WS_DB='2026-12';
 {const [y,m]=WS_DB.split('-').map(Number);const d=new Date(y,m-1,1).toLocaleDateString(WS_LANG==='en'?'en':'he',{month:'long',year:'numeric'});
  $('ver').textContent=WS_LANG==='en'?`Version ${WS_VER} · Database updated: ${d}`:`גרסה ${WS_VER} · המאגר עודכן: ${d}`;}
+// insights sub-navigation: one section at a time
+{const show=v=>{document.querySelectorAll('#view-insights [data-sec]').forEach(e=>{e.hidden=e.dataset.sec!==v});
+  document.querySelectorAll('#ins-nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v))};
+ $('ins-nav').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.v)});show('hi');}
 $('langbtn').addEventListener('click',()=>{
   const n=WS_LANG==='en'?'he':'en';try{localStorage.setItem('ws_lang',n)}catch(e){}
   if(/lang=/.test(location.search)||!/claude|anthropic/.test(location.hostname)){try{const u=new URL(location.href);u.searchParams.set('lang',n);location.replace(u.toString());return}catch(e){}}
