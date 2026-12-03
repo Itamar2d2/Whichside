@@ -322,6 +322,7 @@ select{border-radius:0;border:0;border-bottom:1px solid var(--muted);background:
 @media (max-width:560px){.langbtn{position:static;align-self:flex-end;margin-bottom:-6px}}
 .how.about{margin-top:-6px}.how.about summary{padding:5px 13px;font-size:.84rem;color:var(--muted)}
 .ver{margin-top:6px;font-size:.78rem;opacity:.75;font-variant-numeric:tabular-nums}
+.nm small.en{display:block;font:500 .78rem var(--body);color:var(--muted);letter-spacing:0;margin-top:1px;text-align:right}.nm .rk+small.en{display:block}
 .langbtn:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
 html.en body{direction:ltr}
 html.en .ends{direction:rtl}
@@ -369,11 +370,11 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
   </section>
 
   <div class="bar-sticky">
-    <label class="qwrap"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg><input id="q" type="search" placeholder="חיפוש שם באנגלית" aria-label="חיפוש לפי שם באנגלית או מקצוע בעברית" autocomplete="off"></label>
+    <label class="qwrap"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg><input id="q" type="search" placeholder="חיפוש שם" aria-label="חיפוש לפי שם או מקצוע" autocomplete="off"></label>
     <span id="count" aria-live="polite"></span>
   </div>
 
-  <p class="qhint">השמות כתובים באנגלית. אפשר לחפש גם תחום בעברית, למשל "מטאל" או "כדורגלן".</p>
+  <p class="qhint">אפשר לחפש שם בעברית או באנגלית, וגם תחום, למשל "מטאל" או "כדורגלן".</p>
   <div class="controls">
     <div class="seg" id="side" role="group" aria-label="צד">
       <button type="button" data-v="all" aria-pressed="true">הכול</button>
@@ -1342,7 +1343,7 @@ Free Palestine מעל הבמה בגלסטונברי #|Free Palestine from the st
 מכתב או הצהרת תמיכה|Letter or statement of support
 פעילות מתמשכת|Sustained activity
 # מתוך #|# of #
-השמות כתובים באנגלית. אפשר לחפש גם תחום בעברית, למשל "מטאל" או "כדורגלן".|You can also search by profession, for example "metal" or "footballer".
+אפשר לחפש שם בעברית או באנגלית, וגם תחום, למשל "מטאל" או "כדורגלן".|You can also search by profession, for example "metal" or "footballer".
 הכול|All
 סינון ומיון|Filter and sort
 תחום|Field
@@ -1428,8 +1429,8 @@ BDS וחרם תרבותי|BDS and cultural boycott
 התפלגות|Distribution
 התפלגות לפי דרגה|Distribution by level
 סינון לפי דרגה|Filter by level
-חיפוש שם באנגלית|Search by name
-חיפוש לפי שם באנגלית או מקצוע בעברית|Search by name or profession
+חיפוש שם|Search by name
+חיפוש לפי שם או מקצוע|Search by name or profession
 צד|Side
 פלסטין|Palestine
 תצוגה במספרים או באחוזים|Display as numbers or percentages
@@ -1571,6 +1572,1396 @@ X (טוויטר)|X (Twitter)
 הפנתה את המצב בפלסטין לבית הדין הפלילי הבינלאומי|Referred the situation in Palestine to the International Criminal Court
 אודות|About
 אתר זה הוקם כדי לעשות סדר ולעזור לכולנו להבין מי עומד לצידנו ומה מקדמים האנשים שאנחנו מעריכים. לי אישית קשה להמשיך להעריך ולתמוך, גם כלכלית, במי שמשתמש בבמה שלו כדי לפגוע בשמנו ובמעמדנו כיהודים בעולם, או כדי להפיץ טענות שכבר הופרכו. המטרה היא לתת לכל אחד מאיתנו את המידע הדרוש כדי להחליט בעצמו במי הוא רוצה לתמוך.|This site was created to sort things out and help all of us understand who stands with us and what the people we admire are promoting. Personally, I find it hard to keep admiring and supporting, financially too, those who use their platform to harm our name and our standing as Jews in the world, or to spread claims that have already been debunked. The goal is to give each of us the information needed to decide for ourselves whom we want to support.`;
+const WS_NAMES=new Map(WS_LANG==='he'?`Aaron Sorkin|אהרון סורקין
+Aasif Mandvi|אסיף מנדווי
+Abbi Jacobson|אבי ג'ייקובסון
+Abdelrahman Sameh|עבד א-רחמן סאמח
+Abdulrazak Gurnah|עבדולרזאק גורנה
+Ada Colau|אדה קולאו
+Adam Lambert|אדם למברט
+Adam Levine|אדם לוין
+Adam McKay|אדם מקיי
+Adam Sandler|אדם סנדלר
+Adela Cojab|אדלה קוג'אב
+Adèle Haenel|אדל הנל
+Adi Ezroni|עדי אזרוני
+Adiel Cohen|עדיאל כהן
+Adriana Fernandez|אדריאנה פרננדס
+Afshan Azad|אפשן אזאד
+Afua Hirsch|אפואה הירש
+Ahdaf Soueif|אהדאף סואיף
+Ahmed El-Sakka|אחמד א-סקא
+Ai Weiwei|איי ווייוויי
+Aida Rodriguez|איידה רודריגז
+Aimee Lou Wood|איימי לו ווד
+Aisling Bea|אשלינג בי
+AJ Buckley|איי ג'יי באקלי
+AJ McLean|איי ג'יי מקלין
+aja monet|אג'ה מונה
+Akwaeke Emezi|אקוואקה אמזי
+Al Joyner|אל ג'וינר
+Alan Cumming|אלן קאמינג
+Alan Dershowitz|אלן דרשוביץ
+Alan Menken|אלן מנקן
+Alan Zweibel|אלן צוויבל
+Alana Hadid|אלנה חדיד
+Alauda Ruiz de Azúa|אלאודה רואיס דה אסואה
+Alba Flores|אלבה פלורס
+Alex Anwandter|אלכס אנוונדטר
+Alex Bregman|אלכס ברגמן
+Alex Edelman|אלכס אדלמן
+Alex Gansa|אלכס גנסה
+Alex Winter|אלכס וינטר
+Alexander Chee|אלכסנדר צ'י
+Alexei Sayle|אלכסיי סייל
+Alfie Templeman|אלפי טמפלמן
+Alfonso Cuarón|אלפונסו קוארון
+Alfred Molina|אלפרד מולינה
+Ali Wentworth|עלי וונטוורת'
+Alia Bhatt|עלייה בהאט
+Alia Shawkat|עלייה שוקאת
+Alice Rohrwacher|אליצ'ה רורוואכר
+Alicia Hannah-Kim|אלישיה האנה-קים
+Aline Brosh McKenna|אלין ברוש מקנה
+Alison Oliver|אליסון אוליבר
+Aliza Licht|עליזה ליכט
+Allison Russell|אליסון ראסל
+Alona Tal|אלונה טל
+Alyssa Milano|אליסה מילאנו
+Amad Diallo|אמאד דיאלו
+Amanda Gorman|אמנדה גורמן
+Amanda Seales|אמנדה סילס
+Amandla Stenberg|אמנדלה סטנברג
+Amar'e Stoudemire|אמארה סטודמאייר
+Amaury Nolasco|אמאורי נולסקו
+Amber Tamblyn|אמבר טמבלין
+Ambika Mod|אמביקה מוד
+Amelia Dimoldenberg|אמיליה דימולדנברג
+America Ferrera|אמריקה פררה
+Amerie|אמרי
+Aminé|אמינה
+Amir Haddad|אמיר חדד
+Amir Khan|אמיר חאן
+Amit Rahav|עמית רהב
+Amy Berg|איימי ברג
+Amy Landecker|איימי לנדקר
+Amy Schumer|איימי שומר
+Amy Sherman-Palladino|איימי שרמן-פלדינו
+Ana Belén|אנה בלן
+Ana Kasparian|אנה קספריאן
+Ana Tijoux|אנה טיז'ו
+Anaïs Mitchell|אנאיס מיטשל
+Anas Bukhash|אנס בוח'אש
+Andrew Ahn|אנדרו אן
+Andrew Doyle|אנדרו דויל
+Andrew Garfield|אנדרו גארפילד
+Andrew Neil|אנדרו ניל
+Andrew Roberts|אנדרו רוברטס
+Andrew Tate|אנדרו טייט
+Andy Buckley|אנדי באקלי
+Andy Cohen|אנדי כהן
+Andy Garcia|אנדי גרסיה
+Angela Davis|אנג'לה דייוויס
+Angèle|אנז'ל
+Angelina Jolie|אנג'לינה ג'ולי
+Ani DiFranco|אני דיפרנקו
+AnnaSophia Robb|אנה-סופיה רוב
+Annette O'Toole|אנט או'טול
+Annie Baker|אנני בייקר
+Annie Ernaux|אנני ארנו
+Annie Lennox|אנני לנוקס
+Annie Mac|אנני מק
+Annie MacManus|אנני מקמנוס
+Anoushka Shankar|אנושקה שנקר
+Anthony Edwards|אנתוני אדוארדס
+Antoine Fuqua|אנטואן פוקואה
+Anwar El Ghazi|אנואר אל גאזי
+Arian Moayed|אריאן מואייד
+Ariana Grande|אריאנה גרנדה
+Armeena Khan|ארמינה חאן
+Arooj Aftab|ארוג' אפתאב
+Arsen Ostrovsky|ארסן אוסטרובסקי
+Arthur Blank|ארתור בלנק
+Arundhati Roy|ארונדהטי רוי
+Asher Angel|אשר אנג'ל
+Ashley Tisdale|אשלי טיסדייל
+Ashley Waxman Bakshi|אשלי וקסמן בקשי
+Asi Azar|אסי עזר
+Asif Kapadia|אסיף קפדיה
+Asim Chaudhry|אסים צ'ודרי
+Asmongold|אסמונגולד
+Atsuko Okatsuka|אצוקו אוקצוקה
+Aubrey Plaza|אוברי פלאזה
+Auliʻi Cravalho|אאולי קרבליו
+Aurora|אורורה
+Ava DuVernay|אווה דוברניי
+Ayaan Hirsi Ali|איאן חירסי עלי
+Ayelet Zurer|איילת זורר
+Ayo Edebiri|איו אדבירי
+Azeez Al-Shaair|עזיז א-שאעיר
+Bambie Thug|במבי תאג
+Bar Refaeli|בר רפאלי
+Barbara Hershey|ברברה הרשי
+Barbra Streisand|ברברה סטרייסנד
+Barry Bull|בארי בול
+Barry Levinson|בארי לוינסון
+Bassem Eid|באסם עיד
+Bassem Youssef|באסם יוסף
+Becky Hill|בקי היל
+Behati Prinsloo|בהאטי פרינסלו
+Belal Muhammad|בילאל מוחמד
+Bella Hadid|בלה חדיד
+Bella Thorne|בלה ת'ורן
+Ben Affleck|בן אפלק
+Ben Howard|בן הווארד
+Ben Lerner|בן לרנר
+Ben Savage|בן סאבאג'
+Ben Shapiro|בן שפירו
+Ben Stiller|בן סטילר
+Ben Winston|בן וינסטון
+Benedict Cumberbatch|בנדיקט קמברבאץ'
+Benedict Wong|בנדיקט וונג
+Benjamin Moser|בנג'מין מוזר
+Bernard-Henri Lévy|ברנאר-אנרי לוי
+Beth Ditto|בת' דיטו
+Beverly D'Angelo|בוורלי ד'אנג'לו
+Big Zuu|ביג זו
+Bill Ackman|ביל אקמן
+Bill Browder|ביל בראודר
+Bill Burr|ביל בר
+Bill Maher|ביל מאהר
+Billie Eilish|בילי אייליש
+Billy Bragg|בילי בראג
+Billy Crystal|בילי קריסטל
+Billy Mann|בילי מאן
+Billy Porter|בילי פורטר
+Björk|ביורק
+Blanca Paloma|בלנקה פלומה
+Bob Odenkirk|בוב אודנקירק
+Bonnie Wright|בוני רייט
+Boots Riley|בוטס ריילי
+Bora Chung|בורה צ'ונג
+Bowen Yang|בואן יאנג
+Boy George|בוי ג'ורג'
+Boyd Holbrook|בויד הולברוק
+Brad Ausmus|בראד אוסמוס
+Brad Pitt|בראד פיט
+Bradley Cooper|בראדלי קופר
+Brendan O'Neill|ברנדן אוניל
+Brett Gelman|ברט גלמן
+Brett Ratner|ברט ראטנר
+Brian Baumgartner|בריאן באומגרטנר
+Brian Cox|בריאן קוקס
+Brian Eno|בריאן אינו
+Bridget Everett|ברידג'ט אוורט
+Brigitte Gabriel|בריז'יט גבריאל
+Brooke Shields|ברוק שילדס
+Bruce Pearl|ברוס פרל
+Bruna Papandrea|ברונה פפנדריאה
+Bryan Adams|בריאן אדמס
+Bryan Washington|בריאן וושינגטון
+Burak Özçivit|בוראק אוזצ'יביט
+Busy Philipps|ביזי פיליפס
+Caitlyn Jenner|קייטלין ג'נר
+Caleb Azumah Nelson|קיילב אזומה נלסון
+Cameron Russell|קמרון ראסל
+Cameron Winter|קמרון וינטר
+Camila Moreno|קמילה מורנו
+Camille Cottin|קאמי קוטן
+Candace Owens|קנדיס אוונס
+Canisia Lubrin|קניסיה לוברין
+Cardi B|קארדי בי
+Carice van Houten|קאריס ואן האוטן
+Carlos Cuevas|קרלוס קואבס
+Carmen Maria Machado|כרמן מריה מצ'אדו
+Carol Leifer|קרול לייפר
+Carole Davis|קרול דייוויס
+Caroline D'Amore|קרוליין ד'אמור
+Caroline Polachek|קרוליין פולצ'ק
+Carrie Coon|קארי קון
+Carter Burwell|קרטר בורוול
+Caryl Churchill|קריל צ'רצ'יל
+Casey Neistat|קייסי נייסטט
+Cate Blanchett|קייט בלאנשט
+Catherine Deneuve|קתרין דנב
+Catherine Lacey|קתרין לייסי
+Cathy Park Hong|קתי פארק הונג
+Cazzie David|קאזי דייוויד
+Cecilia Roth|ססיליה רות
+Cedric the Entertainer|סדריק דה אנטרטיינר
+Celeste Barber|סלסט בארבר
+Céline Sciamma|סלין סיאמה
+Cenk Uygur|צ'נק אויגור
+Channing Tatum|צ'נינג טייטום
+Charithra Chandran|צ'ריתרה צ'נדרן
+Charles Dance|צ'ארלס דאנס
+Charlotte Church|שרלוט צ'רץ'
+Charlotte Gainsbourg|שרלוט גינסבורג
+Charlotte Riley|שרלוט ריילי
+Cheick Doucouré|שייק דוקורה
+Chelsea Handler|צ'לסי הנדלר
+Cherien Dabis|שירין דעיבס
+Cheynne Moye|שיין מוי
+China Miéville|צ'יינה מייוויל
+Chloe Fineman|קלואי פיינמן
+Chris Jericho|כריס ג'ריקו
+Chris Kraus|כריס קראוס
+Chris Mann|כריס מאן
+Chris Olsen|כריס אולסן
+Chris Perfetti|כריס פרפטי
+Chris Pine|כריס פיין
+Chris Robshaw|כריס רובשו
+Chris Rock|כריס רוק
+Chris Smalls|כריס סמולס
+Chris Terrio|כריס טריו
+Christine Baranski|כריסטין ברנסקי
+Chuck Liddell|צ'אק לידל
+Chukwudi Iwuji|צ'וקוודי איווג'י
+Clairo|קליירו
+Claudia Oshry|קלאודיה אושרי
+Coco Gauff|קוקו גוף
+Colin Mochrie|קולין מוקרי
+Connie Britton|קוני בריטון
+Constance Wu|קונסטנס וו
+Courteney Cox|קורטני קוקס
+Cynthia Erivo|סינתיה אריבו
+Cynthia Nixon|סינתיה ניקסון
+CZN Burak|צ'זן בוראק
+Damon Albarn|דיימון אלברן
+Dan Ahdoot|דן אהדוט
+Dan Kanter|דן קנטר
+Dan Reynolds|דן ריינולדס
+Dan Stevens|דן סטיבנס
+Danell Leyva|דנל לייבה
+Daniel Caesar|דניאל סיזר
+Daniel-Ryan Spaulding|דניאל-ריאן ספולדינג
+Daniela Ruah|דניאלה רואה
+Daniela Shejade|דניאלה שג'אדה
+Danielle Panabaker|דניאל פנבייקר
+Danny Boyle|דני בויל
+Danny Burstein|דני ברסטין
+Danny Glover|דני גלובר
+Darius Marder|דריוס מרדר
+Daryl Hannah|דריל האנה
+Dave Chappelle|דייב שאפל
+Dave Portnoy|דייב פורטנוי
+David Alan Grier|דייוויד אלן גריר
+David Baddiel|דייוויד בדיאל
+David Beckham|דייוויד בקהאם
+David Cronenberg|דייוויד קרוננברג
+David Cross|דייוויד קרוס
+David Deutsch|דייוויד דויטש
+David Eigenberg|דייוויד אייגנברג
+David Gilmour|דייוויד גילמור
+David Holmes|דייוויד הולמס
+David Lowery|דייוויד לאורי
+David Mazouz|דייוויד מזוז
+David Oyelowo|דייוויד אויילווו
+David Schwimmer|דייוויד שווימר
+David Shore|דייוויד שור
+Dean Cain|דין קיין
+Dean Kremer|דין קרמר
+Debra Messing|דברה מסינג
+Debra Winger|דברה וינגר
+Declan McKenna|דקלן מקנה
+Dee Snider|די סניידר
+Delilah Bon|דלילה בון
+Deni Avdija|דני אבדיה
+Denzel Curry|דנזל קארי
+Dermot O'Leary|דרמוט אולירי
+Desi Perkins|דזי פרקינס
+Dev Hynes|דב היינס
+Devery Jacobs|דברי ג'ייקובס
+Diane Guerrero|דיאן גוררו
+Diane von Furstenberg|דיאן פון פירסטנברג
+Diane Warren|דיאן וורן
+Dionne Brand|דיון ברנד
+Diplo|דיפלו
+DJ Snake|די ג'יי סנייק
+dodie|דודי
+Dominic Cooke|דומיניק קוק
+Dominic Cooper|דומיניק קופר
+Dominique Fishback|דומיניק פישבק
+Dominique Thorne|דומיניק ת'ורן
+Don Swayze|דון סווייזי
+Donté Stallworth|דונטה סטולוורת'
+Dorian Electra|דוריאן אלקטרה
+Dorit Kemsley|דורית קמסלי
+Douglas Murray|דאגלס מארי
+Dr. Phil|ד"ר פיל
+Drake|דרייק
+Drew Afualo|דרו אפואלו
+Dua Lipa|דואה ליפה
+Dwayne "The Rock" Johnson|דוויין "דה רוק" ג'ונסון
+Dwight Howard|דווייט הווארד
+Dylan Mulvaney|דילן מלבייני
+Ebon Moss-Bachrach|אבון מוס-בכרך
+Ed Begley Jr.|אד בגלי ג'וניור
+Eddie Marsan|אדי מרסן
+Eddy Burback|אדי בורבק
+Eden Golan|עדן גולן
+Édgar Ramírez|אדגר רמירס
+Edie Campbell|אידי קמפבל
+Eduard Fernández|אדוארד פרננדס
+Efrat Dor|אפרת דור
+Ehab Tawfik|איהאב תופיק
+Elaine Paige|איליין פייג'
+Elham Shahin|אלהאם שאהין
+Eli Roth|אלי רות'
+Elif Shafak|אליף שאפאק
+Elisabeth Shue|אליזבת שו
+Elisapie|אליסאפי
+Ella Kenan|אלה קינן
+Ellen Shipley|אלן שיפלי
+Elliot Page|אליוט פייג'
+Elliott Gould|אליוט גולד
+Elliott Lester|אליוט לסטר
+Elon Gold|אילון גולד
+Elon Musk|אילון מאסק
+Elsa Hosk|אלזה הוסק
+Elyanna|אליאנה
+Embeth Davidtz|אמבת' דייווידץ
+Emel Mathlouthi|אמל מת'לות'י
+Emily Austin|אמילי אוסטין
+Emily V. Gordon|אמילי ו' גורדון
+Emma D'Arcy|אמה ד'ארסי
+Emma Seligman|אמה זליגמן
+Emma Stone|אמה סטון
+Emma Watson|אמה ווטסון
+Emmanuelle Chriqui|עמנואל שריקי
+Emmy Rossum|אמי רוסום
+Enes Kanter Freedom|אנס קאנטר פרידום
+Engin Altan Düzyatan|אנגין אלטן דוזיאטן
+Eric Andre|אריק אנדרה
+Eric Cantona|אריק קנטונה
+Eric Clapton|אריק קלפטון
+Eric Kendricks|אריק קנדריקס
+Erika de Casier|אריקה דה קסייר
+Erin Foster|ארין פוסטר
+Erin Hattamer|ארין האטמר
+Esha Tewari|אישה טווארי
+Estíbaliz Urresola|אסטיבליס אורסולה
+Etan Cohen|איתן כהן
+Etan Thomas|איתן תומאס
+Ethan Klein|איתן קליין
+Eugene Lee Yang|יוג'ין לי יאנג
+Eugene Levy|יוג'ין לוי
+Evan Bogart|אוון בוגרט
+Eve Barlow|איב בארלו
+Ewan McGregor|יואן מקגרגור
+Eyal Yakoby|אייל יעקבי
+Eylon Levy|אילון לוי
+Ezgi Mola|אזגי מולה
+Fady Joudah|פאדי ג'ודה
+Farah El Kordy|פרח אל-כורדי
+Farah Nabulsi|פרח נאבולסי
+Fat Tony|פאט טוני
+Fatima Bhutto|פאטימה בהוטו
+Faye Webster|פיי וובסטר
+Fazıl Say|פאזיל סאי
+Félix Maritaud|פליקס מריטו
+Fernanda Castillo|פרננדה קסטיו
+Fethi Nourine|פתחי נורין
+Finneas|פיניאס
+Fisher Stevens|פישר סטיבנס
+Flavien Berger|פלביאן ברז'ה
+Florence Pugh|פלורנס פיו
+Floyd Mayweather|פלויד מייוות'ר
+Frances Barber|פרנסס ברבר
+Frances Fisher|פרנסס פישר
+Frank Ocean|פרנק אושן
+Frankie Boyle|פרנקי בויל
+Fred Hechinger|פרד הכינגר
+Fred Savage|פרד סאבאג'
+Gabor Maté|גאבור מאטה
+Gabrielle Aplin|גבריאל אפלין
+Gael García Bernal|גאל גרסיה ברנאל
+Gail Simmons|גייל סימונס
+Gal Gadot|גל גדות
+Gamze Özçelik|גמזה אוזצ'ליק
+Gary Gulman|גארי גולמן
+Gary Lineker|גארי ליניקר
+Gary Ross|גארי רוס
+Gary Sinise|גארי סיניז
+Gene Simmons|ג'ין סימונס
+Geoffrey Cantor|ג'פרי קנטור
+George Lopez|ג'ורג' לופז
+Ghada Adel|ע'אדה עאדל
+Ghetts|גטס
+Gideon Raff|גדעון רף
+Gigi Hadid|ג'יג'י חדיד
+Gillian Slovo|ג'יליאן סלובו
+Gina Gershon|ג'ינה גרשון
+Ginnifer Goodwin|ג'יניפר גודווין
+Glenn Greenwald|גלן גרינוולד
+Glennon Doyle|גלנון דויל
+Gracie Abrams|גרייסי אברמס
+Graham Gouldman|גרהם גולדמן
+Graham Linehan|גרהם לינהאן
+Greg Berlanti|גרג ברלנטי
+Greg Daniels|גרג דניאלס
+Greg Grunberg|גרג גרונברג
+Gregg Sulkin|גרג סולקין
+Greta Thunberg|גרטה תונברג
+Guillermo del Toro|גיירמו דל טורו
+Guri Weinberg|גורי ויינברג
+Gustaf Skarsgård|גוסטף סקארסגארד
+Guy Christensen|גאי כריסטנסן
+Guy Gunaratne|גאי גונרטנה
+Guy Nattiv|גיא נתיב
+Guy Oseary|גיא אוסרי
+Guy Pearce|גאי פירס
+Gwyneth Paltrow|גווינת' פאלטרו
+Ha Jin|הא ג'ין
+Hadise|האדיסה
+Haim Saban|חיים סבן
+Hakim Ziyech|חכים זיאש
+Hal Sparks|האל ספארקס
+Hamada Helal|חמאדה הלאל
+Hamzah|חמזה
+Hania Rani|האניה ראני
+Hank Green|האנק גרין
+Hannah Einbinder|האנה איינבינדר
+Hari Kunzru|הארי קונזרו
+Hari Nef|הארי נף
+Harris Dickinson|האריס דיקינסון
+Harvey Keitel|הארווי קייטל
+Hasan Minhaj|חסן מינהאג'
+Hasan Piker|חסן פייקר
+Hashim Amla|האשים אמלה
+Hayden Schlossberg|היידן שלוסברג
+Hayley Williams|היילי וויליאמס
+Héctor Bellerín|הקטור בלרין
+Hedvig Lindahl|הדוויג לינדהל
+Helen Mirren|הלן מירן
+Hen Mazzig|חן מזיג
+Hend Sabry|הנד סברי
+Henry Selick|הנרי סליק
+Henry Winkler|הנרי וינקלר
+Hillel Neuer|הלל נויר
+Hisham Abbas|הישאם עבאס
+Hisham Matar|הישאם מטר
+Holland Taylor|הולנד טיילור
+Homer Hickam|הומר היקם
+Howard Gordon|הווארד גורדון
+Howard Stern|הווארד סטרן
+Howie Mandel|האווי מנדל
+Hozier|הוזייר
+Huda Kattan|הודא קטאן
+Hülya Koçyiğit|הוליה קוצ'ייט
+Hunter Schafer|האנטר שייפר
+Ian Kinsler|איאן קינסלר
+Ian McEwan|איאן מקיואן
+Ian Ziering|איאן זירינג
+Ibrahima Konaté|איברהימה קונאטה
+Ibtihaj Muhammad|אבתיהאג' מוחמד
+Idan Amedi|עידן עמדי
+Iddo Goldberg|עידו גולדברג
+Ilan Eshkeri|אילן אשכרי
+Ilan Kidron|אילן קידרון
+Ilana Glazer|אילנה גלייזר
+Iliza Shlesinger|אילייזה שלזינגר
+Imaan Hammam|אימאן חמאם
+Iman Vellani|אימאן ולאני
+Imogen Heap|אימוג'ן היפ
+Inbar Lavi|ענבר לביא
+Indya Moore|אינדיה מור
+Inua Ellams|אינואה אלמס
+Ira Sachs|איירה סאקס
+Iris Bahr|איריס בר
+Irvine Welsh|ארווין וולש
+Isabel Coixet|איזבל קושט
+Isabella Hammad|איזבלה חמאד
+Isla Fisher|איילה פישר
+Islam Makhachev|איסלאם מחאצ'ב
+Issa López|איסה לופס
+J. Smith-Cameron|ג'יי סמית'-קמרון
+J.D. Souther|ג'יי די סאות'ר
+Jack Black|ג'ק בלאק
+Jack Dylan Grazer|ג'ק דילן גרייזר
+Jack Plotnick|ג'ק פלוטניק
+Jacqueline Rose|ז'קלין רוז
+Jade Thirlwall|ג'ייד ת'ירלוול
+Jai Courtney|ג'יי קורטני
+James Blake|ג'יימס בלייק
+James Brolin|ג'יימס ברולין
+James Corden|ג'יימס קורדן
+James Maslow|ג'יימס מסלו
+James Schamus|ג'יימס שיימוס
+James Woods|ג'יימס וודס
+Jamie Denbo|ג'יימי דנבו
+Jamie Lee Curtis|ג'יימי לי קרטיס
+Janelle Monáe|ג'אנל מונה
+Janicza Bravo|יאניצה בראבו
+Jarred Vanderbilt|ג'ארד ונדרבילט
+Jarvis Johnson|ג'רוויס ג'ונסון
+Jasmine Trinca|יסמין טרינקה
+Jason Alexander|ג'ייסון אלכסנדר
+Jason Biggs|ג'ייסון ביגס
+Jason Segel|ג'ייסון סיגל
+Jason Sudeikis|ג'ייסון סודייקיס
+Javier Bardem|חוויאר ברדם
+Jay Hernandez|ג'יי הרננדז
+Jay Jay French|ג'יי ג'יי פרנץ'
+Jay Shetty|ג'יי שטי
+Jean Smart|ג'ין סמארט
+Jeff Goldblum|ג'ף גולדבלום
+Jeff Schaffer|ג'ף שייפר
+Jeffrey Ross|ג'פרי רוס
+Jehane Noujaim|ג'יהאן נוג'יים
+Jena Malone|ג'נה מאלון
+Jenji Kohan|ג'נג'י קוהן
+Jenna Ortega|ג'נה אורטגה
+Jenni Konner|ג'ני קונר
+Jennifer Jason Leigh|ג'ניפר ג'ייסון לי
+Jennifer Lopez|ג'ניפר לופז
+Jennifer Morrison|ג'ניפר מוריסון
+Jennifer Saunders|ג'ניפר סונדרס
+Jenny Mollen|ג'ני מולן
+Jensen McRae|ג'נסן מקריי
+Jeremy Allen White|ג'רמי אלן וייט
+Jeremy Kagan|ג'רמי קגן
+Jeremy Piven|ג'רמי פיבן
+Jeremy Strong|ג'רמי סטרונג
+Jericho Brown|ג'ריקו בראון
+Jerry O'Connell|ג'רי אוקונל
+Jerry Seinfeld|ג'רי סיינפלד
+Jesmyn Ward|ג'סמין וורד
+Jessalyn Gilsig|ג'סלין גילסיג
+Jesse Plemons|ג'סי פלמונס
+Jesse Williams|ג'סי וויליאמס
+Jessica Barth|ג'סיקה בארת'
+Jessica Biel|ג'סיקה ביל
+Jessica Chastain|ג'סיקה צ'סטיין
+Jessica Seinfeld|ג'סיקה סיינפלד
+Jessie Buckley|ג'סי באקלי
+Jhumpa Lahiri|ג'ומפה להירי
+Jia Tolentino|ג'יה טולנטינו
+Jim Jarmusch|ג'ים ג'רמוש
+Jimmy Carr|ג'ימי קאר
+Joanie Leeds|ג'ואני לידס
+Joann Sfar|ז'ואן ספאר
+Joaquin Phoenix|חואקין פיניקס
+Joe Alwyn|ג'ו אלווין
+Joe Mazzulla|ג'ו מזולה
+Joel Coen|ג'ואל כהן
+Joel Edgerton|ג'ואל אדגרטון
+Joel Kim Booster|ג'ואל קים בוסטר
+Joely Richardson|ג'ולי ריצ'רדסון
+Joey King|ג'ואי קינג
+John Carlos|ג'ון קרלוס
+John Cusack|ג'ון קיוזאק
+John Early|ג'ון ארלי
+John Fogerty|ג'ון פוגרטי
+John Green|ג'ון גרין
+John Legend|ג'ון לג'נד
+John Oliver|ג'ון אוליבר
+John Ondrasik|ג'ון אונדרסיק
+John Ortiz|ג'ון אורטיז
+John Ross Bowie|ג'ון רוס בואי
+John Slattery|ג'ון סלאטרי
+Jon Batiste|ג'ון בטיסט
+Jon Bernthal|ג'ון ברנתל
+Jon Hamm|ג'ון האם
+Jon Hurwitz|ג'ון הורוויץ
+Jon Lovitz|ג'ון לוביץ
+Jon Stewart|ג'ון סטיוארט
+Jon Voight|ג'ון וויט
+Jonah Platt|ג'ונה פלאט
+Jonathan Glazer|ג'ונתן גלייזר
+Jonathan Groff|ג'ונתן גרוף
+Jonathan Kellerman|ג'ונתן קלרמן
+Jonathan Lethem|ג'ונתן לת'ם
+Jonathan Ross|ג'ונתן רוס
+Jonathan Tropper|ג'ונתן טרופר
+Jordan Peele|ג'ורדן פיל
+Jordan Peterson|ג'ורדן פיטרסון
+José Andrés|חוסה אנדרס
+Josh Brolin|ג'וש ברולין
+Josh Charles|ג'וש צ'ארלס
+Josh Dallas|ג'וש דאלאס
+Josh Gad|ג'וש גאד
+Josh Heald|ג'וש הילד
+Josh O'Connor|ג'וש אוקונור
+Josh Peck|ג'וש פק
+Josh Radnor|ג'וש רדנור
+Josh Sussman|ג'וש סוסמן
+Josh Zilberberg|ג'וש זילברברג
+Joshua Malina|ג'ושוע מלינה
+Joshua Oppenheimer|ג'ושוע אופנהיימר
+Josie Long|ג'וזי לונג
+Joy Crookes|ג'וי קרוקס
+Joyce Giraud|ג'ויס ז'ירו
+JP Saxe|ג'יי פי סאקס
+Judah Friedlander|ג'ודה פרידלנדר
+Judd Apatow|ג'אד אפאטו
+Judi Dench|ג'ודי דנץ'
+Judith Butler|ג'ודית באטלר
+Judy Gold|ג'ודי גולד
+Judy Reyes|ג'ודי רייס
+Judy Sheindlin|ג'ודי שיינדלין
+Julia Fox|ג'וליה פוקס
+Julia Garner|ג'וליה גארנר
+Julia Hartley-Brewer|ג'וליה הרטלי-ברואר
+Julia Holter|ג'וליה הולטר
+Julia Jacklin|ג'וליה ג'קלין
+Julian Casablancas|ג'וליאן קזבלנקס
+Julian Edelman|ג'וליאן אדלמן
+Julianna Margulies|ג'וליאנה מרגוליס
+Julianne Nicholson|ג'וליאן ניקולסון
+Julie Bindel|ג'ולי בינדל
+Julie Burchill|ג'ולי ברצ'יל
+Julie Christie|ג'ולי כריסטי
+Julie Delpy|ז'ולי דלפי
+Julien Baker|ג'וליאן בייקר
+Julien Solomita|ג'וליאן סולומיטה
+Juliet Stevenson|ג'ולייט סטיבנסון
+Juliette Binoche|ז'ולייט בינוש
+Juliette Lewis|ג'ולייט לואיס
+Julio Torres|חוליו טורס
+Junot Díaz|ג'ונו דיאז
+Justin Bieber|ג'סטין ביבר
+Justin Hires|ג'סטין הייארס
+Justin Theroux|ג'סטין ת'רו
+Justin Timberlake|ג'סטין טימברלייק
+Justin Torres|ג'סטין טורס
+Kaitlin Olson|קייטלין אולסון
+Kal Penn|קאל פן
+Kali Uchis|קאלי אוצ'יס
+Kamila Shamsie|קמילה שמסי
+Kaouther Ben Hania|כאות'ר בן הנייה
+Kareena Kapoor Khan|קארינה קאפור חאן
+Karen Allen|קארן אלן
+Karim Benzema|קארים בנזמה
+Karlie Kloss|קרלי קלוס
+Kate Berlant|קייט ברלנט
+Kathleen Alcott|קתלין אלקוט
+Kathleen Hanna|קתלין האנה
+Kathy Ireland|קתי איירלנד
+Kathy Najimy|קתי נג'ימי
+Katie Leung|קייטי לונג
+Katy Perry|קייטי פרי
+Kaveh Akbar|קאווה אכבר
+Kayvan Novak|קייוואן נובאק
+Kehlani|קהלאני
+Kelela|קללה
+Kelsey Lu|קלסי לו
+Ken Loach|קן לואץ'
+Kendrick Sampson|קנדריק סמפסון
+Kenny Stills|קני סטילס
+Kevin Barry|קווין בארי
+Kevin Lin|קווין לין
+Kevin Youkilis|קווין יוקיליס
+Khabib Nurmagomedov|חביב נורמגומדוב
+Khaby Lame|קאבי לאם
+Khalid Abdalla|ח'אלד עבדאללה
+Khalid Al Ameri|ח'אלד אל עאמרי
+Khamzat Chimaev|חמזת צ'ימאייב
+Kiana Ledé|קיאנה לדה
+Kid Cudi|קיד קאדי
+Kim Kardashian|קים קרדשיאן
+Kimiko Glenn|קימיקו גלן
+Kimya Dawson|קימיה דוסון
+Kirk Acevedo|קירק אסבדו
+Kirsten Dunst|קירסטן דאנסט
+Konstantin Kisin|קונסטנטין קיסין
+Kristen Schaal|קריסטן שאל
+Kristen Stewart|קריסטן סטיוארט
+Kristin Chenoweth|קריסטין צ'נוות'
+Kumail Nanjiani|קומייל ננג'יאני
+Kurtis Conner|קרטיס קונר
+Kyle Kuzma|קייל קוזמה
+Kylie Jenner|קיילי ג'נר
+Kyrie Irving|קיירי אירווינג
+Laila Lalami|לילא לעלמי
+Lake Bell|לייק בל
+Lamine Yamal|לאמין ימאל
+Lana Del Rey|לנה דל ריי
+Lance Bass|לאנס באס
+Larry Charles|לארי צ'ארלס
+Larry Klein|לארי קליין
+Laura Benanti|לורה בננטי
+Laura Dern|לורה דרן
+Laura Silverman|לורה סילברמן
+Laura Whitmore|לורה ויטמור
+Laurel Halo|לורל היילו
+Lauren Jauregui|לורן חאוריגי
+Lawrence Bender|לורנס בנדר
+Layshia Clarendon|לישה קלרנדון
+Lea Michele|ליה מישל
+Léa Seydoux|לאה סיידו
+Leanne Betasamosake Simpson|ליאן בטסמוסקה סימפסון
+LeBron James|לברון ג'יימס
+Lee Goldberg|לי גולדברג
+Lee Kern|לי קרן
+Leigh-Anne Pinnock|לי-אן פינוק
+Leïla Bekhti|ליילה בקטי
+Lena Headey|לינה הידי
+Léna Situations|לנה סיטואסיון
+Lena Waithe|לינה וייט'
+Lenny Abrahamson|לני אברהמסון
+Lewis Hamilton|לואיס המילטון
+Liam Cunningham|ליאם קנינגהם
+Libby Amber Walker|ליבי אמבר ווקר
+Liev Schreiber|ליב שרייבר
+Lilaq Logan|לילק לוגן
+Lili Reinhart|לילי ריינהארט
+Lily Gladstone|לילי גלדסטון
+Linda Sarsour|לינדה סרסור
+Lindy Robbins|לינדי רובינס
+Lionel Shriver|ליונל שרייבר
+Lior Raz|ליאור רז
+Lisa Barr|ליסה בר
+Lisa Edelstein|ליסה אדלשטיין
+Lisa Ko|ליסה קו
+Liz Garbus|ליז גרבוס
+Liza Koshy|לייזה קושי
+Lizzo|ליזו
+Lizzy Savetsky|ליזי סבצקי
+Loay Alshareef|לואי אלשריף
+Lola Kirke|לולה קירק
+Lola Tung|לולה טאנג
+Lolly Adefope|לולי אדפופה
+Lorde|לורד
+Lotfy Labib|לוטפי לביב
+Louis Theroux|לואי ת'רו
+Louisa Jacobson|לואיזה ג'ייקובסון
+Lowkey|לואוקי
+Lucy Dacus|לוסי דאקוס
+Lucy Spraggan|לוסי ספראגן
+Luigi Lo Cascio|לואיג'י לו קשו
+Luis Tosar|לואיס טוסאר
+Luna Li|לונה לי
+Lupita Nyong'o|לופיטה ניונגו
+Lynn Roth|לין רות'
+M. Shadows|מ. שאדוז
+Macklemore|מקלמור
+Madeline Brewer|מדלין ברואר
+Madonna|מדונה
+Mae Martin|מיי מרטין
+Mahershala Ali|מהרשלה עלי
+Mahira Khan|מהירה חאן
+Mahmoud Abdul-Rauf|מחמוד עבדול-ראוף
+Malala Yousafzai|מלאלה יוספזאי
+Mandana Dayani|מנדנה דיאני
+Mandla Mandela|מנדלה מנדלה
+Mandy Patinkin|מנדי פטינקין
+Mara Wilson|מארה וילסון
+Marc Brownstein|מארק בראונסטין
+Marc Guggenheim|מארק גוגנהיים
+Marc Rebillet|מארק רבייה
+Marcia Cross|מרסיה קרוס
+Marco Bellocchio|מרקו בלוקיו
+Marcus Thuram|מרקוס תוראם
+Mare Winningham|מייר ויניגהם
+Margaret Cho|מרגרט צ'ו
+Maria Cornejo|מריה קורנחו
+Mariana Mortágua|מריאנה מורטגואה
+Marika Hackman|מריקה הקמן
+MARINA|מרינה
+Marina Warner|מרינה וורנר
+Marisa Tomei|מריסה טומיי
+Mark Feuerstein|מארק פוירשטיין
+Mark Hamill|מארק המיל
+Mark O'Connell|מארק אוקונל
+Mark Ronson|מארק רונסון
+Mark Ruffalo|מארק רפאלו
+Mark Rylance|מארק ריילנס
+Mark Schiff|מארק שיף
+Mark Zuckerberg|מארק צוקרברג
+Markiplier|מרקיפלייר
+Martin Short|מרטין שורט
+Martin Starr|מרטין סטאר
+Martyn Ware|מרטין וור
+Mary Elizabeth Winstead|מרי אליזבת וינסטד
+Mary Gaitskill|מרי גייטסקיל
+Mary Harron|מרי הארון
+Mary McCormack|מרי מקורמק
+Maryam Saleh|מרים סאלח
+Mason Bates|מייסון בייטס
+Matisyahu|מתיסיהו
+Matt Bernstein|מאט ברנסטין
+Matt Haig|מאט הייג
+Matt Lucas|מאט לוקאס
+Matt McGorry|מאט מקגורי
+Matteo Garrone|מתאו גארונה
+Matthew Weiner|מת'יו ויינר
+Maureen Lipman|מורין ליפמן
+Maurice Louca|מוריס לוקה
+Maverick Sabre|מאבריק סייבר
+Max Greenfield|מקס גרינפילד
+Max Porter|מקס פורטר
+Maxine Peake|מקסין פיק
+Maxwell Jenkins|מקסוול ג'נקינס
+May Calamawy|מיי קלאמאווי
+Maya Abdallah|מאיה עבדאללה
+Mayim Bialik|מים ביאליק
+Maysoon Zayid|מייסון זאיד
+Maz Jobrani|מאז ג'וברני
+Medhat Saleh|מדחת סאלח
+Megan Stalter|מייגן סטלטר
+Mehdi Hasan|מהדי חסן
+Mei Semones|מיי סמונס
+Mekhi Phifer|מקאי פייפר
+Melanie Martinez|מלאני מרטינז
+Melinda Strauss|מלינדה שטראוס
+Melissa Barrera|מליסה בררה
+Melissa Chapman|מליסה צ'פמן
+Melly Goeslaw|מלי גוסלאו
+Mercedes Morán|מרסדס מוראן
+Mesut Özil|מסוט אוזיל
+Mia Khalifa|מיה ח'ליפה
+Mica Levi|מיקה לוי
+Michael Aloni|מיכאל אלוני
+Michael Bennett|מייקל בנט
+Michael Douglas|מייקל דאגלס
+Michael Malarkey|מייקל מלרקי
+Michael McKean|מייקל מקין
+Michael Moore|מייקל מור
+Michael Porter Jr.|מייקל פורטר ג'וניור
+Michael Rapaport|מייקל רפפורט
+Michael Rosen|מייקל רוזן
+Michael Rosenbaum|מייקל רוזנבאום
+Michael Shannon|מייקל שאנון
+Michael Solomonov|מייקל סולומונוב
+Michael Stipe|מייקל סטייפ
+Michael Winterbottom|מייקל וינטרבוטום
+Michelle Alexander|מישל אלכסנדר
+Michelle de Kretser|מישל דה קרצר
+Michelle Hurd|מישל הרד
+Michelle Stafford|מישל סטאפורד
+Michelle Wolf|מישל וולף
+Miguel|מיגל
+Mike "The Miz" Mizanin|מייק "דה מיז" מיזנין
+Mike Burstyn|מייק בורשטיין
+Mike Farrell|מייק פארל
+Mike Leigh|מייק לי
+Mike O'Malley|מייק אומאלי
+Mikey Greenblatt|מייקי גרינבלט
+Mila Kunis|מילה קוניס
+Milla Jovovich|מילה יובוביץ'
+Milo Machado-Graner|מילו מצ'אדו-גרנר
+Mira Nair|מירה נאיר
+Mira Sorvino|מירה סורבינו
+Miranda July|מירנדה ג'ולי
+Miriam Margolyes|מרים מרגוליס
+Miriam Toews|מרים טייבז
+Misan Harriman|מיסאן הרימן
+Misha Collins|מישה קולינס
+Mo Amer|מו עאמר
+Modi Rosenfeld|מודי רוזנפלד
+Mohamad Kabiya|מוחמד כעביה
+Mohamed Diab|מוחמד דיאב
+Mohamed Elneny|מוחמד אלנני
+Mohamed Salah|מוחמד סלאח
+Mohammed El-Kurd|מוחמד אל-כורד
+Mohsin Hamid|מוחסין חמיד
+Molly Crabapple|מולי קראבאפל
+Monet McMichael|מונה מקמייקל
+Monica Ali|מוניקה עלי
+Monica Piper|מוניקה פייפר
+Monique Powell|מוניק פאוול
+Montana Tucker|מונטנה טאקר
+Morgan Raum|מורגן ראום
+Morgan Spector|מורגן ספקטור
+Mosab Hassan Yousef|מוסאב חסן יוסף
+Mr Hudson|מיסטר הדסון
+Ms. Rachel|מיס רייצ'ל
+Muhammad Rizwan|מוחמד ריזוואן
+Muhammad Zoabi|מוחמד זועבי
+Murray Bartlett|מארי בארטלט
+Mykki Blanco|מיקי בלנקו
+Nabil Fekir|נביל פקיר
+Nabila Ebeid|נבילה עביד
+Nadah El Shazly|נדא א-שאזלי
+Nadav Lapid|נדב לפיד
+Nadine Shah|נדין שאה
+Nahuel Pérez Biscayart|נאוול פרס ביסקיארט
+Nala Sinephro|נאלה סינפרו
+Nan Goldin|נאן גולדין
+Naomi Klein|נעמי קליין
+Naomi Scott|נעמי סקוט
+Nas Daily|נאס דיילי
+Naseeruddin Shah|נסירודין שאה
+Nasser Al-Rayess|נאסר א-ראיס
+Natalie Diaz|נטלי דיאז
+Natalie Merchant|נטלי מרצ'נט
+Natalie Portman|נטלי פורטמן
+Natasha Cloud|נטשה קלאוד
+Natasha Rothwell|נטשה רות'וול
+Nathaniel Buzolic|נתניאל בוזוליץ'
+Ncuti Gatwa|שוטי גטווה
+Nelly Furtado|נלי פורטדו
+Neneh Cherry|ננה צ'רי
+Newsha Khalaj|ניושה ח'לאג'
+Nia DaCosta|ניה דקוסטה
+Niall Ferguson|ניל פרגוסון
+Nicholas Sparks|ניקולס ספארקס
+Nick Hakim|ניק חכים
+Nick León|ניק לאון
+Nick Lowery|ניק לאורי
+Nicola Coughlan|ניקולה קוכלן
+Nicolás Jaar|ניקולס ז'אר
+Nicole Holofcener|ניקול הולופסנר
+Nicole Rafiee|ניקול רפיעי
+Nigel Lythgoe|נייג'ל לית'גו
+Nikesh Shukla|ניקש שוקלה
+Nikki Glaser|ניקי גלייזר
+Nikki Hiltz|ניקי הילץ
+Nilüfer Yanya|נילופר יאניה
+Nina Dobrev|נינה דוברב
+Noa Kirel|נועה קירל
+Noa Tishby|נועה תשבי
+Noah "40" Shebib|נואה "40" שביב
+Noah "Westside Gravy" Shufutinsky|נואה "ווסטסייד גרייבי" שופוטינסקי
+Noah Schnapp|נואה שנאפ
+Noah Wyle|נואה וויילי
+Noam Shuster-Eliassi|נועם שוסטר-אליאסי
+Noémie Merlant|נועמי מרלן
+Noga Erez|נגה ארז
+Noor Tagouri|נור תגורי
+Nora Fatehi|נורה פתחי
+Norman Finkelstein|נורמן פינקלשטיין
+Noussair Mazraoui|נוסייר מזראווי
+Noy Leyb|נוי לייב
+Ocean Vuong|אושן וונג
+Octavia Spencer|אוקטביה ספנסר
+Oded Fehr|עודד פהר
+Odeya Rush|אודיה רש
+Olesya Rulin|אולסיה רולין
+Olivia Colman|אוליביה קולמן
+Olivia Cooke|אוליביה קוק
+Olivia Rodrigo|אוליביה רודריגו
+Olivia Wilde|אוליביה ויילד
+Omar Apollo|עומר אפולו
+Omar Araby|עומר עראבי
+Omar Metwally|עומר מטוואלי
+Omar Sy|עומאר סי
+Omer Adam|עומר אדם
+Omri Casspi|עומרי כספי
+Ons Jabeur|אונס ג'אבר
+Oren Moverman|אורן מוברמן
+Oriana LaRusso|אוריאנה לרוסו
+Orlando Bloom|אורלנדו בלום
+Oscar Isaac|אוסקר אייזק
+Ousmane Dembélé|אוסמן דמבלה
+Owen Jones|אוון ג'ונס
+Pablo Chill-E|פבלו צ'יל-אי
+Paddy McCorry|פאדי מקורי
+Padma Lakshmi|פדמה לקשמי
+Paloma Elsesser|פלומה אלססר
+Paloma Faith|פלומה פיית'
+Pankaj Mishra|פנקג' מישרה
+Paris Paloma|פריס פלומה
+Patricia Heaton|פטרישיה היטון
+Patricia López Arnaiz|פטריסיה לופס ארנאיס
+Patrick Bruel|פטריק ברואל
+Patti LuPone|פטי לופון
+Patti Smith|פטי סמית'
+Patty Jenkins|פטי ג'נקינס
+Paul Graham|פול גרהם
+Paul Laverty|פול לאברטי
+Paul McCrane|פול מקריין
+Paul Pogba|פול פוגבה
+Paul Walter Hauser|פול וולטר האוזר
+Paul Weller|פול ולר
+Payal Kapadia|פאיאל קפדיה
+Pearl Mackie|פרל מאקי
+Pedro Almodóvar|פדרו אלמודובר
+Pedro Pascal|פדרו פסקל
+Pep Guardiola|פפ גווארדיולה
+Percival Everett|פרסיבל אוורט
+Peter Berg|פיטר ברג
+Peter Carey|פיטר קארי
+Peter Frampton|פיטר פרמפטון
+Peter Gabriel|פיטר גבריאל
+Peter Lenkov|פיטר לנקוב
+Peter Mullan|פיטר מולן
+Peter Riegert|פיטר ריגרט
+Peter Rosenberg|פיטר רוזנברג
+Peter Sarsgaard|פיטר סארסגארד
+Peter Straughan|פיטר סטרון
+Phil Rosenthal|פיל רוזנטל
+Philippe Torreton|פיליפ טורטון
+Phoebe Bridgers|פיבי ברידג'רס
+Phyllis Nagy|פיליס נאג'י
+Piers Morgan|פירס מורגן
+Pink|פינק
+PinkPantheress|פינקפנתרס
+Pokimane|פוקימיין
+Polly Samson|פולי סמסון
+Poorna Jagannathan|פורנה ג'גנתן
+Pope Francis|האפיפיור פרנציסקוס
+Poppy Delevingne|פופי דלווין
+Prabal Gurung|פרבל גורונג
+Priyanka Chopra Jonas|פריאנקה צ'ופרה ג'ונאס
+Quannah Chasinghorse|קוואנה צ'ייסינגהורס
+Quentin Tarantino|קוונטין טרנטינו
+Quinta Brunson|קווינטה ברונסון
+R.J. Cutler|אר ג'יי קטלר
+Rachel Bloom|רייצ'ל בלום
+Rachel Chavkin|רייצ'ל צ'בקין
+Rachel Johnson|רייצ'ל ג'ונסון
+Rachel Kushner|רייצ'ל קושנר
+Rachel McAdams|רייצ'ל מקאדמס
+Rachel Riley|רייצ'ל ריילי
+Rachel Sennott|רייצ'ל סנוט
+Rachel Zegler|רייצ'ל זגלר
+Raffi|ראפי
+Ralph Fiennes|רייף פיינס
+Ramy Youssef|רמי יוסף
+Ran Harnevo|רן הרנבו
+Randa Jarrar|רנדה ג'ראר
+Raphaël Enthoven|רפאל אנתובן
+Raven Leilani|רייבן ליילני
+Rebecca De Mornay|רבקה דה מורניי
+Rebecca Hall|רבקה הול
+Regina Spektor|רג'ינה ספקטור
+Rejjie Snow|רג'י סנואו
+Renaud|רנו
+Reneé Rapp|רנה ראפ
+Residente|רזידנטה
+Richard Ashcroft|ריצ'רד אשקרופט
+Richard Dawkins|ריצ'רד דוקינס
+Richard Gere|ריצ'רד גיר
+Richard Jenkins|ריצ'רד ג'נקינס
+Richard Kind|ריצ'רד קיינד
+Richard Lewis|ריצ'רד לואיס
+Richie Keen|ריצ'י קין
+Rick Hoffman|ריק הופמן
+Ricki Lake|ריקי לייק
+Rihanna|ריהאנה
+Rima Hassan|רימא חסן
+Rina Sawayama|רינה סוואיאמה
+Rita Ora|ריטה אורה
+Riyad Mahrez|ריאד מחרז
+Riz Ahmed|ריז אחמד
+Rob Morrow|רוב מורו
+Rob Rinder|רוב רינדר
+Rob Schneider|רוב שניידר
+Robert Lantos|רוברט לנטוס
+Robert Macfarlane|רוברט מקפרלן
+Robert Smigel|רוברט סמייגל
+Robin Campillo|רובן קמפיו
+Robin D. G. Kelley|רובין ד' ג' קלי
+Rod Liddle|רוד לידל
+Rod Lurie|רוד לוריא
+Roger Kumble|רוג'ר קאמבל
+Roger Waters|רוג'ר ווטרס
+Roma Downey|רומה דאוני
+Ron Mix|רון מיקס
+Ron Perlman|רון פרלמן
+Rona-Lee Shimon|רונה-לי שמעון
+Ronen Rubinstein|רונן רובינשטיין
+Rooney Mara|רוני מארה
+Rosanna Arquette|רוזאנה ארקט
+Rosario Dawson|רוזריו דוסון
+Roseanne Barr|רוזאן בר
+Rosie O'Donnell|רוזי אודונל
+Rowan Blanchard|רואן בלנשרד
+Ruben Östlund|רובן אוסטלונד
+Rudy Rochman|רודי רוחמן
+Rupi Kaur|רופי קאור
+Ruth Negga|רות נגה
+Ryan Braun|ריאן בראון
+Ryan Cabrera|ריאן קבררה
+Ryan Coogler|ריאן קוגלר
+Ryan Murphy|ריאן מרפי
+Sacha Baron Cohen|סשה ברון כהן
+Sadio Mané|סאדיו מאנה
+Saint Levant|סיינט לבנט
+Sal Iacono|סאל יאקונו
+Salama Mohamed|סלאמה מוחמד
+Sally Rooney|סאלי רוני
+Salma Shawa|סלמא שאווא
+Salvador Sobral|סלבדור סובראל
+Sam Fender|סם פנדר
+Sam Harris|סם האריס
+Sam Levinson|סם לוינסון
+Sam Richardson|סם ריצ'רדסון
+Sam Trammell|סם טראמל
+Samantha Ronson|סמנתה רונסון
+Sami Tamimi|סמי תמימי
+Sami Zayn|סמי זיין
+Sammy Obeid|סמי עובייד
+Sandra Bernhard|סנדרה ברנהרד
+Sandra Oh|סנדרה או
+Sandy Chamoun|סנדי שמעון
+Saoirse-Monica Jackson|סירשה-מוניקה ג'קסון
+Sara Ramirez|שרה רמירז
+Sarah Cooper|שרה קופר
+Sarah Michelle Gellar|שרה מישל גלר
+Sarah Paulson|שרה פולסון
+Sarah Schauer|שרה שאואר
+Sarah Schulman|שרה שולמן
+Sarah Sherman|שרה שרמן
+Sarah Silverman|שרה סילברמן
+Sarah Snook|שרה סנוק
+Saraya-Jade Bevis|סראיה-ג'ייד בוויס
+Sarita Choudhury|סריטה צ'ודהורי
+Sasha Alexander|סשה אלכסנדר
+Saul Williams|סול וויליאמס
+Sawsan Badr|סאוסן בדר
+Scarlett Johansson|סקרלט ג'והנסון
+Scooter Braun|סקוטר בראון
+Scott Weinger|סקוט ויינגר
+Sean Combs|שון קומבס
+Sean Ono Lennon|שון אונו לנון
+Sebastian Roché|סבסטיאן רושה
+Sebastián Silva|סבסטיאן סילבה
+Selena Gomez|סלינה גומז
+Selma Blair|סלמה בלייר
+Selma Dabbagh|סלמא דבאע'
+Seth Meyers|סת' מאיירס
+Shai Davidai|שי דוידאי
+Shailene Woodley|שיילין וודלי
+Shaka King|שאקה קינג
+Shannen Doherty|שאנן דוהרטי
+Sharon Osbourne|שרון אוסבורן
+Sharon Stone|שרון סטון
+Shaun King|שון קינג
+Shaun Toub|שון טוב
+Shawn Green|שון גרין
+Shawn Levy|שון לוי
+Shawn Mendes|שון מנדס
+Sheila Nazarian|שילה נזריאן
+Shelly Peiken|שלי פייקן
+Shepard Fairey|שפרד פיירי
+Sherry Cola|שרי קולה
+Shira Haas|שירה האס
+Shirley Manson|שירלי מנסון
+Siggy Flicker|סיגי פליקר
+Simon Helberg|סיימון הלברג
+Simon Rex|סיימון רקס
+Simon Sebag Montefiore|סיימון סבאג מונטיפיורי
+Simone Ashley|סימון אשלי
+Simu Liu|סימו ליו
+Sinéad Gleeson|שינייד גליסון
+Skylar Astin|סקיילר אסטין
+Smino|סמינו
+Snoh Aalegra|סנו אלגרה
+Sofia Richie|סופיה ריצ'י
+Solmaz Sharif|סולמאז שריף
+Sonam Kapoor|סונם קאפור
+Sophia Bush|סופיה בוש
+Spencer Garrett|ספנסר גארט
+Stacey Sher|סטייסי שר
+Stanley Tucci|סטנלי טוצ'י
+Stella Donnelly|סטלה דונלי
+Stephen Dillane|סטיבן דילן
+Stephen Fry|סטיבן פריי
+Stephen Hill|סטיבן היל
+Steve Coogan|סטיב קוגן
+Steve Jablonsky|סטיב ג'בלונסקי
+Steve Levitan|סטיב לויתן
+Steven Berkoff|סטיבן ברקוף
+Steven Price|סטיבן פרייס
+Steven Spielberg|סטיבן ספילברג
+Steven Weber|סטיבן ובר
+Sting|סטינג
+Subhi Taha|סובחי טאהא
+Suranne Jones|סוראן ג'ונס
+Susan Abulhawa|סוזן אבולהווא
+Susan Sarandon|סוזן סרנדון
+Swann Arlaud|סוואן ארלו
+Swara Bhaskar|סווארה בהאסקר
+Swell Ariel Or|סוול אריאל אור
+Ta-Nehisi Coates|טא-נהיסי קואטס
+Tahar Rahim|טאהר רחים
+Tahj Mowry|טאג' מאורי
+Taika Waititi|טאיקה וואיטיטי
+Talib Kweli|טאליב קוואלי
+Tamer Abu Ghazaleh|תאמר אבו ע'זאלה
+Tanika Gupta|טניקה גופטה
+Tarek El-Erian|טארק אל-עריאן
+Tarek Lotfy|טארק לוטפי
+Tarkan|טרקאן
+Tatiana Maslany|טטיאנה מסלני
+Tavi Gevinson|טאבי גווינסון
+Taylor Dayne|טיילור דיין
+Taylor Tomlinson|טיילור טומלינסון
+Téa Obreht|טיאה אוברהט
+Ted Nivison|טד ניביסון
+Tessa Thompson|טסה תומפסון
+The Miz|דה מיז
+The Weeknd|דה וויקנד
+Theo Von|תיאו וון
+Thom Yorke|תום יורק
+Tia Carrere|טיה קררה
+Tiffany Haddish|טיפאני האדיש
+Tilda Swinton|טילדה סווינטון
+Tim Dillon|טים דילון
+Tim Rice|טים רייס
+Titus Welliver|טיטוס וליבר
+Todd Haynes|טוד היינס
+Tom Arnold|טום ארנולד
+Tom Brady|טום בריידי
+Tom Conti|טום קונטי
+Tom Hardy|טום הארדי
+Tom Holland (historian)|טום הולנד (היסטוריון)
+Tom Morello|טום מורלו
+Tom Stoppard|טום סטופארד
+Tomas Alfredson|תומאס אלפרדסון
+Tomer Capone|תומר קאפון
+Toni Servillo|טוני סרווילו
+Tony Hale|טוני הייל
+Tony Kushner|טוני קושנר
+Tony Shalhoub|טוני שלהוב
+Torrey Peters|טורי פיטרס
+Tovah Feldshuh|טובה פלדשו
+Tove Styrke|טובה סטירקה
+Tracy-Ann Oberman|טרייסי-אן אוברמן
+Trevor Noah|טרבור נואה
+Troian Bellisario|טרויאן בליסריו
+Trudie Styler|טרודי סטיילר
+Tucker Carlson|טאקר קרלסון
+Tunde Adebimpe|טונדה אדבימפה
+Tyler Herro|טיילר הירו
+Tyler James Williams|טיילר ג'יימס וויליאמס
+Tyler Oakley|טיילר אוקלי
+Tyler Perry|טיילר פרי
+V (לשעבר Eve Ensler)|וי (לשעבר איב אנסלר)
+Valeria Golino|ולריה גולינו
+Valeria Luiselli|ולריה לואיסלי
+Valkyrae|ולקירי
+Vanessa Bayer|ונסה באייר
+Vanessa Feltz|ונסה פלץ
+Vanessa Marcil|ונסה מרסיל
+Vanessa Redgrave|ונסה רדגרייב
+Veronica Falcón|ורוניקה פלקון
+Vic Mensa|ויק מנסה
+Victoria Monét|ויקטוריה מונה
+Viet Thanh Nguyen|וייט טאן נגוין
+Viggo Mortensen|ויגו מורטנסן
+Vijay Iyer|ויג'יי אייר
+W. Kamau Bell|ו' קמאו בל
+Waad Al-Kateab|ועד אל-כתיאב
+Wale|וואלה
+Waleed Zuaiter|וליד זועיתר
+Wallace Shawn|וואלאס שון
+Wanda Sykes|וונדה סייקס
+Wendy Cope|ונדי קופ
+Will Ferrell|וויל פרל
+William Dalrymple|וויליאם דלרימפל
+Willie Gault|ווילי גולט
+Willie Salim|ווילי סלים
+Xavier Dolan|קסבייה דולן
+Yael Grobglas|יעל גרובגלס
+Yara Shahidi|יארה שהידי
+Yasemin Acar|יאסמין אג'אר
+Yasiin Bey|יאסין ביי
+Yasmine Al Massri|יסמין אל מסרי
+Yasmine Hamdan|יסמין חמדאן
+Yılmaz Erdoğan|יילמז ארדואן
+Yoav Davis|יואב דיוויס
+Yorgos Lanthimos|יורגוס לנתימוס
+Yoseph Haddad|יוסף חדאד
+Younes Bendjima|יונס בנג'ימה
+Yousra|יוסרא
+Yussef Dayes|יוסף דייס
+Yusuf / Cat Stevens|יוסוף / קט סטיבנס
+Yuval Abraham|יובל אברהם
+Yuval David|יובל דוד
+Yuval Raphael|יובל רפאל
+Yvan Attal|איוון אטל
+Zach Kornfeld|זאק קורנפלד
+Zach Sage Fox|זאק סייג' פוקס
+Zach Woods|זאק וודס
+Zachary Knighton|זאקרי נייטון
+Zachary Levi|זאקרי לוי
+Zack de la Rocha|זאק דה לה רוצ'ה
+Zack Snyder|זאק סניידר
+Zadie Smith|זיידי סמית'
+Zak George|זאק ג'ורג'
+Zakaria Aboukhlal|זכריה אבוחלאל
+Zara Larsson|זארה לארסון
+Zawe Ashton|זאווה אשטון
+Zayn Malik|זיין מאליק
+Zeid Hamdan|זייד חמדאן
+Ziggy Marley|זיגי מארלי
+Ziwe|זיווה
+Zoe Chao|זואי צ'או
+Zoe Lister-Jones|זואי ליסטר-ג'ונס
+Zoe Saldaña|זואי סלדנה
+Zoey Deutch|זואי דויטש
+Zosia Mamet|זושה מאמט
+Addison Rae|אדיסון ריי
+Adrien Brody|אדריאן ברודי
+Alicia Vikander|אליסיה ויקנדר
+Aliev Omar|עלייב עומר
+Allison Janney|אליסון ג'אני
+Anthony Hopkins|אנתוני הופקינס
+Ariana DeBose|אריאנה דבוז
+Bella Poarch|בלה פורץ'
+Beyoncé|ביונסה
+Brendan Fraser|ברנדן פרייזר
+Brent Rivera|ברנט ריברה
+Brie Larson|ברי לארסון
+Brooke Monk|ברוק מונק
+Carlos Feria|קרלוס פריה
+Casey Affleck|קייסי אפלק
+Charli D'Amelio|צ'רלי ד'אמליו
+Chris Brown|כריס בראון
+Cillian Murphy|קיליאן מרפי
+Cristiano Ronaldo|כריסטיאנו רונאלדו
+Da'Vine Joy Randolph|דווין ג'וי רנדולף
+Daniel Kaluuya|דניאל קלויה
+Demi Lovato|דמי לובאטו
+Dixie D'Amelio|דיקסי ד'אמליו
+Dominik Lipa|דומיניק ליפה
+Dwayne Johnson|דוויין ג'ונסון
+Ellen DeGeneres|אלן דג'נרס
+Frances McDormand|פרנסס מקדורמנד
+Gary Oldman|גארי אולדמן
+Hiroaki Nakabayashi|הירואקי נקביאשי
+Jason Derulo|ג'ייסון דרולו
+Jennie|ג'ני
+JoJo Siwa|ג'וג'ו סיווה
+Karol G|קרול ג'י
+Ke Huy Quan|קי הוי קוואן
+Kendall Jenner|קנדל ג'נר
+Kevin Hart|קווין הארט
+Khloé Kardashian|קלואי קרדשיאן
+Kieran Culkin|קירן קאלקין
+Kimberly Loaiza|קימברלי לואיזה
+Kourtney Kardashian|קורטני קרדשיאן
+Kristina Collins|קריסטינה קולינס
+Kylian Mbappé|קיליאן אמבפה
+Leonardo DiCaprio|לאונרדו דיקפריו
+Lionel Messi|ליונל מסי
+Lisa|ליסה
+Loren Gray|לורן גריי
+Meicy Villia|מייסי ויליה
+Michael Le|מייקל לה
+Michelle Yeoh|מישל יאו
+Mikey Madison|מייקי מדיסון
+Miley Cyrus|מיילי סיירוס
+MrBeast|מיסטר ביסט
+Neymar|ניימאר
+Niana Guerrero|ניאנה גררו
+Priyanka Chopra|פריאנקה צ'ופרה
+Rami Malek|ראמי מאלק
+Regina King|רג'ינה קינג
+Renée Zellweger|רנה זלווגר
+Ria Ricis|ריה ריסיס
+Robert Downey Jr.|רוברט דאוני ג'וניור
+Rosé|רוזה
+Sam Rockwell|סם רוקוול
+Shakira|שאקירה
+Shraddha Kapoor|שרדהה קאפור
+Snoop Dogg|סנופ דוג
+Taylor Swift|טיילור סוויפט
+Troy Kotsur|טרוי קוצור
+Vin Diesel|וין דיזל
+Viola Davis|ויולה דייוויס
+Virat Kohli|ויראט קוהלי
+Will Smith|וויל סמית'
+Youn Yuh-jung|יון יו-ג'ונג
+Younes Zarou|יונס זארו
+Zach King|זאק קינג
+Zendaya|זנדאיה`.split('\n').map(l=>{const i=l.indexOf('|');return [l.slice(0,i),l.slice(i+1)]}):[]);
+// Hebrew display name with the original spelling underneath; other languages show the original only
+const WS_NM=(n,sub=true)=>{const he=WS_NAMES.get(n);const e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));return he?e(he)+(sub?`<small class="en" dir="ltr">${e(n)}</small>`:''):e(n)};
 const WS_T=(()=>{
   if(WS_LANG!=='en')return s=>s;
   const D={};WS_DICT.split('\n').forEach(l=>{const i=l.indexOf('|');if(i>0)D[l.slice(0,i)]=l.slice(i+1)});
@@ -3912,7 +5303,7 @@ const finalize=o=>{
   o.reg=regOf(o.name);
   o.key=o.p&&o.i?'B':o.p?'P'+o.p:'I'+o.i;
   o.score=o.i-o.p;
-  o.hay=(o.name+' '+o.prof+(WS_LANG==='en'?' '+WS_T(o.prof):'')).toLowerCase();
+  o.hay=(o.name+' '+(WS_NAMES.get(o.name)||'')+' '+o.prof+(WS_LANG==='en'?' '+WS_T(o.prof):'')).toLowerCase();
   o.srcs=[o.pb,o.ib].filter(Boolean).map(srcOf);
   return o;
 };
@@ -3966,7 +5357,7 @@ function rowHTML(o){
   const basis=o.key==='B'?`פלסטיני: ${o.pb} · ישראלי: ${o.ib}`:(o.pb||o.ib);
   const pf=o.p?`<i class="ln p" style="width:${o.p*15}%"></i><i class="dot p" style="left:${50+o.p*15}%"></i>`:'';
   const inf=o.i?`<i class="ln i" style="width:${o.i*15}%"></i><i class="dot i" style="left:${50-o.i*15}%"></i>`:'';
-  return `<li class="row"><div class="who"><bdi class="nm">${esc(o.name)}</bdi><span class="pf">${esc(o.prof)}</span><span class="bs">${esc(basis)}${o.added?` · <span class="new">נוסף ב-${esc(o.added)}</span>`:''}${linksOf(o)}</span></div>`+
+  return `<li class="row"><div class="who"><bdi class="nm">${WS_NM(o.name)}</bdi><span class="pf">${esc(o.prof)}</span><span class="bs">${esc(basis)}${o.added?` · <span class="new">נוסף ב-${esc(o.added)}</span>`:''}${linksOf(o)}</span></div>`+
     `<div class="sc"><div class="axisrow"><span class="flag fi" title="ישראל"></span><div class="track" role="img" aria-label="${LV[o.key]}">${pf}${inf}</div><span class="flag fp" title="פלסטין"></span></div><span class="lv ${side}">${LV[o.key]}</span></div></li>`;
 }
 function render(){
@@ -3999,7 +5390,7 @@ $('ftoggle').addEventListener('click',()=>{
 });
 $('langbtn').innerHTML=WS_LANG==='en'?'<svg class="lf" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#fff"/><rect y="4" width="60" height="5" fill="#0038b8"/><rect y="31" width="60" height="5" fill="#0038b8"/><path d="M30 12.5l6.5 11.25h-13zM30 27.5l-6.5-11.25h13z" fill="none" stroke="#0038b8" stroke-width="1.6"/></svg><span>עב</span>':'<svg class="lf" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span>';
 // site version and database date: bump WS_VER on every site update, WS_DB when the data changes
-const WS_VER='3.6', WS_DB='2026-12';
+const WS_VER='3.7', WS_DB='2026-12';
 {const [y,m]=WS_DB.split('-').map(Number);const d=new Date(y,m-1,1).toLocaleDateString(WS_LANG==='en'?'en':'he',{month:'long',year:'numeric'});
  $('ver').textContent=WS_LANG==='en'?`Version ${WS_VER} · Database updated: ${d}`:`גרסה ${WS_VER} · המאגר עודכן: ${d}`;}
 $('langbtn').addEventListener('click',()=>{
@@ -4258,7 +5649,7 @@ function renderTop(){
     const side=key==='S'?'s':key==='B'?'b':o.p?'p':'i';
     const label=key==='S'?'לא התבטא/ה':LV[key];
     const basis=o?(key==='B'?`פלסטיני: ${o.pb} · ישראלי: ${o.ib}`:(o.pb||o.ib)):(t.note||'לא נמצאה התבטאות פומבית בסריקה');
-    return `<li class="row"><div class="who"><bdi class="nm"><span class="rk">${rank}</span>${esc(t.name)}</bdi><span class="pf">${t.pf==='UK'?'':esc(t.prof)+' · '}${t.pf==='UK'?'':t.pf==='OS'?'אוסקר '+t.fol:t.fol+' מיליון עוקבים ב'+(t.pf==='IG'?'אינסטגרם':'טיקטוק')}</span><span class="bs">${esc(basis)}</span></div>`+
+    return `<li class="row"><div class="who"><bdi class="nm"><span class="rk">${rank}</span>${WS_NM(t.name)}</bdi><span class="pf">${t.pf==='UK'?'':esc(t.prof)+' · '}${t.pf==='UK'?'':t.pf==='OS'?'אוסקר '+t.fol:t.fol+' מיליון עוקבים ב'+(t.pf==='IG'?'אינסטגרם':'טיקטוק')}</span><span class="bs">${esc(basis)}</span></div>`+
       `<div class="sc"><div class="axisrow"><span class="flag fi"></span><div class="track" role="img" aria-label="${label}">${mark}</div><span class="flag fp"></span></div><span class="lv ${side}">${label}</span></div></li>`;
   }).join('');
 }
@@ -4384,7 +5775,7 @@ function renderInsights(){
   const inf=[];PEOPLE.forEach(o=>{if(o.key==='B')return;let m=0,net='';NETS.forEach(([k,l])=>{const f=netOf(o).includes(k)?folOf(o,k):0;if(f>m){m=f;net=l}});if(m)inf.push({o,m,net})});
   const all=$('ins-all').checked;
   const top=side=>{const r=inf.filter(x=>(side==='p'?x.o.p:x.o.i)&&(all||Math.max(x.o.p,x.o.i)>=2)).sort((a,b)=>b.m-a.m).slice(0,10);const mx=r.length?r[0].m:1;
-    return r.map(x=>`<li><div class="t"><bdi>${esc(x.o.name)}</bdi><span class="n">${x.m}</span></div><div class="bar"><i style="width:${Math.max(3,x.m/mx*100)}%;background:var(--${side==='p'?'pal':'isr'})"></i></div><small>${esc(x.net)} · ${LV[x.o.key]}</small></li>`).join('')};
+    return r.map(x=>`<li><div class="t"><bdi>${WS_NM(x.o.name,false)}</bdi><span class="n">${x.m}</span></div><div class="bar"><i style="width:${Math.max(3,x.m/mx*100)}%;background:var(--${side==='p'?'pal':'isr'})"></i></div><small>${esc(x.net)} · ${LV[x.o.key]}</small></li>`).join('')};
   $('ins-top-p').innerHTML=top('p');$('ins-top-i').innerHTML=top('i');
   $('ins-nets').innerHTML=NETS.map(([k,l])=>{let P=0,I=0,fP=0,fI=0;PEOPLE.forEach(o=>{if(o.key==='B'||!netOf(o).includes(k))return;const f=folOf(o,k);if(o.p){P++;fP+=f}else{I++;fI+=f}});const n=P+I;if(n<3)return '';
     const lead=P===I?'שקול':P>I?'נוטה לצד הפלסטיני':'נוטה לצד הישראלי';
