@@ -333,6 +333,9 @@ select{border-radius:0;border:0;border-bottom:1px solid var(--muted);background:
 .howrow .how.about summary{padding:8px 16px;font-size:inherit;color:var(--fg)}
 .how-body{text-align:start}
 .san-cards{display:flex;flex-direction:column;gap:16px}
+.civh{font-family:var(--display);font-weight:800;font-size:1.5rem;margin:34px 0 0}
+.civsrc{margin:0;font-size:.8rem;color:var(--muted)}
+.civsrc a{color:inherit}
 .sanl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
 .sanl li{display:flex;flex-direction:column;gap:3px;padding:12px 0;border-top:1px solid var(--card-line)}
 .sanl li:first-child{border-top:0;padding-top:0}
@@ -531,6 +534,10 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
     <p class="lead">צעדי ענישה והגבלה שמדינות נקטו נגד ישראל מאז 7 באוקטובר 2023, מקובצים לפי סוג הצעד. צעדים שהוכרזו וטרם נכנסו לתוקף מסומנים "מתוכנן".</p>
     <div class="ins-grid" id="san-stats"></div>
     <div id="san-cards" class="san-cards"></div>
+    <h2 class="civh">יוזמות לא ממשלתיות</h2>
+    <p class="lead">החלטות של אוניברסיטאות ושל איגודי עובדים, לא של ממשלות. הן מוצגות כאן בנפרד ואינן משפיעות על סיווג המדינה.</p>
+    <div class="ins-grid" id="civ-stats"></div>
+    <div id="civ-cards" class="san-cards"></div>
     <p class="hint">המקור העיקרי: מפת הסנקציות של JPPI, בתוספת דיווחי חדשות. סנקציות האיחוד האירופי על מתנחלים התקבלו פה אחד ולכן לא שויכו למדינות בודדות. נכון לדצמבר 2026.</p>
   </div>
   <footer class="credit">עוד פרוייקט מבית היוצר של איתמר ורעמסס<div class="ver" id="ver"></div></footer>
@@ -1675,7 +1682,47 @@ X (טוויטר)|X (Twitter)
 זמרת אופרה|Opera singer
 זמר ומנחה|Singer and presenter
 היסטוריונית|Historian
-פעיל, חתן פרס נובל לשלום|Activist, Nobel Peace Prize laureate`;
+פעיל, חתן פרס נובל לשלום|Activist, Nobel Peace Prize laureate
+ועד הרקטורים CRUE (# אוניברסיטאות) השעה הסכמים עם אוניברסיטאות ישראליות (מאי #); כך גם גרנדה, ולנסיה, ברצלונה ואוביידו|The rectors' conference CRUE (# universities) suspended agreements with Israeli universities (May #); so did Granada, Valencia, Barcelona and Oviedo
+טריניטי קולג׳ דבלין ניתק קשרים עם אוניברסיטאות ישראליות ומשך השקעות (יוני #); המכללה הלאומית לאמנות ועיצוב הצטרפה (אוקטובר #)|Trinity College Dublin cut ties with Israeli universities and divested (June #); the National College of Art and Design followed (October #)
+אוניברסיטת גנט ניתקה קשרים עם כל האוניברסיטאות הישראליות (מאי #); ULB, אנטוורפן, VUB ולייז׳ השעו הסכמים|Ghent University cut ties with all Israeli universities (May #); ULB, Antwerp, VUB and Liège suspended agreements
+אוניברסיטת אוטרכט הכריזה על חרם עד להודעה חדשה (ספטמבר #); אמסטרדם, ראדבאוד, דלפט, ארסמוס וטילבורג השעו שיתופי פעולה|Utrecht University declared a boycott until further notice (September #); Amsterdam, Radboud, Delft, Erasmus and Tilburg suspended collaborations
+OsloMet, ברגן, סטוונגר, נורד ודרום-מזרח נורבגיה סיימו או השעו הסכמים עם מוסדות ישראליים (#)|OsloMet, Bergen, Stavanger, Nord and South-Eastern Norway ended or suspended agreements with Israeli institutions (#)
+הסנאטים של מילאנו, בולוניה, ונציה, מסינה, פיזה ופאלרמו הצביעו לסיים או לא לחדש קשרים עם אוניברסיטאות ישראליות (# עד #)|The academic senates of Milan, Bologna, Venice, Messina, Pisa and Palermo voted to end or not renew ties with Israeli universities (# to #)
+ז׳נבה ולוזאן הפסיקו שיתופי פעולה עם האוניברסיטה העברית ועם אוניברסיטת תל אביב (יוני #)|Geneva and Lausanne stopped collaborations with the Hebrew University and Tel Aviv University (June #)
+קייפטאון, ונדה, UNISA, פורט הייר, נלסון מנדלה והכף המערבי התחייבו שלא לקיים קשרים עם אוניברסיטאות ישראליות (#)|Cape Town, Venda, UNISA, Fort Hare, Nelson Mandela and Western Cape committed to no ties with Israeli universities (#)
+אוניברסיטת לובליאנה הצביעה לסיים קשרים עם מוסדות ישראליים (ספטמבר #)|The University of Ljubljana voted to end ties with Israeli institutions (September #)
+אוניברסיטת הלסינקי השעתה חילופי סטודנטים עם האוניברסיטה העברית ועם אוניברסיטת תל אביב (יוני #)|The University of Helsinki suspended student exchanges with the Hebrew University and Tel Aviv University (June #)
+אוניברסיטת קמפינס ניתקה קשר עם הטכניון (ספטמבר #); אוניברסיטת סיארה ביטלה שותפות עם אוניברסיטת בן-גוריון (ינואר #)|The University of Campinas cut ties with the Technion (September #); the Federal University of Ceará cancelled its partnership with Ben-Gurion University (January #)
+UNAM הודיעה על השעיית קשרים עם אוניברסיטאות ישראליות (מאי #); CIDE ביטל הסכם עם אוניברסיטת תל אביב|UNAM announced it would suspend ties with Israeli universities (May #); CIDE revoked an agreement with Tel Aviv University
+הפקולטה לפילוסופיה באוניברסיטת צ׳ילה ביטלה הסכמים עם האוניברסיטה העברית ועם אוניברסיטת תל אביב (מאי #)|The Faculty of Philosophy at the University of Chile cancelled agreements with the Hebrew University and Tel Aviv University (May #)
+Sciences Po בורדו וסטרסבורג ביטלו הסכמי חילופי סטודנטים עם אוניברסיטאות ישראליות (#)|Sciences Po Bordeaux and Strasbourg cancelled student exchange agreements with Israeli universities (#)
+מרכז המחקר החברתי של אוניברסיטת קוימברה השעה שיתוף פעולה מדעי עם ישראל (ספטמבר #)|The Centre for Social Studies at the University of Coimbra suspended scientific cooperation with Israel (September #)
+אוניברסיטת וינדזור התחייבה שלא לקיים קשרים מוסדיים עם אוניברסיטאות ישראליות (יולי #)|The University of Windsor agreed to no institutional ties with Israeli universities (July #)
+Pitzer College ביטל הסכם שיתוף פעולה עם אוניברסיטת חיפה (אפריל #)|Pitzer College dropped a collaboration agreement with the University of Haifa (April #)
+אוניברסיטת ויקטוריה בוולינגטון משכה השקעות מאיגרות חוב וממניות ישראליות (ספטמבר #)|Victoria University of Wellington divested from Israeli bonds and shares (September #)
+אוניברסיטת קופנהגן הפסיקה להשקיע בחברות הפועלות בגדה המערבית (מאי #)|The University of Copenhagen halted investment in companies operating in the West Bank (May #)
+איגוד עובדי הנמלים היה בין יוזמי השביתה העולמית ב-# נמלים נגד משלוחי נשק, ובהם לישראל (# באוקטובר #)|The dockworkers' union was among the initiators of the global strike at # ports against arms shipments, including to Israel (# October #)
+עובדי נמל גנואה סירבו לטפל בספינת מכולות של Zim הישראלית (ספטמבר #)|Genoa dockworkers refused to work a container ship of Israel's Zim (September #)
+האיגוד USB הכריז על שביתה כללית של # שעות (# באוקטובר #)|The USB union called a #-hour general strike (# October #)
+עובדי הנמל של CGT סירבו לטעון רכיבי נשק לישראל בנמל פוס-מרסיי (יוני #)|CGT dockworkers refused to load arms components bound for Israel at the port of Fos-Marseille (June #)
+איגוד עובדי הנמלים הצביע ברוב של # על חרם של שישה ימים על מטען צבאי לישראל וממנה (#)|The dockworkers' union voted by # for a six-day boycott of military cargo to and from Israel (#)
+איגוד עובדי נמל פיראוס הודיע שלא יאפשר מעבר של חומרי מלחמה לישראל|The Piraeus dockworkers' union said it would not allow war material bound for Israel to pass through
+עובדי נמלים סירבו לטפל ברכיבי נשק המיועדים לישראל|Dockworkers refused to handle weapons components bound for Israel
+האיגוד ver.di הצטרף לשביתת הנמלים העולמית נגד משלוחי נשק, ובהם לישראל (# באוקטובר #)|The ver.di union joined the global port strike against arms shipments, including to Israel (# October #)
+האיגוד SIPTU הצטרף לשביתת הנמלים העולמית נגד משלוחי נשק, ובהם לישראל (# באוקטובר #)|The SIPTU union joined the global port strike against arms shipments, including to Israel (# October #)
+האיגוד #F הצטרף לשביתת הנמלים העולמית נגד משלוחי נשק, ובהם לישראל (# באוקטובר #)|The #F union joined the global port strike against arms shipments, including to Israel (# October #)
+האיגוד WTWFI הצטרף לשביתת הנמלים העולמית נגד משלוחי נשק, ובהם לישראל (# באוקטובר #)|The WTWFI union joined the global port strike against arms shipments, including to Israel (# October #)
+חרם אקדמי|Academic boycott
+איגודי עובדים ונמלים|Trade unions and ports
+יוזמות לא ממשלתיות|Non-governmental initiatives
+החלטות של אוניברסיטאות ושל איגודי עובדים, לא של ממשלות. הן מוצגות כאן בנפרד ואינן משפיעות על סיווג המדינה.|Decisions by universities and trade unions, not by governments. They are shown here separately and do not affect a country's classification.
+מדינות|countries
+מקורות:|Sources:
+מיפוי החרם האקדמי, Academics for Palestine|Academic boycott map, Academics for Palestine
+הגרדיאן, ספטמבר #|The Guardian, September #
+רויטרס, אוקטובר #|Reuters, October #
+Labor Notes, יוני #|Labor Notes, June #`;
 const WS_NAMES=new Map(WS_LANG==='he'?`Aaron Sorkin|אהרון סורקין
 Aasif Mandvi|אסיף מנדווי
 Abbi Jacobson|אבי ג'ייקובסון
@@ -6755,11 +6802,11 @@ $('ftoggle').addEventListener('click',()=>{
 });
 $('langbtn').innerHTML=WS_LANG==='en'?'<svg class="lf" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#fff"/><rect y="4" width="60" height="5" fill="#0038b8"/><rect y="31" width="60" height="5" fill="#0038b8"/><path d="M30 12.5l6.5 11.25h-13zM30 27.5l-6.5-11.25h13z" fill="none" stroke="#0038b8" stroke-width="1.6"/></svg><span>עב</span>':'<svg class="lf" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span>';
 // site version and database date: bump WS_VER on every site update, WS_DB when the data changes
-const WS_VER='5.4', WS_DB='2026-12';
+const WS_VER='5.5', WS_DB='2026-12';
 {const [y,m]=WS_DB.split('-').map(Number);const d=new Date(y,m-1,1).toLocaleDateString(WS_LANG==='en'?'en':'he',{month:'long',year:'numeric'});
  $('ver').textContent=WS_LANG==='en'?`Version ${WS_VER} · Database updated: ${d}`:`גרסה ${WS_VER} · המאגר עודכן: ${d}`;}
 // update notice for returning visitors: raise id and rewrite the text only on a meaningful update
-const WS_NEWS={id:6,he:'המאגר גדל ל-2,128 שמות: נוספו מכתבים מגרמניה, ספרד, שוודיה, הולנד ובלגיה, וספורטאים שקראו להשעות את ישראל מאופ"א.',en:'The database grew to 2,128 names: letters from Germany, Spain, Sweden, the Netherlands and Belgium, and athletes calling to suspend Israel from UEFA.'};
+const WS_NEWS={id:7,he:'חדש בלשונית סנקציות ואמברגו: חרם אקדמי ב-19 מדינות ופעולות של איגודי עובדים ונמלים ב-12 מדינות.',en:'New in Sanctions and embargoes: academic boycotts in 19 countries and trade union and port actions in 12 countries.'};
 {let seen=null;try{seen=localStorage.getItem('ws_news')}catch(e){}
  const mark=()=>{try{localStorage.setItem('ws_news',String(WS_NEWS.id))}catch(e){}};
  if(seen===null)mark();
@@ -7175,6 +7222,9 @@ const SCAT=[['אמברגו נשק והגבלות יצוא',/אמברגו|יצו�
 ['ניתוק והורדת יחסים',/ניתקה את היחסים|השעתה את היחסים|החזירה את השגריר/],
 ['נמלים, מרחב אווירי וכניסה',/עגינת|נמליה|בעלי דרכון|לדרכוניה/],
 ['חרם תרבות וספורט',/אירוויזיון/]];
+// civil-society measures: universities and unions. Shown in the sanctions tab only; they never change a country's side.
+const CIV=[{t:'חרם אקדמי',src:[['מיפוי החרם האקדמי, Academics for Palestine','https://academicsforpalestine.dk/academic-boycott/boycott-map/'],['הגרדיאן, ספטמבר 2025','https://www.theguardian.com/world/2025/sep/13/universities-around-the-world-cut-ties-with-israeli-academia-over-gaza-war']],m:[['ES','ועד הרקטורים CRUE (76 אוניברסיטאות) השעה הסכמים עם אוניברסיטאות ישראליות (מאי 2024); כך גם גרנדה, ולנסיה, ברצלונה ואוביידו'],['IE','טריניטי קולג׳ דבלין ניתק קשרים עם אוניברסיטאות ישראליות ומשך השקעות (יוני 2025); המכללה הלאומית לאמנות ועיצוב הצטרפה (אוקטובר 2025)'],['BE','אוניברסיטת גנט ניתקה קשרים עם כל האוניברסיטאות הישראליות (מאי 2024); ULB, אנטוורפן, VUB ולייז׳ השעו הסכמים'],['NL','אוניברסיטת אוטרכט הכריזה על חרם עד להודעה חדשה (ספטמבר 2025); אמסטרדם, ראדבאוד, דלפט, ארסמוס וטילבורג השעו שיתופי פעולה'],['NO','OsloMet, ברגן, סטוונגר, נורד ודרום-מזרח נורבגיה סיימו או השעו הסכמים עם מוסדות ישראליים (2024)'],['IT','הסנאטים של מילאנו, בולוניה, ונציה, מסינה, פיזה ופאלרמו הצביעו לסיים או לא לחדש קשרים עם אוניברסיטאות ישראליות (2024 עד 2025)'],['CH','ז׳נבה ולוזאן הפסיקו שיתופי פעולה עם האוניברסיטה העברית ועם אוניברסיטת תל אביב (יוני 2025)'],['ZA','קייפטאון, ונדה, UNISA, פורט הייר, נלסון מנדלה והכף המערבי התחייבו שלא לקיים קשרים עם אוניברסיטאות ישראליות (2024)'],['SI','אוניברסיטת לובליאנה הצביעה לסיים קשרים עם מוסדות ישראליים (ספטמבר 2025)'],['FI','אוניברסיטת הלסינקי השעתה חילופי סטודנטים עם האוניברסיטה העברית ועם אוניברסיטת תל אביב (יוני 2024)'],['BR','אוניברסיטת קמפינס ניתקה קשר עם הטכניון (ספטמבר 2025); אוניברסיטת סיארה ביטלה שותפות עם אוניברסיטת בן-גוריון (ינואר 2024)'],['MX','UNAM הודיעה על השעיית קשרים עם אוניברסיטאות ישראליות (מאי 2024); CIDE ביטל הסכם עם אוניברסיטת תל אביב'],['CL','הפקולטה לפילוסופיה באוניברסיטת צ׳ילה ביטלה הסכמים עם האוניברסיטה העברית ועם אוניברסיטת תל אביב (מאי 2024)'],['FR','Sciences Po בורדו וסטרסבורג ביטלו הסכמי חילופי סטודנטים עם אוניברסיטאות ישראליות (2024)'],['PT','מרכז המחקר החברתי של אוניברסיטת קוימברה השעה שיתוף פעולה מדעי עם ישראל (ספטמבר 2024)'],['CA','אוניברסיטת וינדזור התחייבה שלא לקיים קשרים מוסדיים עם אוניברסיטאות ישראליות (יולי 2024)'],['US','Pitzer College ביטל הסכם שיתוף פעולה עם אוניברסיטת חיפה (אפריל 2024)'],['NZ','אוניברסיטת ויקטוריה בוולינגטון משכה השקעות מאיגרות חוב וממניות ישראליות (ספטמבר 2024)'],['DK','אוניברסיטת קופנהגן הפסיקה להשקיע בחברות הפועלות בגדה המערבית (מאי 2024)']]},
+{t:'איגודי עובדים ונמלים',src:[['רויטרס, אוקטובר 2026','https://www.reuters.com/business/world-at-work/dockworkers-more-than-100-ports-strike-against-arms-shipments-friday-2026-10-29/'],['Labor Notes, יוני 2025','https://labornotes.org/2025/06/european-dockworkers-refuse-load-weapons-aimed-palestine'],['In These Times','https://inthesetimes.com/article/dockworkers-six-countries-announce-port-strikes-october-30']],m:[['IT','איגוד עובדי הנמלים היה בין יוזמי השביתה העולמית ב-113 נמלים נגד משלוחי נשק, ובהם לישראל (30 באוקטובר 2026)'],['FR','איגוד עובדי הנמלים היה בין יוזמי השביתה העולמית ב-113 נמלים נגד משלוחי נשק, ובהם לישראל (30 באוקטובר 2026)'],['GR','איגוד עובדי הנמלים היה בין יוזמי השביתה העולמית ב-113 נמלים נגד משלוחי נשק, ובהם לישראל (30 באוקטובר 2026)'],['ES','איגוד עובדי הנמלים היה בין יוזמי השביתה העולמית ב-113 נמלים נגד משלוחי נשק, ובהם לישראל (30 באוקטובר 2026)'],['TR','איגוד עובדי הנמלים היה בין יוזמי השביתה העולמית ב-113 נמלים נגד משלוחי נשק, ובהם לישראל (30 באוקטובר 2026)'],['MA','איגוד עובדי הנמלים היה בין יוזמי השביתה העולמית ב-113 נמלים נגד משלוחי נשק, ובהם לישראל (30 באוקטובר 2026)'],['IT','עובדי נמל גנואה סירבו לטפל בספינת מכולות של Zim הישראלית (ספטמבר 2025)'],['IT','האיגוד USB הכריז על שביתה כללית של 24 שעות (30 באוקטובר 2026)'],['FR','עובדי הנמל של CGT סירבו לטעון רכיבי נשק לישראל בנמל פוס-מרסיי (יוני 2025)'],['SE','איגוד עובדי הנמלים הצביע ברוב של 68% על חרם של שישה ימים על מטען צבאי לישראל וממנה (2025)'],['GR','איגוד עובדי נמל פיראוס הודיע שלא יאפשר מעבר של חומרי מלחמה לישראל'],['BE','עובדי נמלים סירבו לטפל ברכיבי נשק המיועדים לישראל'],['DE','האיגוד ver.di הצטרף לשביתת הנמלים העולמית נגד משלוחי נשק, ובהם לישראל (30 באוקטובר 2026)'],['IE','האיגוד SIPTU הצטרף לשביתת הנמלים העולמית נגד משלוחי נשק, ובהם לישראל (30 באוקטובר 2026)'],['DK','האיגוד 3F הצטרף לשביתת הנמלים העולמית נגד משלוחי נשק, ובהם לישראל (30 באוקטובר 2026)'],['IN','האיגוד WTWFI הצטרף לשביתת הנמלים העולמית נגד משלוחי נשק, ובהם לישראל (30 באוקטובר 2026)']]}];
 function renderSanctions(){
   const cats=SCAT.map(([t])=>({t,m:new Map(),plan:new Set()}));const any=new Set();
   for(const o of CM.values())for(const [s,x] of o.m){if(s!=='n')continue;const i=SCAT.findIndex(([,r])=>r.test(x));if(i<0)continue;
@@ -7183,6 +7233,11 @@ function renderSanctions(){
     cats.map(c=>`<div class="ins-stat p"><small>${c.t}</small><span class="pc">${c.m.size}</span>${c.plan.size?`<em>מתוכן ${c.plan.size} מתוכננות</em>`:''}</div>`).join('');
   $('san-cards').innerHTML=cats.map(c=>`<section class="ins-card"><h2>${c.t}</h2><ul class="sanl">`+
     [...c.m.entries()].sort((a,b)=>CN(a[0]).localeCompare(CN(b[0]),WS_LANG)).map(([k,xs])=>`<li><b>${esc(CN(k))}</b>${xs.map(x=>`<span>${esc(x)}${/מתוכנן/.test(x)?' <em class="plan">מתוכנן</em>':''}</span>`).join('')}</li>`).join('')+`</ul></section>`).join('');
+  const civ=CIV.map(c=>{const m=new Map();for(const [k,x] of c.m)(m.get(k)||m.set(k,[]).get(k)).push(x);return {c,m}});
+  $('civ-stats').innerHTML=civ.map(({c,m})=>`<div class="ins-stat p"><small>${c.t}</small><span class="pc">${m.size}</span><em>מדינות</em></div>`).join('');
+  $('civ-cards').innerHTML=civ.map(({c,m})=>`<section class="ins-card"><h2>${c.t}</h2><ul class="sanl">`+
+    [...m.entries()].sort((a,b)=>CN(a[0]).localeCompare(CN(b[0]),WS_LANG)).map(([k,xs])=>`<li><b>${esc(CN(k))}</b>${xs.map(x=>`<span>${esc(x)}</span>`).join('')}</li>`).join('')+
+    `</ul><p class="civsrc">מקורות: ${c.src.map(([l,u])=>`<a href="${u}" target="_blank" rel="noopener">${esc(l)}</a>`).join(' · ')}</p></section>`).join('');
 }
 function route(){
   const v=location.hash==='#summary'?'summary':location.hash==='#biggest'?'biggest':location.hash==='#insights'||location.hash==='#countries'?'insights':location.hash==='#sanctions'?'sanctions':'list';
