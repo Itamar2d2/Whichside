@@ -367,6 +367,19 @@ select{border-radius:0;border:0;border-bottom:1px solid var(--muted);background:
 .sanl span{color:var(--muted);font-size:.86rem;line-height:1.5}
 .sanl .plan{font-style:normal;font-size:.72rem;font-weight:700;color:#0b1a5c;background:var(--mix);border-radius:999px;padding:1px 8px;white-space:nowrap}
 #view-sanctions .ins-stat em{color:var(--mix)}
+.plq{margin:0;color:var(--muted);font-size:.86rem;line-height:1.5}
+.pleg{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0;font-size:.8rem;color:var(--muted)}
+.pleg span{display:inline-flex;align-items:center;gap:6px}.pleg i{width:10px;height:10px;border-radius:3px;display:block}
+.pl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.pl li{display:grid;grid-template-columns:minmax(0,10.5em) minmax(0,1fr) 6.2em;gap:2px 14px;align-items:center;padding:10px 0;border-top:1px solid var(--card-line)}
+.pl li:first-child{border-top:0;padding-top:0}
+.pl .pn{display:flex;flex-direction:column;gap:2px;min-width:0}.pl .pn b{font-weight:700;font-size:.95rem}
+.pl .pch{font-size:.74rem;color:var(--mix);font-weight:600}
+.pl .pbar{height:10px;border-radius:999px;background:var(--track);overflow:hidden;display:flex;justify-content:space-between;direction:ltr}
+.pl .pbar i{display:block;height:100%}
+.pl .pv{display:flex;justify-content:space-between;gap:8px;direction:ltr;font-size:.84rem;font-weight:700;font-variant-numeric:tabular-nums}
+.pl .pv .f{color:var(--isr)}.pl .pv .u{color:var(--pal)}
+@media (max-width:560px){.pl li{grid-template-columns:minmax(0,1fr) 6.2em}.pl .pbar{grid-column:1/-1;grid-row:2}}
 @media (max-width:480px){.tabs{gap:4px}.tabs a{padding:7px 8px;font-size:.8rem}}
 .news{display:flex;flex-direction:column;align-items:center;gap:6px;max-width:min(340px,88vw);margin-top:-4px}
 .newsbtn{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border:1px solid var(--card-line);border-radius:999px;background:var(--card);color:var(--fg);font:600 .78rem var(--body);cursor:pointer}
@@ -415,6 +428,7 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
     <a href="#biggest" id="tab-biggest">מדגמים</a>
     <a href="#insights" id="tab-insights">תובנות</a>
     <a href="#sanctions" id="tab-sanctions">סנקציות ואמברגו</a>
+    <a href="#polls" id="tab-polls">דעת קהל</a>
   </nav>
 
   <div class="view" id="view-list">
@@ -563,6 +577,12 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
     <div class="ins-grid" id="civ-stats"></div>
     <div id="civ-cards" class="san-cards"></div>
     <p class="hint">המקור העיקרי: מפת הסנקציות של JPPI, בתוספת דיווחי חדשות. סנקציות האיחוד האירופי על מתנחלים התקבלו פה אחד ולכן לא שויכו למדינות בודדות. נכון לדצמבר 2026.</p>
+  </div>
+  <div class="view" id="view-polls" hidden>
+    <p class="lead" id="pol-lead"></p>
+    <div class="ins-grid" id="pol-stats"></div>
+    <div id="pol-cards" class="san-cards"></div>
+    <p class="hint" id="pol-hint"></p>
   </div>
   <footer class="credit">עוד פרוייקט מבית היוצר של איתמר ורעמסס<div class="ver" id="ver"></div></footer>
   <div id="tip" role="status" hidden></div>
@@ -1655,6 +1675,7 @@ X (טוויטר)|X (Twitter)
 השפעה|Influence
 רשתות|Networks
 סנקציות ואמברגו|Sanctions and embargoes
+דעת קהל|Public opinion
 סנקציות|Sanctions
 צעדי ענישה והגבלה שמדינות נקטו נגד ישראל מאז # באוקטובר # מקובצים לפי סוג הצעד. צעדים שהוכרזו וטרם נכנסו לתוקף מסומנים "מתוכנן".|Punitive and restrictive measures that countries have taken against Israel since October {0}, {1} grouped by type of measure. Measures that were announced but are not yet in force are marked "Planned".
 המקור העיקרי: מפת הסנקציות של JPPI, בתוספת דיווחי חדשות. סנקציות האיחוד האירופי על מתנחלים התקבלו פה אחד ולכן לא שויכו למדינות בודדות. נכון לדצמבר #|Main source: the JPPI sanctions tracker, plus news reports. EU sanctions on settlers were adopted unanimously and so are not attributed to individual countries. As of December #
@@ -6829,11 +6850,11 @@ $('ftoggle').addEventListener('click',()=>{
 });
 $('langbtn').innerHTML=(WS_LANG==='en'?'<svg class="lf" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span>':'<svg class="lf" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#fff"/><rect y="4" width="60" height="5" fill="#0038b8"/><rect y="31" width="60" height="5" fill="#0038b8"/><path d="M30 12.5l6.5 11.25h-13zM30 27.5l-6.5-11.25h13z" fill="none" stroke="#0038b8" stroke-width="1.6"/></svg><span>עב</span>')+'<svg class="car" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5L5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 // site version and database date: bump WS_VER on every site update, WS_DB when the data changes
-const WS_VER='5.9', WS_DB='2026-12';
+const WS_VER='5.10', WS_DB='2026-12';
 {const [y,m]=WS_DB.split('-').map(Number);const d=new Date(y,m-1,1).toLocaleDateString(WS_LANG==='en'?'en':'he',{month:'long',year:'numeric'});
  $('ver').textContent=WS_LANG==='en'?`Version ${WS_VER} · Database updated: ${d}`:`גרסה ${WS_VER} · המאגר עודכן: ${d}`;}
 // update notice for returning visitors: raise id and rewrite the text only on a meaningful update
-const WS_NEWS={id:8,he:'התוספות מהסריקה השבועית מוצגות עכשיו גם כאן, ובורר השפה מציג את השפה הנוכחית.',en:'Names from the weekly scan now appear here too, and the language switcher shows the current language.'};
+const WS_NEWS={id:9,he:'לשונית חדשה, דעת קהל: סקרים על היחס לישראל ביותר מ-40 מדינות.',en:'New tab, Public opinion: polls on views of Israel in more than 40 countries.'};
 {let seen=null;try{seen=localStorage.getItem('ws_news')}catch(e){}
  const mark=()=>{try{localStorage.setItem('ws_news',String(WS_NEWS.id))}catch(e){}};
  if(seen===null)mark();
@@ -7280,9 +7301,55 @@ function renderSanctions(){
     [...m.entries()].sort((a,b)=>CN(a[0]).localeCompare(CN(b[0]),WS_LANG)).map(([k,xs])=>`<li><b>${esc(CN(k))}</b>${xs.map(x=>`<span>${esc(x)}</span>`).join('')}</li>`).join('')+
     `</ul><p class="civsrc">מקורות: ${c.src.map(([l,u])=>`<a href="${u}" target="_blank" rel="noopener">${esc(l)}</a>`).join(' · ')}</p></section>`).join('');
 }
+// ----- public opinion polls -----
+// Each block is one poll with one question; figures are percentages as published. Blocks are not comparable with each other.
+// PEW rows: [country, favorable, unfavorable, unfavorable in 2025 where Pew reports a significant change]
+const PEW=[['TR',1,97,93],['PK',3,95],['MY',11,89],['ID',13,86,80],['PS',4,85],['JP',13,83],['AU',19,79,74],['BD',13,79],['SE',19,78],['ES',17,78],['NL',20,76],['IT',21,75,66],['DE',23,73,64],['SG',28,72],['PL',15,70,62],['KR',27,70,60],['GB',25,69,61],['FR',24,68],['CA',28,65,60],['GR',30,65],['PH',32,64],['US',37,60,53],['CL',22,60],['TH',38,59],['MX',23,59],['ZA',27,58,52],['CO',29,56],['AR',21,55,46],['HU',32,54],['BR',33,52],['PE',28,50],['KE',50,47],['LK',40,41],['NG',47,41,32],['GH',49,36],['IN',32,28]];
+// YouGov EuroTrack, May 2026: [country, favourable, unfavourable]
+const YGV=[['DK',14,73],['ES',15,72],['IT',11,69],['GB',15,68],['DE',18,67],['FR',20,63]];
+// Arab Opinion Index 2025: [country, oppose recognition]
+const AOI=[['LY',96],['JO',95],['MR',95],['KW',94],['PS',91],['LB',89],['MA',89],['QA',89],['SA',61]];
+function renderPolls(){
+  const en=WS_LANG==='en',L=(he,e)=>en?e:he;
+  const nm=c=>c==='PS'?L('הגדה המערבית ומזרח ירושלים','West Bank and East Jerusalem'):CN(c);
+  const src=a=>`<p class="civsrc">${L('מקור','Source')}: ${a.map(([l,u])=>`<a href="${u}" target="_blank" rel="noopener">${esc(l)}</a>`).join(' · ')}</p>`;
+  const leg=(a,b)=>`<p class="pleg"><span><i style="background:var(--isr)"></i>${a}</span><span><i style="background:var(--pal)"></i>${b}</span></p>`;
+  const row=(name,f,u,note)=>`<li><span class="pn"><b>${esc(name)}</b>${note?`<span class="pch">${note}</span>`:''}</span><span class="pbar" aria-hidden="true"><i style="width:${f||0}%;background:var(--isr)"></i><i style="width:${u||0}%;background:var(--pal)"></i></span><span class="pv"><span class="f">${f==null?'':f+'%'}</span><span class="u">${u==null?'':u+'%'}</span></span></li>`;
+  const card=(h,q,l,rows,s)=>`<section class="ins-card"><h2>${h}</h2><p class="plq">${q}</p>${l}<ul class="pl">${rows}</ul>${s}</section>`;
+  const maj=PEW.filter(r=>r[2]>50).length,top=PEW[0],fav=[...PEW].sort((a,b)=>b[1]-a[1])[0];
+  $('pol-lead').textContent=L('מה הציבור בכל מדינה חושב על ישראל, לפי סקרי דעת קהל של מכוני מחקר. כל סקר שאל שאלה אחרת, ולכן אין להשוות בין הסקרים. הנתונים מתארים את עמדת הציבור, לא את עמדת הממשלה, ואינם משפיעים על סיווג המדינה.','What the public in each country thinks of Israel, according to opinion polls by research institutes. Each poll asked a different question, so the polls should not be compared with one another. The figures describe public opinion, not government policy, and do not affect how a country is classified.');
+  $('pol-stats').innerHTML=
+    `<div class="ins-stat"><small>${L('מדינות בסקר Pew, אביב 2026','Countries in the Pew survey, spring 2026')}</small><span class="pc">${PEW.length}</span></div>`+
+    `<div class="ins-stat p"><small>${L('מדינות שבהן רוב הציבור שלילי כלפי ישראל','Countries where a majority views Israel unfavourably')}</small><span class="pc">${maj}</span><em>${L('מתוך','of')} ${PEW.length}</em></div>`+
+    `<div class="ins-stat p"><small>${L('הדעה השלילית הגבוהה ביותר','Highest unfavourable share')}</small><b>${esc(nm(top[0]))}</b><span class="pc">${top[2]}%</span></div>`+
+    `<div class="ins-stat i"><small>${L('הדעה החיובית הגבוהה ביותר','Highest favourable share')}</small><b>${esc(nm(fav[0]))}</b><span class="pc">${fav[1]}%</span></div>`;
+  $('pol-cards').innerHTML=
+    card(L('דעה על ישראל ב-36 מדינות','Views of Israel in 36 countries'),
+      L('Pew Research Center, סקר Global Attitudes, 8 בפברואר עד 13 במאי 2026. השאלה: האם דעתך על ישראל חיובית או שלילית. רוב הראיונות נערכו אחרי תחילת המערכה של ארצות הברית וישראל באיראן ב-28 בפברואר. מי שלא השיב אינו מוצג, ולכן הסכום קטן מ-100%. השינוי מ-2025 מוצג רק היכן ש-Pew דיווח על שינוי מובהק.','Pew Research Center, Global Attitudes Survey, 8 February to 13 May 2026. Question: is your opinion of Israel favourable or unfavourable. Most interviews took place after the United States and Israel began their campaign in Iran on 28 February. People who did not answer are not shown, so totals are below 100%. The change from 2025 is shown only where Pew reported a significant change.'),
+      leg(L('דעה חיובית','Favourable'),L('דעה שלילית','Unfavourable')),
+      PEW.map(([c,f,u,u25])=>row(nm(c),f,u,u25?L(`דעה שלילית: ${u25}% ב-2025, עלייה של ${u-u25} נקודות`,`Unfavourable: ${u25}% in 2025, up ${u-u25} points`):'')).join(''),
+      src([['Pew Research Center, 4.6.2026','https://www.pewresearch.org/short-reads/2026/06/04/most-people-across-36-countries-have-negative-views-of-israel-and-little-confidence-in-netanyahu/']]))+
+    card(L('מערב אירופה: מדד המעקב של YouGov','Western Europe: the YouGov tracker'),
+      L('YouGov EuroTrack, מאי 2026, שש מדינות. השאלה: האם דעתך על ישראל חיובית או שלילית. היתרה השיבו "לא יודע".','YouGov EuroTrack, May 2026, six countries. Question: do you have a favourable or unfavourable view of Israel. The remainder answered "don\'t know".'),
+      leg(L('דעה חיובית','Favourable'),L('דעה שלילית','Unfavourable')),
+      YGV.map(([c,f,u])=>row(nm(c),f,u,'')).join(''),
+      src([['YouGov EuroTrack, May 2026','https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_May26_w.pdf']]))+
+    card(L('ארצות הברית: אהדה לישראלים מול פלסטינים','United States: sympathy with Israelis or Palestinians'),
+      L('Gallup, 2 עד 16 בפברואר 2026, 1,001 נשאלים, טעות דגימה של 4 נקודות. לפי Gallup זו הפעם הראשונה מאז 2001 שהישראלים אינם מובילים, והפער בין הצדדים אינו מובהק סטטיסטית.','Gallup, 2 to 16 February 2026, 1,001 adults, margin of error 4 points. According to Gallup this is the first time since 2001 that Israelis do not lead, and the gap between the two is not statistically significant.'),
+      leg(L('ישראלים, או דעה חיובית על ישראל','Israelis, or a favourable view of Israel'),L('פלסטינים','Palestinians')),
+      row(L('עם מי האהדה, 2026','Sympathies, 2026'),36,41,'')+row(L('עם מי האהדה, 2025','Sympathies, 2025'),46,33,'')+
+      row(L('דעה חיובית על ישראל, 2026','Favourable view of Israel, 2026'),46,null,L('54% ב-2025','54% in 2025')),
+      src([['Gallup, 27.2.2026','https://news.gallup.com/poll/702440/israelis-no-longer-ahead-americans-middle-east-sympathies.aspx']]))+
+    card(L('העולם הערבי: הכרה בישראל','Arab world: recognition of Israel'),
+      L('Arab Opinion Index 2025 של Arab Center, נובמבר 2024 עד אוגוסט 2025, יותר מ-40,000 נשאלים ב-15 מדינות. השאלה: האם אתה תומך או מתנגד להכרה של מדינתך בישראל. בממוצע 87% מתנגדים ו-6% תומכים. מוצגות תשע המדינות שהנתון שלהן פורסם בנפרד ואומת; לפי הדיווחים, בכל שאר המדינות ההתנגדות היא 74% ומעלה.','Arab Opinion Index 2025 by the Arab Center, November 2024 to August 2025, more than 40,000 respondents in 15 countries. Question: do you support or oppose your country recognising Israel. On average 87% oppose and 6% support. Shown are the nine countries whose figure was published separately and verified; according to reports, opposition in all the others is 74% or higher.'),
+      `<p class="pleg"><span><i style="background:var(--pal)"></i>${L('מתנגדים להכרה','Oppose recognition')}</span></p>`,
+      AOI.map(([c,o])=>row(CN(c),null,o,'')).join(''),
+      src([['Arab Center Washington DC','https://arabcenterdc.org/resource/arab-opinion-index-2025/'],['Middle East Eye','https://www.middleeasteye.net/news/majority-arabs-oppose-normalisation-israel-pan-arab-survey-finds']]));
+  $('pol-hint').textContent=L('סקרים משקפים את מועד עריכתם ואת נוסח השאלה. הנתונים מוצגים כפי שפורסמו על ידי מכוני הסקרים. נכון לדצמבר 2026.','Polls reflect when they were taken and how the question was worded. Figures are shown as published by the polling organisations. As of December 2026.');
+}
 function route(){
-  const v=location.hash==='#summary'?'summary':location.hash==='#biggest'?'biggest':location.hash==='#insights'||location.hash==='#countries'?'insights':location.hash==='#sanctions'?'sanctions':'list';
-  ['list','summary','biggest','insights','sanctions'].forEach(n=>{
+  const v=location.hash==='#summary'?'summary':location.hash==='#biggest'?'biggest':location.hash==='#insights'||location.hash==='#countries'?'insights':location.hash==='#sanctions'?'sanctions':location.hash==='#polls'?'polls':'list';
+  ['list','summary','biggest','insights','sanctions','polls'].forEach(n=>{
     $('view-'+n).hidden=n!==v;
     if(n===v)$('tab-'+n).setAttribute('aria-current','page');else $('tab-'+n).removeAttribute('aria-current');
   });
@@ -7292,6 +7359,7 @@ function route(){
   if(v==='biggest')renderTop();
   if(v==='insights'){renderInsights();if(location.hash==='#countries')insShow('cty')}
   if(v==='sanctions')renderSanctions();
+  if(v==='polls')renderPolls();
 }
 addEventListener('hashchange',route);
 render();route();
