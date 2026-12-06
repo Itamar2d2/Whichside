@@ -351,11 +351,12 @@ select{border-radius:0;border:0;border-bottom:1px solid var(--muted);background:
 .allmenu h3{margin:0 0 6px;font:800 1rem var(--display)}
 .allmenu a{display:block;padding:5px 0;color:var(--muted);text-decoration:none;font-size:.9rem}
 .allmenu a:hover,.allmenu a:focus-visible{color:var(--fg);outline:none;text-decoration:underline}
-.allmenu a[aria-current="page"]{color:var(--fg);font-weight:700}
+.allmenu a[aria-current="page"]{color:var(--mix);font-weight:700}
+.allmenu a[aria-current="page"]::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--mix);margin-inline-end:7px;vertical-align:middle}
 @media (max-width:700px){.allmenu{grid-template-columns:repeat(2,minmax(0,1fr));padding:16px}}
 @media (max-width:520px){.allbtn span{display:none}.allbtn{padding:8px 10px}}
 .subtabs a{padding:7px 14px;border:1px solid var(--card-line);border-radius:999px;color:var(--muted);font:500 .88rem var(--body);text-decoration:none;white-space:nowrap}
-.subtabs a[aria-current="page"]{background:var(--card);color:var(--fg);border-color:var(--fg);font-weight:700}
+.subtabs a[aria-current="page"]{background:var(--card);color:var(--mix);border-color:var(--mix);font-weight:700}
 .subtabs a:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
 .subnav button{padding:8px 14px;border:1px solid var(--card-line);border-radius:999px;background:transparent;color:var(--muted);font:500 .9rem var(--body);cursor:pointer}
 .subnav button[aria-pressed="true"]{background:var(--card);color:var(--fg);border-color:var(--fg);font-weight:700}
@@ -6851,7 +6852,7 @@ $('ftags').addEventListener('click',e=>{
 });
 $('langbtn').innerHTML=(WS_LANG==='en'?'<svg class="lf" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span>':'<svg class="lf" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#fff"/><rect y="4" width="60" height="5" fill="#0038b8"/><rect y="31" width="60" height="5" fill="#0038b8"/><path d="M30 12.5l6.5 11.25h-13zM30 27.5l-6.5-11.25h13z" fill="none" stroke="#0038b8" stroke-width="1.6"/></svg><span>עב</span>')+'<svg class="car" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5L5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 // site version and database date: bump WS_VER on every site update, WS_DB when the data changes
-const WS_VER='6.1', WS_DB='2026-12';
+const WS_VER='6.2', WS_DB='2026-12';
 {const [y,m]=WS_DB.split('-').map(Number);const d=new Date(y,m-1,1).toLocaleDateString(WS_LANG==='en'?'en':'he',{month:'long',year:'numeric'});
  $('ver').textContent=WS_LANG==='en'?`Version ${WS_VER} · Database updated: ${d}`:`גרסה ${WS_VER} · המאגר עודכן: ${d}`;}
 // update notice for returning visitors: raise id and rewrite the text only on a meaningful update
