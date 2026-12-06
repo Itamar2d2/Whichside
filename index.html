@@ -298,6 +298,14 @@ select{border-radius:0;border:0;border-bottom:1px solid var(--muted);background:
 .ftoggle[aria-expanded="true"]{border-color:#fff;border-radius:14px 14px 0 0}
 .ftoggle[aria-expanded="true"] .pm::before{content:"−"}
 .filters{margin-top:-24px;border-radius:0 0 14px 14px;border:1.5px solid #fff;border-top:0}
+/* the filter panel is always open and carries the gold accent, so it reads as a control and not as one more card */
+:root{--flt:color-mix(in srgb,var(--mix) 55%,var(--card-line));--flt-bg:color-mix(in srgb,var(--mix) 9%,var(--card))}
+.ftoggle.fhead{cursor:default;border:1.5px solid var(--flt);border-bottom:0;border-radius:14px 14px 0 0;background:var(--flt-bg);color:var(--mix);padding:12px 20px 4px}
+.filters{border-color:var(--flt);background:var(--flt-bg);padding-top:10px}
+.filters label{color:color-mix(in srgb,var(--mix) 60%,var(--muted))}
+.filters select{border-color:var(--flt)}
+.filters select:focus-visible{outline:2px solid var(--mix);outline-offset:1px}
+#fcount{background:var(--mix)}
 .cbig{font-family:var(--display);font-weight:800;font-size:2.4rem;line-height:1;color:var(--fg);margin-inline-end:6px}
 .cmapwrap{background:var(--card);border:1px solid var(--card-line);border-radius:var(--r);padding:12px}
 #cmap{display:block;width:100%;height:auto}
@@ -463,9 +471,9 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
       <button type="button" data-v="P" aria-pressed="false">פרו-פלסטיני</button>
       <button type="button" data-v="I" aria-pressed="false">פרו-ישראלי</button>
     </div>
-    <button type="button" class="ftoggle" id="ftoggle" aria-expanded="false" aria-controls="filters"><span class="fl">סינון ומיון <span id="fcount" hidden></span></span><span class="pm" aria-hidden="true"></span></button>
+    <div class="ftoggle fhead" id="ftoggle"><span class="fl">סינון ומיון <span id="fcount" hidden></span></span></div>
   </div>
-  <div class="filters" id="filters" hidden>
+  <div class="filters" id="filters" role="group" aria-labelledby="ftoggle">
     <label>תחום<select id="cat"></select></label>
     <label>מקור<select id="src"></select></label>
     <label>אזור<select id="reg"></select></label>
@@ -6858,12 +6866,9 @@ $('ftags').addEventListener('click',e=>{
   else{state[k]='all';if($(k))$(k).value='all'}
   update();
 });
-$('ftoggle').addEventListener('click',()=>{
-  const open=$('filters').hidden;$('filters').hidden=!open;$('ftoggle').setAttribute('aria-expanded',open);
-});
 $('langbtn').innerHTML=(WS_LANG==='en'?'<svg class="lf" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span>':'<svg class="lf" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#fff"/><rect y="4" width="60" height="5" fill="#0038b8"/><rect y="31" width="60" height="5" fill="#0038b8"/><path d="M30 12.5l6.5 11.25h-13zM30 27.5l-6.5-11.25h13z" fill="none" stroke="#0038b8" stroke-width="1.6"/></svg><span>עב</span>')+'<svg class="car" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5L5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 // site version and database date: bump WS_VER on every site update, WS_DB when the data changes
-const WS_VER='6.0', WS_DB='2026-12';
+const WS_VER='6.1', WS_DB='2026-12';
 {const [y,m]=WS_DB.split('-').map(Number);const d=new Date(y,m-1,1).toLocaleDateString(WS_LANG==='en'?'en':'he',{month:'long',year:'numeric'});
  $('ver').textContent=WS_LANG==='en'?`Version ${WS_VER} · Database updated: ${d}`:`גרסה ${WS_VER} · המאגר עודכן: ${d}`;}
 // update notice for returning visitors: raise id and rewrite the text only on a meaningful update
