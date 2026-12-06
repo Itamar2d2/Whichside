@@ -1,0 +1,658 @@
+{
+ "scan": {
+  "last": "2026-12-06",
+  "added_last_run": 6
+ },
+ "additions": [
+  {
+   "added": "2026-11-22",
+   "basis": "פרש מסיבוב ההופעות של אד שירן בעקבות הרחקת מקלמור והזכיר רצח עם וכיבוש (ספטמבר 2026)",
+   "level": 2,
+   "name": "Aaron Rowe",
+   "prof": "זמר",
+   "reg": "UK",
+   "side": "P",
+   "url": "https://www.aljazeera.com/news/2026/9/16/the-artists-who-pulled-out-of-ed-sheerans-tour-over-palestine"
+  },
+  {
+   "added": "2026-11-22",
+   "basis": "אמר בריאיון ל-GQ שלדעתו מתרחש בעזה רצח עם ושהוא רוצה פלסטין חופשית (ספטמבר 2026)",
+   "level": 2,
+   "name": "Adam Brody",
+   "prof": "שחקן",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://www.jpost.com/diaspora/article-910011"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "מתעד תקיפות מתנחלים וצבא בגדה ומכנה אותן טיהור אתני; משרד הפנים פועל לשלול את דרכונו (דצמבר 2026)",
+   "level": 2,
+   "name": "Andrey X",
+   "prof": "יוצר תוכן ופעיל",
+   "reg": "IL",
+   "side": "P",
+   "url": "https://meduza.io/en/feature/2026/12/03/andrey-khrzhanovsky-moved-from-russia-to-israel-in-2022-and-became-an-activist-in-the-west-bank-now-israel-is-threatening-to-revoke-his-citizenship-meduza-spoke-to-him"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "תרמה נעליים למכירה הפומבית Step Up For Gaza של Small Steps Project למען ילדי עזה (2025)",
+   "level": 1,
+   "name": "Anya Chalotra",
+   "prof": "שחקנית",
+   "reg": "UK",
+   "side": "P",
+   "url": "https://en.royanews.tv/news/65654/Celebrities-rally-for-Gaza-children-in-auction-to-deliver-shoes"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "הניפה דגל פלסטין בהופעה ברייקיאוויק, אחרי שבעבר הביעה תמיכה בישראל (דצמבר 2026)",
+   "level": 2,
+   "name": "Azealia Banks",
+   "prof": "ראפרית",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://www.newarab.com/news/azealia-banks-waves-palestine-flag-despite-past-israel-support"
+  },
+  {
+   "added": "2026-11-22",
+   "basis": "פרשה מסיבוב ההופעות של אד שירן במחאה על השתקת מקלמור והופיעה בסיבוב Free Palestine בדבלין",
+   "level": 2,
+   "name": "Beoga",
+   "prof": "להקה",
+   "reg": "UK",
+   "side": "P",
+   "url": "https://www.aljazeera.com/news/2026/9/16/the-artists-who-pulled-out-of-ed-sheerans-tour-over-palestine"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "פרסמה באינסטגרם תמונה עם שלט שלפיו עזה עוברת רצח עם וקראה להציל את ילדי עזה (דצמבר 2026)",
+   "level": 2,
+   "name": "Beren Saat",
+   "prof": "שחקנית",
+   "reg": "ME",
+   "side": "P",
+   "url": "https://msdrnews.com/132163/%D8%A8%D9%8A%D8%B1%D9%8A%D9%86-%D8%B3%D8%A7%D8%AA-%D8%AA%D8%B1%D9%81%D8%B9-%D8%B5%D9%88%D8%AA%D9%87%D8%A7-%D9%85%D8%AC%D8%AF%D8%AF%D8%A7-%D8%BA%D8%B2%D8%A9-%D8%AA%D8%AA%D8%B9%D8%B1%D8%B6-%D9%84%D8%A5%D8%A8%D8%A7%D8%AF%D8%A9-%D8%AC%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A3%D9%86%D9%82%D8%B0%D9%88%D8%A7-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "כתב Free Palestine and Permanent Ceasefire now ושמעולם לא תמך בכיבוש, בהתנצלות פומבית (מרץ 2024)",
+   "level": 2,
+   "name": "Blake Ibanez",
+   "prof": "גיטריסט מטאל, Power Trip",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://lambgoat.com/news/41920/power-trip-guitarist-blake-ibanez-issues-apology-for-calling-someone-a-terrorist/"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "חתם על מכתב CCFP שדוחה את האשמת ישראל ברצח עם בעזה (ספטמבר 2026)",
+   "level": 2,
+   "name": "Bob Ezrin",
+   "prof": "מפיק מוזיקלי",
+   "reg": "NA",
+   "side": "I",
+   "url": "https://www.creativecommunityforpeace.com/blog/2026/09/08/rejectlie/"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "ענד סיכת Jews Against Genocide בצבעי דגל פלסטין בבכורה בברודוויי (נובמבר 2026)",
+   "level": 2,
+   "name": "Brandon Flynn",
+   "prof": "שחקן",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://nypost.com/2026/12/05/us-news/actors-in-broadway-holocaust-hit-here-there-are-blueberries-openly-bash-boycott-israel/"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "הניפה דגלי פלסטין על הבמה בפסטיבל רדינג; השיר Dehumanized נכתב בעקבות האזהרות שקיבלה",
+   "level": 2,
+   "name": "Bring Me the Horizon",
+   "prof": "להקת מטאלקור",
+   "reg": "UK",
+   "side": "P",
+   "url": "https://metalinjection.net/news/oli-sykes-says-band-was-told-waving-palestinian-flags-at-reading-festival-would-likely-carry-career-ending-consequences"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "הצהירה שאינה תומכת ברצח עם ושהיא מאמינה בפלסטין חופשית, והתנצלה על הופעה במועדון פרו-ישראלי (אוגוסט 2024)",
+   "level": 2,
+   "name": "Cancer Bats",
+   "prof": "להקת הארדקור-פאנק",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://www.theprp.com/2024/08/11/news/cancer-bats-issue-statement-after-receiving-backlash-for-playing-venue-with-pro-israel-views/"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "שמה הופיע ברשימת יוזמת No Music for Genocide לחסימת הפצת מוזיקה בישראל (ספטמבר 2025)",
+   "level": 3,
+   "name": "Carole King",
+   "prof": "זמרת",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://www.timesofisrael.com/upstaged-by-war-israeli-film-and-music-artists-battle-global-boycott-calls/"
+  },
+  {
+   "added": "2026-11-22",
+   "basis": "הופיע בסרטון של יוזמת Together for Palestine שקרא להפסקת אש בעזה",
+   "level": 1,
+   "name": "Cillian Murphy",
+   "prof": "שחקן",
+   "reg": "UK",
+   "side": "P",
+   "url": "https://www.aljazeera.net/arts/2026/11/12/%D9%84%D8%A5%D8%BA%D8%A7%D8%AB%D8%A9-%D8%BA%D8%B2%D8%A9-%D8%A8%D9%8A%D9%84%D9%8A-%D8%A5%D9%8A%D9%84%D9%8A%D8%B4-%D8%AA%D8%AF%D8%B9%D9%88-%D9%84%D9%84%D8%AA%D8%A8%D8%B1%D8%B9-%D9%88%D8%AD%D9%81%D9%84"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "מיס ישראל 2026; פעילה בהסברה פרו-ישראלית ברשתות ומרצה בכנסים בארה\"ב ובישראל",
+   "level": 3,
+   "name": "Danielle Yablonka",
+   "prof": "מלכת יופי",
+   "reg": "IL",
+   "side": "I",
+   "url": "https://www.jpost.com/israel-news/article-916413"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "חתמה על מכתב CCFP שדוחה את האשמת ישראל ברצח עם בעזה (ספטמבר 2026)",
+   "level": 2,
+   "name": "Dara Horn",
+   "prof": "סופרת",
+   "reg": "NA",
+   "side": "I",
+   "url": "https://www.creativecommunityforpeace.com/blog/2026/09/08/rejectlie/"
+  },
+  {
+   "added": "2026-11-22",
+   "basis": "השתתף במופע סיבוב Free Palestine של מקלמור בפריז (אוקטובר 2026)",
+   "level": 2,
+   "name": "DJ Habibeats",
+   "prof": "די-ג'יי",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://www.ibtimes.co.uk/macklemore-says-speaking-out-palestine-simply-human-after-being-dropped-ed-sheeran-tour-1829246"
+  },
+  {
+   "added": "2026-11-29",
+   "basis": "השתתף בערב סולידריות עם ישראל ב-UCLA ושר את התקווה על הבמה (אוקטובר 2026)",
+   "level": 2,
+   "name": "Dustin Hoffman",
+   "prof": "שחקן",
+   "reg": "NA",
+   "side": "I",
+   "url": "https://www.timesofisrael.com/hollywood-stars-gather-at-ucla-for-celebration-of-jewish-ties-to-israel/"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "השתתפה בחולצת צדקה Free Palestine שהכנסותיה נתרמו ל-Medical Aid for Palestinians (יולי 2025)",
+   "level": 2,
+   "name": "Dying Wish",
+   "prof": "להקת מטאלקור",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://www.metalsucks.net/2025/07/19/fit-for-an-autopsy-the-callous-daoboys-and-more-join-forces-for-free-palestine-charity-shirt/"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "אמר בהופעה שהמצב בעזה קטסטרופלי, בלתי מוצדק ולא מידתי, וגינה גם את טבח 7 באוקטובר (ספטמבר 2026)",
+   "level": 1,
+   "name": "Ed Sheeran",
+   "prof": "זמר",
+   "reg": "UK",
+   "side": "P",
+   "url": "https://www.concierto.cl/2026/09/lo-que-esta-pasando-en-gaza-la-respuesta-de-ed-sheeran-respecto-a-su-polemica-con-palestina"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "הקליט עם בריאן אינו סשן התרמה ל-Together for Palestine ואמר שהפלסטינים חווים אלימות ורצח עם (דצמבר 2026)",
+   "level": 2,
+   "name": "Fred again..",
+   "prof": "מפיק מוזיקלי",
+   "reg": "UK",
+   "side": "P",
+   "url": "https://djmag.com/news/fred-again-and-brian-eno-record-live-session-together-palestine-vinyl-fundraiser"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "הוציאה חולצה עם דגל פלסטין שהכנסותיה ליוניסף לילדי עזה, וקראה להפסקת אש",
+   "level": 1,
+   "name": "Gama Bomb",
+   "prof": "להקת ת'ראש מטאל",
+   "reg": "UK",
+   "side": "P",
+   "url": "https://www.metalsucks.net/?p=439676"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "חתם על מכתב Musicians for Palestine שקרא להפסקת אש, לסיוע הומניטרי ולסיום המצור (נובמבר 2023)",
+   "level": 1,
+   "name": "Guy Picciotto",
+   "prof": "מוזיקאי פוסט-הארדקור, Fugazi",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://www.loudersound.com/news/rage-against-the-machine-mogwai-pulp-call-for-gaza-ceasefire"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "השתתפה בחולצת צדקה Free Palestine שהכנסותיה נתרמו ל-Medical Aid for Palestinians (יולי 2025)",
+   "level": 2,
+   "name": "He Is Legend",
+   "prof": "להקת מטאל",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://www.metalsucks.net/2025/07/19/fit-for-an-autopsy-the-callous-daoboys-and-more-join-forces-for-free-palestine-charity-shirt/"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "הניף דגל פלסטין על המגרש אחרי ניצחון מצרים במונדיאל והקדיש אותו לעם הפלסטיני (יולי 2026)",
+   "level": 2,
+   "name": "Hossam Hassan",
+   "prof": "מאמן כדורגל",
+   "reg": "ME",
+   "side": "P",
+   "url": "https://sports.yahoo.com/articles/egypt-coach-waves-palestinian-flag-202251263.html"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "פרשה מפסטיבל Download במחאה על קשרי נותן החסות ברקליס לישראל, בסולידריות עם פלסטין (יוני 2024)",
+   "level": 3,
+   "name": "Ithaca",
+   "prof": "להקת מטאלקור",
+   "reg": "UK",
+   "side": "P",
+   "url": "https://www.metalsucks.net/2024/06/11/ithaca-the-latest-band-to-back-out-of-download-festival-in-protest-of-sponsors-israeli-ties/"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "חתמה ראשונה על מכתב לאולמות שדחו את סיבוב Free Palestine של מקלמור, שמזכיר רצח עם (נובמבר 2026)",
+   "level": 2,
+   "name": "Jane Fonda",
+   "prof": "שחקנית",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://www.thewrap.com/culture-lifestyle/culture/macklemore-free-palestine-tour-venues-blocked-jane-fonda-open-letter/"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "אמר בפודקאסט שההיסטוריה לא תשפוט זאת בעין יפה ולעג למי שטוענים שאין זה רצח עם (דצמבר 2026)",
+   "level": 2,
+   "name": "Joe Rogan",
+   "prof": "פודקאסטר",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://www.ynetnews.com/culture/article/rjwezwlxxx"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "לפי ישראל היום חתם על עצומות תמיכה בזכות ישראל להגן על עצמה ומתנגד לחרם התרבותי; יופיע בתל אביב",
+   "level": 2,
+   "name": "John Malkovich",
+   "prof": "שחקן",
+   "reg": "NA",
+   "side": "I",
+   "url": "https://www.israelhayom.co.il/culture/stage/article/21320633"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "פרשה מהקדם-אירוויזיון הפולני בגלל עזה ואמרה שישראל לא צריכה להשתתף בתחרות (דצמבר 2026)",
+   "level": 3,
+   "name": "Justyna Steczkowska",
+   "prof": "זמרת",
+   "reg": "EU",
+   "side": "P",
+   "url": "https://www.israelhayom.co.il/culture/music/article/21985446"
+  },
+  {
+   "added": "2026-11-29",
+   "basis": "הניף דגל פלסטין ועשה מחוות הזדהות במשחק בשיקטאש מול הפועל באר שבע (נובמבר 2026)",
+   "level": 2,
+   "name": "Kassoum Ouattara",
+   "prof": "כדורגלן",
+   "reg": "OT",
+   "side": "P",
+   "url": "https://www.middleeastmonitor.com/20261128-gaza-mural-on-rubble-honors-besiktas-players-solidarity-with-palestinians/"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "תרמה נעליים חתומות למכירה פומבית של Small Steps Project למען ילדים בעזה (דצמבר 2026)",
+   "level": 1,
+   "name": "Kate Moss",
+   "prof": "דוגמנית",
+   "reg": "UK",
+   "side": "P",
+   "url": "https://www.newarab.com/news/kate-winslet-lewis-hamilton-donate-shoes-aid-gaza-children"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "תרמה נעליים חתומות למכירה פומבית של Small Steps Project למען ילדים בעזה (דצמבר 2026)",
+   "level": 1,
+   "name": "Kate Winslet",
+   "prof": "שחקנית",
+   "reg": "UK",
+   "side": "P",
+   "url": "https://www.newarab.com/news/kate-winslet-lewis-hamilton-donate-shoes-aid-gaza-children"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "השתתפה בקמפיין חרם תרבותי ב-2015 וחתמה ב-2025 על התחייבות להחרים מוסדות תרבות ישראליים",
+   "level": 3,
+   "name": "Kathleen Chalfant",
+   "prof": "שחקנית",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://nypost.com/2026/12/05/us-news/actors-in-broadway-holocaust-hit-here-there-are-blueberries-openly-bash-boycott-israel/"
+  },
+  {
+   "added": "2026-11-20",
+   "basis": "פוסט באינסטגרם שבו כתב שישראל טבחה באלפי ילדים פלסטינים (מאי 2025)",
+   "level": 2,
+   "name": "Kayvan Novak",
+   "prof": "שחקן",
+   "reg": "UK",
+   "side": "P",
+   "url": "https://www.newarab.com/news/british-actor-kayvan-novak-condemns-massacring-gaza-children"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "משך שיר מהקדם-אירוויזיון הפולני כדי להפנות תשומת לב לסבל האזרחים בעזה (דצמבר 2026)",
+   "level": 2,
+   "name": "Kizo",
+   "prof": "ראפר",
+   "reg": "EU",
+   "side": "P",
+   "url": "https://eurovoix.com/2026/12/02/pawbeats-ft-justyna-steczkowska-kizo-withdraw-from-krajowe-preselekcje-do-eurowizji-2027/"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "תרם נעליים למכירה הפומבית Step Up For Gaza של Small Steps Project למען ילדי עזה (2025)",
+   "level": 1,
+   "name": "Laurence Fishburne",
+   "prof": "שחקן",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://en.royanews.tv/news/65654/Celebrities-rally-for-Gaza-children-in-auction-to-deliver-shoes"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "תרם נעליים חתומות למכירה פומבית של Small Steps Project למען ילדים בעזה (דצמבר 2026)",
+   "level": 1,
+   "name": "Liam Hemsworth",
+   "prof": "שחקן",
+   "reg": "OC",
+   "side": "P",
+   "url": "https://www.newarab.com/news/kate-winslet-lewis-hamilton-donate-shoes-aid-gaza-children"
+  },
+  {
+   "added": "2026-11-29",
+   "basis": "אמרה שהיא מקללת את רצח העם בעזה, לאחר מחאת אוהדי בשיקטאש (נובמבר 2026)",
+   "level": 2,
+   "name": "Linet",
+   "prof": "זמרת",
+   "reg": "ME",
+   "side": "P",
+   "url": "https://www.ynetnews.com/culture/article/rkoq9dok7x"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "הצהיר על הבמה I'm Jewish, I'm pro-Palestine בתגובה לצעקות אנטישמיות מהקהל (אוקטובר 2026)",
+   "level": 2,
+   "name": "Lucas Zelnick",
+   "prof": "קומיקאי",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://townhall.com/news/mattvespa/2026/12/03/pro-palestine-jewish-comedian-was-aghast-over-an-audience-members-outburst-n2685539"
+  },
+  {
+   "added": "2026-11-22",
+   "basis": "פרשה מסיבוב ההופעות של אד שירן בהזדהות עם מקלמור שהורחק בשל אמירת Free Palestine (ספטמבר 2026)",
+   "level": 1,
+   "name": "Lukas Graham",
+   "prof": "להקה",
+   "reg": "EU",
+   "side": "P",
+   "url": "https://www.aljazeera.com/news/2026/9/16/the-artists-who-pulled-out-of-ed-sheerans-tour-over-palestine"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "קומיקאי ופעיל הסברה פרו-ישראלי; פרסם סרטון הגנה על תושבי יהודה ושומרון מול הסאטירה",
+   "level": 3,
+   "name": "Matan Peretz",
+   "prof": "קומיקאי",
+   "reg": "IL",
+   "side": "I",
+   "url": "https://www.israelnationalnews.com/news/437752"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "ביטל את הקרנת סרטו בפסטיבל קולנוע דרום בשדרות; המארגנים ייחסו זאת לסיבות פוליטיות (ספטמבר 2025)",
+   "level": 3,
+   "name": "Michel Gondry",
+   "prof": "במאי",
+   "reg": "EU",
+   "side": "P",
+   "url": "https://fr.timesofisrael.com/boycott-disrael-michel-gondry-retire-son-film-du-festival-cinema-south/"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "חתם על מכתב שקרא לאולמות בארה\"ב לארח את סיבוב Free Palestine של מקלמור (נובמבר 2026)",
+   "level": 2,
+   "name": "MORGXN",
+   "prof": "זמר",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://music.mxdwn.com/2026/11/30/news/janelle-monae-kneecap-aurora-more-sign-open-letter-denouncing-venues-that-didnt-book-macklemores-free-palestine-tour/"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "חתמה על מכתב CCFP שדוחה את האשמת ישראל ברצח עם בעזה (ספטמבר 2026)",
+   "level": 2,
+   "name": "Nancy Spielberg",
+   "prof": "מפיקה",
+   "reg": "NA",
+   "side": "I",
+   "url": "https://www.creativecommunityforpeace.com/blog/2026/09/08/rejectlie/"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "משך שיר מהקדם-אירוויזיון הפולני כדי להפנות תשומת לב לסבל האזרחים בעזה (דצמבר 2026)",
+   "level": 2,
+   "name": "Pawbeats",
+   "prof": "מפיק מוזיקלי",
+   "reg": "EU",
+   "side": "P",
+   "url": "https://eurovoix.com/2026/12/02/pawbeats-ft-justyna-steczkowska-kizo-withdraw-from-krajowe-preselekcje-do-eurowizji-2027/"
+  },
+  {
+   "added": "2026-11-29",
+   "basis": "נאם בוועידת BDS@20 בברצלונה, שיבח את תנועת ה-BDS וקרא לסיום האפרטהייד והכיבוש (נובמבר 2026)",
+   "level": 3,
+   "name": "Pep Guardiola",
+   "prof": "מאמן כדורגל",
+   "reg": "EU",
+   "side": "P",
+   "url": "https://www.aljazeera.com/sports/2026/11/26/pep-guardiola-calls-on-world-to-disobey-horror-over-gaza-and-praises-bds"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "הראשונה שפרשה מ-Download בחרם ברקליס: לא נשתתף באירוע שנותן החסות שלו מרוויח מרצח עם",
+   "level": 3,
+   "name": "Pest Control",
+   "prof": "להקת ת'ראש-הארדקור",
+   "reg": "UK",
+   "side": "P",
+   "url": "https://www.loudersound.com/news/scowl-speed-zulu-pest-control-pull-out-of-download"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "חתם על מכתב CCFP שדוחה את האשמת ישראל ברצח עם בעזה (ספטמבר 2026)",
+   "level": 2,
+   "name": "Peter Himmelman",
+   "prof": "זמר",
+   "reg": "NA",
+   "side": "I",
+   "url": "https://www.creativecommunityforpeace.com/blog/2026/09/08/rejectlie/"
+  },
+  {
+   "added": "2026-11-22",
+   "basis": "השתתפה במופע סיבוב Free Palestine של מקלמור בפריז (אוקטובר 2026)",
+   "level": 2,
+   "name": "Pomme",
+   "prof": "זמרת",
+   "reg": "EU",
+   "side": "P",
+   "url": "https://www.ibtimes.co.uk/macklemore-says-speaking-out-palestine-simply-human-after-being-dropped-ed-sheeran-tour-1829246"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "הכריזה Free Palestine והודיעה שתגייס כסף למען הפלסטינים בסיבוב הפרידה שלה (מאי 2025)",
+   "level": 2,
+   "name": "Refused",
+   "prof": "להקת הארדקור",
+   "reg": "EU",
+   "side": "P",
+   "url": "https://loudwire.com/refused-debate-effectiveness-festival-boycott-support-palestine/"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "פרסמה הודעה שגינתה את מעשי הזוועה של חמאס ב-7 באוקטובר וכינתה אותו ארגון טרור (אוקטובר 2023)",
+   "level": 1,
+   "name": "Rush",
+   "prof": "להקת רוק",
+   "reg": "NA",
+   "side": "I",
+   "url": "https://blabbermouth.net/news/geddy-lee-explains-why-it-was-important-for-rush-to-speak-out-on-israel-hamas-war"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "פרשה מפסטיבל Download בגלל חסות בנק ברקליס וכתבה Free Palestine (יוני 2024)",
+   "level": 3,
+   "name": "Scowl",
+   "prof": "להקת הארדקור",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://www.loudersound.com/news/scowl-speed-zulu-pest-control-pull-out-of-download"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "תרמה נעליים חתומות למכירה פומבית של Small Steps Project למען ילדים בעזה (דצמבר 2026)",
+   "level": 1,
+   "name": "Sia",
+   "prof": "זמרת",
+   "reg": "OC",
+   "side": "P",
+   "url": "https://www.newarab.com/news/kate-winslet-lewis-hamilton-donate-shoes-aid-gaza-children"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "השתתפה בחולצת צדקה Free Palestine שהכנסותיה נתרמו ל-Medical Aid for Palestinians (יולי 2025)",
+   "level": 2,
+   "name": "Silent Planet",
+   "prof": "להקת מטאלקור",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://www.metalsucks.net/2025/07/19/fit-for-an-autopsy-the-callous-daoboys-and-more-join-forces-for-free-palestine-charity-shirt/"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "תרם נעליים חתומות למכירה פומבית של Small Steps Project למען ילדים בעזה (דצמבר 2026)",
+   "level": 1,
+   "name": "Simon Pegg",
+   "prof": "שחקן",
+   "reg": "UK",
+   "side": "P",
+   "url": "https://www.newarab.com/news/kate-winslet-lewis-hamilton-donate-shoes-aid-gaza-children"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "פרשה מפסטיבל Download בגלל חסות ברקליס ומעורבות הבנק במלחמה בעזה (יוני 2024)",
+   "level": 3,
+   "name": "Speed",
+   "prof": "להקת הארדקור",
+   "reg": "OC",
+   "side": "P",
+   "url": "https://www.loudersound.com/news/scowl-speed-zulu-pest-control-pull-out-of-download"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "כתב שהוא תומך בישראל ללא סייג ובזכותה להגן על עצמה מול חמאס (אוקטובר 2023)",
+   "level": 2,
+   "name": "Steven Wilson",
+   "prof": "מוזיקאי רוק מתקדם",
+   "reg": "UK",
+   "side": "I",
+   "url": "https://blabbermouth.net/news/steven-wilson-we-are-living-through-sad-and-terrible-times"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "השתתפה בחולצת צדקה Free Palestine שהכנסותיה נתרמו ל-Medical Aid for Palestinians (יולי 2025)",
+   "level": 2,
+   "name": "Stray From The Path",
+   "prof": "להקת הארדקור",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://www.metalsucks.net/2025/07/19/fit-for-an-autopsy-the-callous-daoboys-and-more-join-forces-for-free-palestine-charity-shirt/"
+  },
+  {
+   "added": "2026-11-22",
+   "basis": "השתתף במופע סיבוב Free Palestine של מקלמור בפריז (אוקטובר 2026)",
+   "level": 2,
+   "name": "Tamer Nafar",
+   "prof": "ראפר",
+   "reg": "ME",
+   "side": "P",
+   "url": "https://www.ibtimes.co.uk/macklemore-says-speaking-out-palestine-simply-human-after-being-dropped-ed-sheeran-tour-1829246"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "השתתפה בחולצת צדקה Free Palestine שהכנסותיה נתרמו ל-Medical Aid for Palestinians (יולי 2025)",
+   "level": 2,
+   "name": "The Callous Daoboys",
+   "prof": "להקת מטאלקור",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://www.metalsucks.net/2025/07/19/fit-for-an-autopsy-the-callous-daoboys-and-more-join-forces-for-free-palestine-charity-shirt/"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "הסולן קרא Freedom for Palestine והלהקה פרשה דגל ענק בפסטיבל When We Were Young (אוקטובר 2025)",
+   "level": 2,
+   "name": "The Used",
+   "prof": "להקת פוסט-הארדקור",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://www.aol.com/news/destroy-american-fascism-blink-182-162736823.html"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "הציע שירותי מאסטרינג בתמורה לתרומות לסיוע הומניטרי בעזה (אוקטובר 2023)",
+   "level": 1,
+   "name": "Will Putney",
+   "prof": "מפיק מטאל וגיטריסט",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://www.theprp.com/2023/10/30/news/will-putney-fit-for-an-autopsy-etc-sparks-heated-discussion-with-his-plans-to-benefit-those-in-crisis-in-gaza/"
+  },
+  {
+   "added": "2026-11-22",
+   "basis": "הופיע בחולצת Free Palestine בשתי הופעות באצטדיון ג'ילט (אוקטובר 2026)",
+   "level": 2,
+   "name": "Zach Bryan",
+   "prof": "זמר קאנטרי",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://www.timesofisrael.com/country-star-zach-bryan-performs-in-free-palestine-shirt-at-gillette-stadium/"
+  },
+  {
+   "added": "2026-12-06",
+   "basis": "הודיעה על החרמת פסטיבל Download במסגרת חרם ברקליס (יוני 2024)",
+   "level": 3,
+   "name": "Zulu",
+   "prof": "להקת הארדקור",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://www.loudersound.com/news/scowl-speed-zulu-pest-control-pull-out-of-download"
+  }
+ ]
+}
