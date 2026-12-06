@@ -317,9 +317,16 @@ select{border-radius:0;border:0;border-bottom:1px solid var(--muted);background:
 
 /* ---- language toggle + English (LTR) mode ---- */
 .mast{position:relative}
-.langbtn{position:absolute;top:0;inset-inline-end:0;padding:6px 12px;border:1px solid var(--card-line);border-radius:999px;background:var(--card);color:var(--fg);font:600 .8rem var(--display),var(--body);cursor:pointer}
+.langwrap{position:absolute;top:0;inset-inline-end:0;z-index:5}
+.langbtn{padding:6px 12px;border:1px solid var(--card-line);border-radius:999px;background:var(--card);color:var(--fg);font:600 .8rem var(--display),var(--body);cursor:pointer}
 .langbtn{display:inline-flex;align-items:center;gap:7px;direction:ltr}.langbtn .lf{height:13px;width:auto;border-radius:2px;display:block;box-shadow:0 0 0 1px rgba(255,255,255,.25)}
-@media (max-width:560px){.langbtn{position:static;align-self:flex-end;margin-bottom:-6px}}
+.langbtn .car{width:9px;height:9px;opacity:.7;transition:transform .15s}.langbtn[aria-expanded="true"] .car{transform:rotate(180deg)}
+.langmenu{position:absolute;top:calc(100% + 6px);inset-inline-end:0;min-width:132px;margin:0;padding:4px;list-style:none;background:var(--card);border:1px solid var(--card-line);border-radius:12px;box-shadow:0 10px 28px rgba(0,0,0,.45)}
+.langmenu button{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:8px 10px;border:0;border-radius:8px;background:none;color:var(--fg);font:600 .85rem var(--body);cursor:pointer;text-align:start}
+.langmenu button:hover,.langmenu button:focus-visible{background:var(--track);outline:none}
+.langmenu button[aria-checked="true"]{color:var(--fg)}.langmenu button[aria-checked="false"]{color:var(--muted)}
+.langmenu .ck{width:13px;height:13px;visibility:hidden}.langmenu button[aria-checked="true"] .ck{visibility:visible}
+@media (max-width:560px){.langwrap{position:relative;align-self:flex-end;margin-bottom:-6px}}
 .how.about{margin-top:-6px}.how.about summary{padding:5px 13px;font-size:.84rem;color:var(--muted)}
 .ver{margin-top:6px;font-size:.78rem;opacity:.75;font-variant-numeric:tabular-nums}
 .nm small.en{display:block;font:500 .78rem var(--body);color:var(--muted);letter-spacing:0;margin-top:1px;text-align:right}.nm .rk+small.en{display:block}
@@ -358,7 +365,7 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
 <div class="banner" role="img" aria-label="דגל ישראל משמאל ודגל פלסטין מימין, דוהים לקראת האמצע"></div>
 <div class="wrap">
   <header class="mast">
-    <button type="button" class="langbtn" id="langbtn" aria-label="Switch language">EN</button>
+    <div class="langwrap" id="langwrap"><button type="button" class="langbtn" id="langbtn" aria-haspopup="menu" aria-expanded="false" aria-controls="langmenu" aria-label="Language">EN</button><ul class="langmenu" id="langmenu" role="menu" hidden><li role="none"><button type="button" role="menuitemradio" data-lang="he" lang="he">עברית</button></li><li role="none"><button type="button" role="menuitemradio" data-lang="en" lang="en">English</button></li></ul></div>
     <div class="news" id="news" hidden><button type="button" class="newsbtn" id="newsbtn" aria-expanded="false"></button><div class="newsbody" id="newsbody" hidden></div></div>
     <h1 class="brand" dir="ltr" lang="en"><span class="bw">which</span><span class="bs2">side</span></h1>
     <p class="deck">המאגר המקיף שעושה סדר בנושא ומגלה עם הוכחות מי בעדנו ומי לא</p>
@@ -6803,9 +6810,9 @@ $('ftags').addEventListener('click',e=>{
 $('ftoggle').addEventListener('click',()=>{
   const open=$('filters').hidden;$('filters').hidden=!open;$('ftoggle').setAttribute('aria-expanded',open);
 });
-$('langbtn').innerHTML=WS_LANG==='en'?'<svg class="lf" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#fff"/><rect y="4" width="60" height="5" fill="#0038b8"/><rect y="31" width="60" height="5" fill="#0038b8"/><path d="M30 12.5l6.5 11.25h-13zM30 27.5l-6.5-11.25h13z" fill="none" stroke="#0038b8" stroke-width="1.6"/></svg><span>עב</span>':'<svg class="lf" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span>';
+$('langbtn').innerHTML=(WS_LANG==='en'?'<svg class="lf" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span>':'<svg class="lf" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#fff"/><rect y="4" width="60" height="5" fill="#0038b8"/><rect y="31" width="60" height="5" fill="#0038b8"/><path d="M30 12.5l6.5 11.25h-13zM30 27.5l-6.5-11.25h13z" fill="none" stroke="#0038b8" stroke-width="1.6"/></svg><span>עב</span>')+'<svg class="car" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5L5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 // site version and database date: bump WS_VER on every site update, WS_DB when the data changes
-const WS_VER='5.6', WS_DB='2026-12';
+const WS_VER='5.7', WS_DB='2026-12';
 {const [y,m]=WS_DB.split('-').map(Number);const d=new Date(y,m-1,1).toLocaleDateString(WS_LANG==='en'?'en':'he',{month:'long',year:'numeric'});
  $('ver').textContent=WS_LANG==='en'?`Version ${WS_VER} · Database updated: ${d}`:`גרסה ${WS_VER} · המאגר עודכן: ${d}`;}
 // update notice for returning visitors: raise id and rewrite the text only on a meaningful update
@@ -6827,11 +6834,25 @@ const WS_NEWS={id:7,he:'חדש בלשונית סנקציות ואמברגו: ח�
 let insShow;{const show=insShow=v=>{document.querySelectorAll('#view-insights [data-sec]').forEach(e=>{e.hidden=e.dataset.sec!==v});
   document.querySelectorAll('#ins-nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));if(v==='cty')renderCountries()};
  $('ins-nav').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.v)});show('hi');}
-$('langbtn').addEventListener('click',()=>{
-  const n=WS_LANG==='en'?'he':'en';try{localStorage.setItem('ws_lang',n)}catch(e){}
+// language menu: the button shows the language in use; the menu lists both and marks the current one
+{const btn=$('langbtn'),menu=$('langmenu'),items=[...menu.querySelectorAll('button')];
+ const ck='<svg class="ck" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+ items.forEach(b=>{b.setAttribute('aria-checked',String(b.dataset.lang===WS_LANG));b.insertAdjacentHTML('beforeend',ck)});
+ const open=o=>{menu.hidden=!o;btn.setAttribute('aria-expanded',String(o))};
+ const pick=n=>{
+  open(false);if(n===WS_LANG)return;
+  try{localStorage.setItem('ws_lang',n)}catch(e){}
   if(/lang=/.test(location.search)||!/claude|anthropic/.test(location.hostname)){try{const u=new URL(location.href);u.searchParams.set('lang',n);location.replace(u.toString());return}catch(e){}}
   location.reload();
-});
+ };
+ btn.addEventListener('click',()=>{const o=menu.hidden;open(o);if(o)(items.find(b=>b.dataset.lang===WS_LANG)||items[0]).focus()});
+ menu.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(b.dataset.lang)});
+ menu.addEventListener('keydown',e=>{const i=items.indexOf(document.activeElement);
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();items[(i+(e.key==='ArrowDown'?1:items.length-1))%items.length].focus()}
+  else if(e.key==='Escape'){open(false);btn.focus()}});
+ document.addEventListener('click',e=>{if(!menu.hidden&&!$('langwrap').contains(e.target))open(false)});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){open(false);btn.focus()}});
+}
 function update(){state.shown=120;render()}
 
 $('q').addEventListener('input',e=>{state.q=e.target.value;update()});
