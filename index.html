@@ -348,6 +348,24 @@ select{border-radius:0;border:0;border-bottom:1px solid var(--muted);background:
 .ver{margin-top:6px;font-size:.78rem;opacity:.75;font-variant-numeric:tabular-nums}
 .nm small.en{display:block;font:500 .78rem var(--body);color:var(--muted);letter-spacing:0;margin-top:1px;text-align:right}.nm .rk+small.en{display:block}
 .subnav{display:flex;flex-wrap:wrap;gap:8px}
+.ctl[hidden],.subnav[hidden],[data-part][hidden]{display:none}
+.subtabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 0 4px;margin-top:-28px;margin-bottom:-12px;margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px))}
+.subtabs::-webkit-scrollbar{display:none}
+.allbtn{display:inline-flex;align-items:center;gap:7px;flex:none;padding:8px 14px;border:1px solid var(--card-line);border-radius:999px;background:transparent;color:var(--fg);font:600 .95rem var(--body);cursor:pointer;white-space:nowrap}
+.allbtn svg{width:16px;height:16px;display:block}
+.allbtn[aria-expanded="true"]{background:var(--card);border-color:var(--fg)}
+.allbtn:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+.allmenu{margin-top:-28px;background:var(--card);border:1px solid var(--card-line);border-radius:var(--r);padding:20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;box-shadow:0 10px 28px rgba(0,0,0,.35)}
+.allmenu[hidden]{display:none}
+.allmenu h3{margin:0 0 6px;font:800 1rem var(--display)}
+.allmenu a{display:block;padding:5px 0;color:var(--muted);text-decoration:none;font-size:.9rem}
+.allmenu a:hover,.allmenu a:focus-visible{color:var(--fg);outline:none;text-decoration:underline}
+.allmenu a[aria-current="page"]{color:var(--fg);font-weight:700}
+@media (max-width:700px){.allmenu{grid-template-columns:repeat(2,minmax(0,1fr));padding:16px}}
+@media (max-width:520px){.allbtn span{display:none}.allbtn{padding:8px 10px}}
+.subtabs a{padding:7px 14px;border:1px solid var(--card-line);border-radius:999px;color:var(--muted);font:500 .88rem var(--body);text-decoration:none;white-space:nowrap}
+.subtabs a[aria-current="page"]{background:var(--card);color:var(--fg);border-color:var(--fg);font-weight:700}
+.subtabs a:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
 .subnav button{padding:8px 14px;border:1px solid var(--card-line);border-radius:999px;background:transparent;color:var(--muted);font:500 .9rem var(--body);cursor:pointer}
 .subnav button[aria-pressed="true"]{background:var(--card);color:var(--fg);border-color:var(--fg);font-weight:700}
 .subnav button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
@@ -422,14 +440,9 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
     <p class="hint" id="scan">הרשימה מתעדכנת בסריקת חדשות שבועית.</p>
   </header>
 
-  <nav class="tabs" aria-label="תצוגה">
-    <a href="#names" id="tab-list">כל השמות</a>
-    <a href="#summary" id="tab-summary">סיכום</a>
-    <a href="#biggest" id="tab-biggest">מדגמים</a>
-    <a href="#insights" id="tab-insights">תובנות</a>
-    <a href="#sanctions" id="tab-sanctions">סנקציות ואמברגו</a>
-    <a href="#polls" id="tab-polls">דעת קהל</a>
-  </nav>
+  <nav class="tabs" id="topics" aria-label="נושאים"></nav>
+  <nav class="allmenu" id="allmenu" aria-label="כל הנושאים" hidden></nav>
+  <nav class="subtabs" id="subtabs" aria-label="תת-נושאים"></nav>
 
   <div class="view" id="view-list">
   <section class="dist" aria-label="התפלגות">
@@ -472,7 +485,7 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
 
   <div class="view" id="view-summary" hidden>
     <div class="controls">
-      <div class="ctl"><span class="ctl-l">חתך</span><div class="seg" id="sdim" role="group" aria-label="חתך">
+      <div class="ctl" hidden><span class="ctl-l">חתך</span><div class="seg" id="sdim" role="group" aria-label="חתך">
         <button type="button" data-v="cat" aria-pressed="true">לפי תחום</button>
         <button type="button" data-v="src" aria-pressed="false">לפי מקור</button>
         <button type="button" data-v="reg" aria-pressed="false">לפי אזור</button>
@@ -510,7 +523,8 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
     <ul class="list" id="toplist"></ul>
   </div>
   <div class="view" id="view-insights" hidden>
-    <div class="subnav" id="ins-nav" role="group" aria-label="תובנות">
+    <div class="subnav" id="ins-nav" role="group" aria-label="תובנות" hidden>
+      <button type="button" data-v="silent" aria-pressed="false">השותקים</button>
       <button type="button" data-v="hi" aria-pressed="true">שיאים</button>
       <button type="button" data-v="time" aria-pressed="false">ציר זמן</button>
       <button type="button" data-v="depth" aria-pressed="false">עוצמה ושתיקה</button>
@@ -531,7 +545,7 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
       <p class="ins-sub">חלוקת כל צד לפי עוצמת המעורבות, מהצהרה חד-פעמית ועד פעולה מתמשכת.</p>
       <div id="ins-depth"></div>
     </section>
-    <section class="ins-card" data-sec="depth">
+    <section class="ins-card" data-sec="silent">
       <h2>רוב הגדולים שותקים</h2>
       <p class="ins-sub">שיעור מי שלא נמצאה להם שום התבטאות, בשני המדגמים הסגורים. אלה המדגמים היחידים שלא נבחרו לפי מי שהתבטא.</p>
       <div id="ins-silent"></div>
@@ -569,13 +583,12 @@ html.en .nm,html.en .ins-top bdi{text-align:left}
   </div>
   </div>
   <div class="view" id="view-sanctions" hidden>
-    <p class="lead">צעדי ענישה והגבלה שמדינות נקטו נגד ישראל מאז 7 באוקטובר 2023, מקובצים לפי סוג הצעד. צעדים שהוכרזו וטרם נכנסו לתוקף מסומנים "מתוכנן".</p>
-    <div class="ins-grid" id="san-stats"></div>
-    <div id="san-cards" class="san-cards"></div>
-    <h2 class="civh">יוזמות לא ממשלתיות</h2>
-    <p class="lead">החלטות של אוניברסיטאות ושל איגודי עובדים, לא של ממשלות. הן מוצגות כאן בנפרד ואינן משפיעות על סיווג המדינה.</p>
-    <div class="ins-grid" id="civ-stats"></div>
-    <div id="civ-cards" class="san-cards"></div>
+    <p class="lead" data-part="gov">צעדי ענישה והגבלה שמדינות נקטו נגד ישראל מאז 7 באוקטובר 2023, מקובצים לפי סוג הצעד. צעדים שהוכרזו וטרם נכנסו לתוקף מסומנים "מתוכנן".</p>
+    <div class="ins-grid" id="san-stats" data-part="gov"></div>
+    <div id="san-cards" class="san-cards" data-part="gov"></div>
+    <p class="lead" data-part="civ">החלטות של אוניברסיטאות ושל איגודי עובדים, לא של ממשלות. הן מוצגות כאן בנפרד ואינן משפיעות על סיווג המדינה.</p>
+    <div class="ins-grid" id="civ-stats" data-part="civ"></div>
+    <div id="civ-cards" class="san-cards" data-part="civ"></div>
     <p class="hint">המקור העיקרי: מפת הסנקציות של JPPI, בתוספת דיווחי חדשות. סנקציות האיחוד האירופי על מתנחלים התקבלו פה אחד ולכן לא שויכו למדינות בודדות. נכון לדצמבר 2026.</p>
   </div>
   <div class="view" id="view-polls" hidden>
@@ -6850,11 +6863,11 @@ $('ftoggle').addEventListener('click',()=>{
 });
 $('langbtn').innerHTML=(WS_LANG==='en'?'<svg class="lf" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span>':'<svg class="lf" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#fff"/><rect y="4" width="60" height="5" fill="#0038b8"/><rect y="31" width="60" height="5" fill="#0038b8"/><path d="M30 12.5l6.5 11.25h-13zM30 27.5l-6.5-11.25h13z" fill="none" stroke="#0038b8" stroke-width="1.6"/></svg><span>עב</span>')+'<svg class="car" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5L5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 // site version and database date: bump WS_VER on every site update, WS_DB when the data changes
-const WS_VER='5.10', WS_DB='2026-12';
+const WS_VER='6.0', WS_DB='2026-12';
 {const [y,m]=WS_DB.split('-').map(Number);const d=new Date(y,m-1,1).toLocaleDateString(WS_LANG==='en'?'en':'he',{month:'long',year:'numeric'});
  $('ver').textContent=WS_LANG==='en'?`Version ${WS_VER} · Database updated: ${d}`:`גרסה ${WS_VER} · המאגר עודכן: ${d}`;}
 // update notice for returning visitors: raise id and rewrite the text only on a meaningful update
-const WS_NEWS={id:9,he:'לשונית חדשה, דעת קהל: סקרים על היחס לישראל ביותר מ-40 מדינות.',en:'New tab, Public opinion: polls on views of Israel in more than 40 countries.'};
+const WS_NEWS={id:10,he:'האתר סודר מחדש לארבעה נושאים: מפורסמים, גאוגרפיה, רשתות והשפעה, מגמות. חדש תחת גאוגרפיה: סקרי דעת קהל על ישראל.',en:'The site is now organised into four topics: Celebrities, Geography, Networks and influence, Trends. New under Geography: opinion polls on Israel.'};
 {let seen=null;try{seen=localStorage.getItem('ws_news')}catch(e){}
  const mark=()=>{try{localStorage.setItem('ws_news',String(WS_NEWS.id))}catch(e){}};
  if(seen===null)mark();
@@ -7347,18 +7360,41 @@ function renderPolls(){
       src([['Arab Center Washington DC','https://arabcenterdc.org/resource/arab-opinion-index-2025/'],['Middle East Eye','https://www.middleeasteye.net/news/majority-arabs-oppose-normalisation-israel-pan-arab-survey-finds']]));
   $('pol-hint').textContent=L('סקרים משקפים את מועד עריכתם ואת נוסח השאלה. הנתונים מוצגים כפי שפורסמו על ידי מכוני הסקרים. נכון לדצמבר 2026.','Polls reflect when they were taken and how the question was worded. Figures are shown as published by the polling organisations. As of December 2026.');
 }
+// ----- navigation: four topics, each with sub-topics. A sub-topic is [hash, Hebrew, English, view, argument for the view] -----
+const NAV=[
+ {he:'מפורסמים',en:'Celebrities',subs:[['names','כל השמות','All names','list'],['fields','לפי תחום','By field','summary','cat'],['sources','לפי מקור','By source','summary','src'],['samples','מדגמים','Samples','biggest']]},
+ {he:'גאוגרפיה',en:'Geography',subs:[['countries','עמדת מדינות','Country positions','insights','cty'],['sanctions','סנקציות ואמברגו','Sanctions and embargoes','sanctions','gov'],['initiatives','יוזמות לא ממשלתיות','Non-governmental initiatives','sanctions','civ'],['polls','דעת קהל','Public opinion','polls'],['regions','מפורסמים לפי אזור','Celebrities by region','summary','reg']]},
+ {he:'רשתות והשפעה',en:'Networks and influence',subs:[['networks','כוח ברשתות','Strength by network','insights','nets'],['bynetwork','פילוח לפי רשת','Breakdown by network','summary','net'],['influence','בעלי ההשפעה','Most influential','insights','inf'],['silent','השותקים','The silent','insights','silent']]},
+ {he:'מגמות',en:'Trends',subs:[['timeline','ציר זמן','Timeline','insights','time'],['depth','עוצמה','Intensity','insights','depth'],['records','שיאים','Highlights','insights','hi']]}];
+// addresses from before the reorganisation keep working
+const NAV_OLD={summary:'fields',biggest:'samples',insights:'records'};
+const VIEWS=['list','summary','biggest','insights','sanctions','polls'];
+{const en=WS_LANG==='en';
+ const all=en?'All topics':'כל הנושאים';
+ $('topics').innerHTML=`<button type="button" class="allbtn" id="allbtn" aria-expanded="false" aria-controls="allmenu" aria-label="${all}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>${all}</span></button>`+
+  NAV.map(t=>`<a href="#${t.subs[0][0]}">${en?t.en:t.he}</a>`).join('');
+ const open=o=>{$('allmenu').hidden=!o;$('allbtn').setAttribute('aria-expanded',String(o))};
+ $('allbtn').addEventListener('click',()=>open($('allmenu').hidden));
+ $('allmenu').addEventListener('click',e=>{if(e.target.closest('a'))open(false)});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('allmenu').hidden){open(false);$('allbtn').focus()}});}
+function navFind(){
+  let h=location.hash.slice(1);h=NAV_OLD[h]||h;
+  for(const t of NAV)for(const x of t.subs)if(x[0]===h)return [t,x];
+  return [NAV[0],NAV[0].subs[0]];
+}
+function navInto(el){const n=el.parentElement,a=el.getBoundingClientRect(),b=n.getBoundingClientRect();if(a.left<b.left||a.right>b.right)n.scrollLeft+=a.left<b.left?a.left-b.left-12:a.right-b.right+12}
 function route(){
-  const v=location.hash==='#summary'?'summary':location.hash==='#biggest'?'biggest':location.hash==='#insights'||location.hash==='#countries'?'insights':location.hash==='#sanctions'?'sanctions':location.hash==='#polls'?'polls':'list';
-  ['list','summary','biggest','insights','sanctions','polls'].forEach(n=>{
-    $('view-'+n).hidden=n!==v;
-    if(n===v)$('tab-'+n).setAttribute('aria-current','page');else $('tab-'+n).removeAttribute('aria-current');
-  });
+  const [T,S]=navFind(),v=S[3],arg=S[4],en=WS_LANG==='en';
+  VIEWS.forEach(n=>{$('view-'+n).hidden=n!==v});
+  $('topics').querySelectorAll('a').forEach((a,i)=>{if(NAV[i]===T)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  $('allmenu').innerHTML=NAV.map(t=>`<div><h3>${en?t.en:t.he}</h3>${t.subs.map(x=>`<a href="#${x[0]}"${x===S?' aria-current="page"':''}>${en?x[2]:x[1]}</a>`).join('')}</div>`).join('');
+  $('subtabs').innerHTML=T.subs.map(x=>`<a href="#${x[0]}"${x===S?' aria-current="page"':''}>${en?x[2]:x[1]}</a>`).join('');
   tip.hidden=true;
-  {const t=$('tab-'+v),n=t.parentElement;const a=t.getBoundingClientRect(),b=n.getBoundingClientRect();if(a.left<b.left||a.right>b.right)n.scrollLeft+=a.left<b.left?a.left-b.left-12:a.right-b.right+12}
-  if(v==='summary')renderSummary();
+  navInto($('topics').querySelector('[aria-current]'));navInto($('subtabs').querySelector('[aria-current]'));
+  if(v==='summary'){sum.dim=arg;[...$('sdim').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===arg));renderSummary()}
   if(v==='biggest')renderTop();
-  if(v==='insights'){renderInsights();if(location.hash==='#countries')insShow('cty')}
-  if(v==='sanctions')renderSanctions();
+  if(v==='insights'){renderInsights();insShow(arg)}
+  if(v==='sanctions'){renderSanctions();document.querySelectorAll('#view-sanctions [data-part]').forEach(e=>{e.hidden=e.dataset.part!==arg})}
   if(v==='polls')renderPolls();
 }
 addEventListener('hashchange',route);
@@ -7371,7 +7407,7 @@ const scanEl=$('scan');
 (async()=>{
   let db=null;
   try{db=window.claude&&window.claude.use?await window.claude.use('db'):null}catch(e){}
-  const fail=()=>{scanEl.textContent='לא ניתן לטעון כרגע את התוספות מהסריקה האוטומטית. מוצגת הרשימה הבסיסית.'};
+  const fail=()=>{scanEl.textContent=WS_LANG==='en'?'The additions from the automatic scan cannot be loaded right now. The base list is shown.':'לא ניתן לטעון כרגע את התוספות מהסריקה האוטומטית. מוצגת הרשימה הבסיסית.'};
   const timer=setTimeout(fail,10000);
   try{
     let docs,m=null;
@@ -7400,11 +7436,11 @@ const scanEl=$('scan');
     if(rows.length){
       PEOPLE.length=0;PEOPLE.push(...[...map.values()].map(finalize));
       recount();drawMeta();render();
-      if(location.hash==='#summary')renderSummary();
-      if(location.hash==='#biggest')renderTop();
-      if(location.hash==='#insights')renderInsights();
+      route();
     }
-    scanEl.textContent=(m&&typeof m.last==='string'?'סריקה אוטומטית אחרונה: '+m.last.slice(0,10)+'. ':'הרשימה מתעדכנת בסריקת חדשות שבועית. ')+rows.length+' רשומות נוספו מאז הקמת המאגר.';
+    {const d=m&&typeof m.last==='string'?m.last.slice(0,10):'';
+     scanEl.textContent=WS_LANG==='en'?(d?'Last automatic scan: '+d+'. ':'The list is updated by a weekly news scan. ')+rows.length+' entries added since the database was set up.'
+      :(d?'סריקה אוטומטית אחרונה: '+d+'. ':'הרשימה מתעדכנת בסריקת חדשות שבועית. ')+rows.length+' רשומות נוספו מאז הקמת המאגר.';}
   }catch(e){clearTimeout(timer);fail()}
 })();
 </script>
