@@ -7275,18 +7275,29 @@ function route(){
 addEventListener('hashchange',route);
 render();route();
 
-// ----- additions from the weekly automatic scan (kept in the artifact database) -----
+// ----- additions from the weekly automatic scan -----
+// On claude.ai they are read from the artifact database; on the static site, from additions.json,
+// which the weekly scan writes to the repository root. A missing file leaves the base list as it is.
 const scanEl=$('scan');
 (async()=>{
   let db=null;
   try{db=window.claude&&window.claude.use?await window.claude.use('db'):null}catch(e){}
-  if(!db)return;
   const fail=()=>{scanEl.textContent='לא ניתן לטעון כרגע את התוספות מהסריקה האוטומטית. מוצגת הרשימה הבסיסית.'};
   const timer=setTimeout(fail,10000);
   try{
-    const [snap,meta]=await Promise.all([db.collection('additions').limit(1000).get(),db.doc('meta/scan').get()]);
+    let docs,m=null;
+    if(db){
+      const [snap,meta]=await Promise.all([db.collection('additions').limit(1000).get(),db.doc('meta/scan').get()]);
+      docs=snap.docs.map(d=>d.data());m=meta.exists?meta.data():null;
+    }else{
+      const res=await fetch('additions.json',{cache:'no-cache'});
+      if(res.status===404){clearTimeout(timer);return}
+      if(!res.ok)throw new Error('additions.json '+res.status);
+      const j=await res.json();
+      docs=Array.isArray(j&&j.additions)?j.additions:[];m=j&&j.scan&&typeof j.scan==='object'?j.scan:null;
+    }
     clearTimeout(timer);
-    const rows=snap.docs.map(d=>d.data()).filter(r=>r&&typeof r.name==='string'&&r.name&&typeof r.prof==='string'&&(r.side==='P'||r.side==='I'));
+    const rows=docs.filter(r=>r&&typeof r.name==='string'&&r.name&&typeof r.prof==='string'&&(r.side==='P'||r.side==='I'));
     rows.forEach(r=>{
       const lv=Math.min(3,Math.max(1,r.level|0));
       let o=map.get(r.name);
@@ -7304,7 +7315,6 @@ const scanEl=$('scan');
       if(location.hash==='#biggest')renderTop();
       if(location.hash==='#insights')renderInsights();
     }
-    const m=meta.exists?meta.data():null;
     scanEl.textContent=(m&&typeof m.last==='string'?'סריקה אוטומטית אחרונה: '+m.last.slice(0,10)+'. ':'הרשימה מתעדכנת בסריקת חדשות שבועית. ')+rows.length+' רשומות נוספו מאז הקמת המאגר.';
   }catch(e){clearTimeout(timer);fail()}
 })();
