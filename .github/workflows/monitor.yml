@@ -1,0 +1,69 @@
+name: Site monitor
+
+# Hourly: site up / response time, domain and SSL expiry, GoatCounter stats.
+# Daily (03:xx UTC) and on manual run: also Lighthouse scores and a broken-link check.
+# Results go to status.json on the monitor-data branch (read by the dashboard).
+# Problems open a GitHub issue labelled "monitor" that mentions the owner.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: site-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Decide whether to run the daily checks
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(date -u +%H)" = "03" ]; then
+            echo "heavy=1" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Get previous status
+        run: |
+          git fetch --depth=1 origin monitor-data && git show FETCH_HEAD:status.json > /tmp/prev.json || echo '{}' > /tmp/prev.json
+
+      - name: Lighthouse (mobile and desktop)
+        if: steps.mode.outputs.heavy == '1'
+        continue-on-error: true
+        run: |
+          FLAGS="--quiet --chrome-flags=--headless=new --only-categories=performance,accessibility,best-practices,seo --output=json"
+          npx -y lighthouse@12 https://whichside.info $FLAGS --output-path=/tmp/lh-mobile.json || true
+          npx -y lighthouse@12 https://whichside.info $FLAGS --preset=desktop --output-path=/tmp/lh-desktop.json || true
+
+      - name: Ensure the monitor label exists
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh label create monitor --color B60205 --description "Automatic site monitor alerts" --repo "$GITHUB_REPOSITORY" 2>/dev/null || true
+
+      - name: Run checks
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+        run: |
+          mkdir -p /tmp/out
+          ARGS="--prev /tmp/prev.json --out /tmp/out/status.json --html index.html"
+          if [ "${{ steps.mode.outputs.heavy }}" = "1" ]; then
+            ARGS="$ARGS --heavy --lh-mobile /tmp/lh-mobile.json --lh-desktop /tmp/lh-desktop.json"
+          fi
+          python3 tools/monitor.py $ARGS
+
+      - name: Publish status.json to the monitor-data branch
+        run: |
+          cd /tmp/out
+          git init -q -b monitor-data
+          git add status.json
+          git -c user.name="site-monitor" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Update site status"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" monitor-data
