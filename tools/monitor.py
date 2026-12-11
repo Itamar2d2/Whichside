@@ -144,17 +144,18 @@ def goatcounter(token):
     def get(path, **q):
         status, body, _ = http(GC_API + path + "?" + urllib.parse.urlencode(q), headers=h)
         if status != 200:
-            raise RuntimeError(f"GoatCounter {path}: HTTP {status}")
+            raise RuntimeError(f"GoatCounter {path}: HTTP {status} {body[:200].decode('utf-8', 'replace')}")
         return json.loads(body)
 
-    start = (now - dt.timedelta(days=29)).strftime("%Y-%m-%d")
-    end = now.strftime("%Y-%m-%d")
+    # The API wants RFC 3339 datetimes rounded to the hour, not bare dates.
+    start = (now - dt.timedelta(days=29)).strftime("%Y-%m-%dT00:00:00Z")
+    end = now.strftime("%Y-%m-%dT%H:00:00Z")
     total = get("/stats/total", start=start, end=end)
     refs = get("/stats/toprefs", start=start, end=end, limit=10)
     pages = get("/stats/hits", start=start, end=end, limit=10)
     locs = get("/stats/locations", start=start, end=end, limit=8)
     return {
-        "updated_at": iso(now), "start": start, "end": end, "total_30d": total.get("total"),
+        "updated_at": iso(now), "start": start[:10], "end": end[:10], "total_30d": total.get("total"),
         "daily": [{"day": s["day"], "count": s.get("daily", 0)} for s in total.get("stats", [])],
         "refs": [{"name": r.get("name") or "(ישיר)", "count": r.get("count", 0)} for r in refs.get("stats", [])],
         "pages": [{"path": p.get("path"), "title": p.get("title", ""), "count": p.get("count", 0)} for p in pages.get("hits", [])],
