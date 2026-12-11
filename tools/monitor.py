@@ -176,7 +176,7 @@ def alerts_for(st):
     c = st.get("ssl", {})
     if "days" in c and c["days"] < 14:
         out.append(("ssl-expiry", f"תעודת ה־SSL פגה בעוד {c['days']} ימים",
-                    f"תאריך פקיעה: {c['expires']}. GitHub Pages אמור לחדש אותה לבד; אם לא, בדוק את Settings → Pages."))
+                    f"תאריך פקיעה: {c['expires']}. Cloudflare מחדש אותה לבד (Universal SSL); אם לא, בדוק ב־Cloudflare את SSL/TLS → Edge Certificates."))
     elif "error" in c:
         out.append(("ssl-expiry", "בעיה בתעודת ה־SSL", f"השגיאה: {c['error']}"))
     l = st.get("links") or {}
