@@ -1,7 +1,7 @@
 {
  "scan": {
-  "last": "2026-12-06",
-  "added_last_run": 6
+  "last": "2026-12-13",
+  "added_last_run": 3
  },
  "additions": [
   {
@@ -23,6 +23,16 @@
    "reg": "NA",
    "side": "P",
    "url": "https://www.jpost.com/diaspora/article-910011"
+  },
+  {
+   "added": "2026-12-13",
+   "basis": "לבש באירוע פרס בוקר חולצה בכיתוב \"אני מתנגד לרצח עם, אני תומך בסאלי רוני\" (דצמבר 2026)",
+   "level": 2,
+   "name": "Alfred Enoch",
+   "prof": "שחקן",
+   "reg": "UK",
+   "side": "P",
+   "url": "https://www.ibtimes.co.uk/i-oppose-genocide-i-support-sally-rooney-alfred-enoch-slams-uk-curbs-booker-prize-handwritten-1838247"
   },
   {
    "added": "2026-12-06",
@@ -263,6 +273,16 @@
    "reg": "UK",
    "side": "P",
    "url": "https://www.metalsucks.net/2024/06/11/ithaca-the-latest-band-to-back-out-of-download-festival-in-protest-of-sponsors-israeli-ties/"
+  },
+  {
+   "added": "2026-12-13",
+   "basis": "אמר Free Palestine בטקס The Game Awards וקרא להחרים את Xbox במסגרת BDS (דצמבר 2026)",
+   "level": 3,
+   "name": "Jake Strasser",
+   "prof": "מעצב משחקים",
+   "reg": "OC",
+   "side": "P",
+   "url": "https://aftermath.site/big-walk-game-awards-free-palestine/"
   },
   {
    "added": "2026-12-06",
@@ -533,6 +553,16 @@
    "reg": "NA",
    "side": "P",
    "url": "https://www.loudersound.com/news/scowl-speed-zulu-pest-control-pull-out-of-download"
+  },
+  {
+   "added": "2026-12-13",
+   "basis": "סיים את נאום הזכייה שלו בטקס The Game Awards במילים Free Palestine (דצמבר 2026)",
+   "level": 2,
+   "name": "Sean Velasco",
+   "prof": "מעצב משחקים",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://aftermath.site/big-walk-game-awards-free-palestine/"
   },
   {
    "added": "2026-12-06",
