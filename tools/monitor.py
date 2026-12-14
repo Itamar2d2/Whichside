@@ -163,6 +163,28 @@ def goatcounter(token):
     }
 
 
+def read_scan(path):
+    """Summary of the weekly scan that adds people to additions.json."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            d = json.load(f)
+    except Exception as e:
+        return {"error": str(e)[:200]}
+    adds = sorted(d.get("additions", []), key=lambda x: (x.get("added", ""), x.get("name", "")), reverse=True)
+    by_week = {}
+    for x in adds:
+        by_week[x.get("added")] = by_week.get(x.get("added"), 0) + 1
+    return {
+        "last": d.get("scan", {}).get("last"),
+        "added_last_run": d.get("scan", {}).get("added_last_run"),
+        "total": len(adds),
+        "pro_palestinian": sum(1 for x in adds if x.get("side") == "P"),
+        "pro_israeli": sum(1 for x in adds if x.get("side") == "I"),
+        "by_week": [{"day": k, "count": v} for k, v in sorted(by_week.items()) if k],
+        "recent": [{k: x.get(k) for k in ("added", "name", "prof", "side", "url")} for x in adds[:12]],
+    }
+
+
 def alerts_for(st):
     out = []
     s = st["site"]
@@ -226,6 +248,7 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--heavy", action="store_true")
     ap.add_argument("--html", default="index.html")
+    ap.add_argument("--additions", default="additions.json")
     ap.add_argument("--lh-mobile")
     ap.add_argument("--lh-desktop")
     a = ap.parse_args()
@@ -262,6 +285,8 @@ def main():
             st["goatcounter_error"] = str(e)[:200]
     else:
         st["goatcounter"] = prev.get("goatcounter")
+
+    st["scan"] = read_scan(a.additions)
 
     alerts = alerts_for(st)
     st["alerts"] = [{"key": k, "title": t} for k, t, _ in alerts]
