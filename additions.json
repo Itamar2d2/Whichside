@@ -1,8 +1,4 @@
 {
- "scan": {
-  "last": "2026-12-13",
-  "added_last_run": 3
- },
  "additions": [
   {
    "added": "2026-11-22",
@@ -33,6 +29,16 @@
    "reg": "UK",
    "side": "P",
    "url": "https://www.ibtimes.co.uk/i-oppose-genocide-i-support-sally-rooney-alfred-enoch-slams-uk-curbs-booker-prize-handwritten-1838247"
+  },
+  {
+   "added": "2026-12-20",
+   "basis": "משתתפת בקונצרט התרמה לתיאטרון הלאומי הפלסטיני אל-חכוואתי בירושלים",
+   "level": 1,
+   "name": "Ali Stroker",
+   "prof": "שחקנית",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://en.royanews.tv/news/77328"
   },
   {
    "added": "2026-12-06",
@@ -175,6 +181,26 @@
    "url": "https://www.creativecommunityforpeace.com/blog/2026/09/08/rejectlie/"
   },
   {
+   "added": "2026-12-20",
+   "basis": "חתמה על מכתב פתוח הקורא לשחרור מרואן ברגותי",
+   "level": 2,
+   "name": "Delia Smith",
+   "prof": "מגישת בישול",
+   "reg": "UK",
+   "side": "P",
+   "url": "https://morningstaronline.co.uk/article/global-campaign-launched-free-jailed-palestinian-leader-barghouti"
+  },
+  {
+   "added": "2026-12-20",
+   "basis": "הגן על ישראל ב-AmericaFest וכינה את טענות רצח העם בעזה \"שקר עצום\"",
+   "level": 2,
+   "name": "Dennis Prager",
+   "prof": "פרשן",
+   "reg": "NA",
+   "side": "I",
+   "url": "https://minneapolisbulletin.com/dennis-prager-defends-israel-and-rejects-gaza-genocide-allegations-at-americafest/"
+  },
+  {
    "added": "2026-11-22",
    "basis": "השתתף במופע סיבוב Free Palestine של מקלמור בפריז (אוקטובר 2026)",
    "level": 2,
@@ -183,6 +209,16 @@
    "reg": "NA",
    "side": "P",
    "url": "https://www.ibtimes.co.uk/macklemore-says-speaking-out-palestine-simply-human-after-being-dropped-ed-sheeran-tour-1829246"
+  },
+  {
+   "added": "2026-12-20",
+   "basis": "חתם על קריאת קמפיין Free Marwan לשחרור מרואן ברגותי",
+   "level": 2,
+   "name": "Don Cheadle",
+   "prof": "שחקן",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://www.aa.com.tr/en/world/more-than-20-marvel-universe-actors-join-campaign-for-release-of-palestinian-politician-marwan-barghouti/4037326"
   },
   {
    "added": "2026-11-29",
@@ -213,6 +249,16 @@
    "reg": "UK",
    "side": "P",
    "url": "https://www.concierto.cl/2026/09/lo-que-esta-pasando-en-gaza-la-respuesta-de-ed-sheeran-respecto-a-su-polemica-con-palestina"
+  },
+  {
+   "added": "2026-12-20",
+   "basis": "חתמו על קריאת קמפיין Free Marwan לשחרור מרואן ברגותי",
+   "level": 2,
+   "name": "Emma Corrin",
+   "prof": "שחקן/ית",
+   "reg": "UK",
+   "side": "P",
+   "url": "https://www.aa.com.tr/en/world/more-than-20-marvel-universe-actors-join-campaign-for-release-of-palestinian-politician-marwan-barghouti/4037326"
   },
   {
    "added": "2026-12-06",
@@ -255,6 +301,16 @@
    "url": "https://www.metalsucks.net/2025/07/19/fit-for-an-autopsy-the-callous-daoboys-and-more-join-forces-for-free-palestine-charity-shirt/"
   },
   {
+   "added": "2026-12-20",
+   "basis": "קראה בראיון ל-EFE \"לעצור את רצח העם\" וטענה בעבר לאפרטהייד",
+   "level": 2,
+   "name": "Honey Thaljieh",
+   "prof": "כדורגלנית לשעבר",
+   "reg": "ME",
+   "side": "P",
+   "url": "https://www.wireisrael.com/news/fifa-official-criticizes-israel-16"
+  },
+  {
    "added": "2026-12-06",
    "basis": "הניף דגל פלסטין על המגרש אחרי ניצחון מצרים במונדיאל והקדיש אותו לעם הפלסטיני (יולי 2026)",
    "level": 2,
@@ -263,6 +319,26 @@
    "reg": "ME",
    "side": "P",
    "url": "https://sports.yahoo.com/articles/egypt-coach-waves-palestinian-flag-202251263.html"
+  },
+  {
+   "added": "2026-12-20",
+   "basis": "חתם על קריאת קמפיין Free Marwan לשחרור מרואן ברגותי",
+   "level": 2,
+   "name": "Hugo Weaving",
+   "prof": "שחקן",
+   "reg": "OC",
+   "side": "P",
+   "url": "https://www.aa.com.tr/en/world/more-than-20-marvel-universe-actors-join-campaign-for-release-of-palestinian-politician-marwan-barghouti/4037326"
+  },
+  {
+   "added": "2026-12-20",
+   "basis": "חתם על מכתב פתוח הקורא לשחרור מרואן ברגותי",
+   "level": 2,
+   "name": "Ian McKellen",
+   "prof": "שחקן",
+   "reg": "UK",
+   "side": "P",
+   "url": "https://morningstaronline.co.uk/article/global-campaign-launched-free-jailed-palestinian-leader-barghouti"
   },
   {
    "added": "2026-12-06",
@@ -375,6 +451,16 @@
    "url": "https://www.newarab.com/news/british-actor-kayvan-novak-condemns-massacring-gaza-children"
   },
   {
+   "added": "2026-12-20",
+   "basis": "חתם על קריאת קמפיין Free Marwan לשחרור מרואן ברגותי",
+   "level": 2,
+   "name": "Kingsley Ben-Adir",
+   "prof": "שחקן",
+   "reg": "UK",
+   "side": "P",
+   "url": "https://www.aa.com.tr/en/world/more-than-20-marvel-universe-actors-join-campaign-for-release-of-palestinian-politician-marwan-barghouti/4037326"
+  },
+  {
    "added": "2026-12-06",
    "basis": "משך שיר מהקדם-אירוויזיון הפולני כדי להפנות תשומת לב לסבל האזרחים בעזה (דצמבר 2026)",
    "level": 2,
@@ -383,6 +469,16 @@
    "reg": "EU",
    "side": "P",
    "url": "https://eurovoix.com/2026/12/02/pawbeats-ft-justyna-steczkowska-kizo-withdraw-from-krajowe-preselekcje-do-eurowizji-2027/"
+  },
+  {
+   "added": "2026-12-20",
+   "basis": "משתתפת בקונצרט התרמה לתיאטרון הלאומי הפלסטיני אל-חכוואתי בירושלים",
+   "level": 1,
+   "name": "Lauren Patten",
+   "prof": "שחקנית",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://en.royanews.tv/news/77328"
   },
   {
    "added": "2026-12-06",
@@ -435,6 +531,16 @@
    "url": "https://www.aljazeera.com/news/2026/9/16/the-artists-who-pulled-out-of-ed-sheerans-tour-over-palestine"
   },
   {
+   "added": "2026-12-20",
+   "basis": "חתמה על מכתב פתוח הקורא לשחרור מרואן ברגותי",
+   "level": 2,
+   "name": "Margaret Atwood",
+   "prof": "סופרת",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://morningstaronline.co.uk/article/global-campaign-launched-free-jailed-palestinian-leader-barghouti"
+  },
+  {
    "added": "2026-12-06",
    "basis": "קומיקאי ופעיל הסברה פרו-ישראלי; פרסם סרטון הגנה על תושבי יהודה ושומרון מול הסאטירה",
    "level": 3,
@@ -473,6 +579,16 @@
    "reg": "NA",
    "side": "I",
    "url": "https://www.creativecommunityforpeace.com/blog/2026/09/08/rejectlie/"
+  },
+  {
+   "added": "2026-12-20",
+   "basis": "חתם על עצומה הקוראת לשחרור מרואן ברגותי",
+   "level": 2,
+   "name": "Paul Simon",
+   "prof": "זמר",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://www.timesofisrael.com/over-200-cultural-figures-call-for-release-of-palestinian-terror-convict-marwan-barghouti/"
   },
   {
    "added": "2026-12-06",
@@ -515,6 +631,16 @@
    "url": "https://www.creativecommunityforpeace.com/blog/2026/09/08/rejectlie/"
   },
   {
+   "added": "2026-12-20",
+   "basis": "חתם על מכתב פתוח הקורא לשחרור מרואן ברגותי",
+   "level": 2,
+   "name": "Philip Pullman",
+   "prof": "סופר",
+   "reg": "UK",
+   "side": "P",
+   "url": "https://www.theguardian.com/world/2025/dec/03/leading-cultural-figures-call-for-release-jailed-palestinian-leader-marwan-barghouti"
+  },
+  {
    "added": "2026-11-22",
    "basis": "השתתפה במופע סיבוב Free Palestine של מקלמור בפריז (אוקטובר 2026)",
    "level": 2,
@@ -533,6 +659,36 @@
    "reg": "EU",
    "side": "P",
    "url": "https://loudwire.com/refused-debate-effectiveness-festival-boycott-support-palestine/"
+  },
+  {
+   "added": "2026-12-20",
+   "basis": "חתם על מכתב פתוח הקורא לשחרור מרואן ברגותי",
+   "level": 2,
+   "name": "Richard Eyre",
+   "prof": "במאי",
+   "reg": "UK",
+   "side": "P",
+   "url": "https://www.theguardian.com/world/2025/dec/03/leading-cultural-figures-call-for-release-jailed-palestinian-leader-marwan-barghouti"
+  },
+  {
+   "added": "2026-12-20",
+   "basis": "חתם על קריאת קמפיין Free Marwan לשחרור מרואן ברגותי",
+   "level": 2,
+   "name": "Rob Delaney",
+   "prof": "קומיקאי",
+   "reg": "NA",
+   "side": "P",
+   "url": "https://www.aa.com.tr/en/world/more-than-20-marvel-universe-actors-join-campaign-for-release-of-palestinian-politician-marwan-barghouti/4037326"
+  },
+  {
+   "added": "2026-12-20",
+   "basis": "אמרה שהיא מגנה את \"רצח העם\" בפלסטין; הופיעה בקונצרט סולידריות לפלסטין בברצלונה",
+   "level": 2,
+   "name": "Rosalía",
+   "prof": "זמרת",
+   "reg": "EU",
+   "side": "P",
+   "url": "https://en.royanews.tv/news/77425/Spanish-singer-Rosal%C3%ADa-added-to-antisemitism-database-over-Palestine-stance"
   },
   {
    "added": "2026-12-06",
@@ -684,5 +840,9 @@
    "side": "P",
    "url": "https://www.loudersound.com/news/scowl-speed-zulu-pest-control-pull-out-of-download"
   }
- ]
+ ],
+ "scan": {
+  "added_last_run": 16,
+  "last": "2026-12-20"
+ }
 }
