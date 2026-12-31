@@ -617,11 +617,12 @@ const WS_LANG=(()=>{let l=null;try{l=new URLSearchParams(location.search).get('l
   if(l!=='en'&&l!=='he'){try{l=localStorage.getItem('ws_lang')}catch(e){}}
   return l==='en'?'en':'he'})();
 // shared translator core (also embedded in the page)
-function mkTr(D){
+function mkTr(D,X=new Map()){
   const HEB=/[֐-׿]/, miss=new Set();
   const fill=(e,n)=>{let i=0;return e.replace(/\{(\d)\}|#/g,(m,x)=>x!==undefined?(n[+x]??''):(n[i++]??''))};
   function trn(t){
     if(!HEB.test(t))return t;
+    if(X.has(t))return X.get(t);
     const nums=[];const k=t.replace(/\d[\d,.]*%?/g,m=>{nums.push(m);return '#'});
     if(D[k]!==undefined)return fill(D[k],nums);
     let m;
@@ -1605,6 +1606,15 @@ X (טוויטר)|X (Twitter)
 עוקבים במיליונים: # בצד הפלסטיני, # בצד הישראלי|Followers in millions: # on the Palestinian side, # on the Israeli side
 נוטה לצד הפלסטיני|Leans Palestinian
 שקול|Evenly split
+השותקים|The silent
+נושאים|Topics
+כל הנושאים|All topics
+תת-נושאים|Subtopics
+נוסף ב-#-#-#|Added #-#-#
+הגן על ישראל בתוכנית הרדיו שלו (יולי #)|Defended Israel on his radio show (July #)
+שמו פורסם ברשימת המשתתפים בפסטיבל הסולידריות Chile canta Palestina למען נפגעי עזה (אוקטובר #)|Announced in the lineup of Chile canta Palestina, a solidarity festival for victims in Gaza (October #)
+נכלל בסקירה של חשבונות שמעלים מודעות לפלסטין|Included in a roundup of accounts raising awareness of Palestine
+תמיכה בתנועת ה-BDS|Supports the BDS movement
 רבעון # #|Q# #
 # מדינות עם צעדים לשני הכיוונים|# countries with steps in both directions
 איי פוקלנד (איי מלווינס)|Falkland Islands (Islas Malvinas)
@@ -3805,7 +3815,7 @@ const WS_NM=(n,sub=true)=>{const he=WS_NAMES.get(n);const e=s=>String(s).replace
 const WS_T=(()=>{
   if(WS_LANG!=='en')return s=>s;
   const D={};WS_DICT.split('\n').forEach(l=>{const i=l.indexOf('|');if(i>0)D[l.slice(0,i)]=l.slice(i+1)});
-  const T=mkTr(D);const cache=new Map();
+  const X=new Map();const T=mkTr(D,X);const cache=new Map();
   const tx=s=>{if(!T.HEB.test(s))return s;let v=cache.get(s);if(v===undefined){const m=/^(\s*)([\s\S]*?)(\s*)$/.exec(s);v=m[1]+T.trn(m[2].replace(/\s+/g,' '))+m[3];cache.set(s,v)}return v};
   const ATTR=['placeholder','aria-label','title'];
   const walk=n=>{
@@ -3818,6 +3828,8 @@ const WS_T=(()=>{
   walk(document.body);
   new MutationObserver(ms=>{for(const m of ms){if(m.type==='characterData')walk(m.target);else if(m.type==='attributes')walk(m.target);else m.addedNodes.forEach(walk)}})
     .observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:ATTR});
+  // the scan's additions carry their own English text (basis_en, prof_en)
+  tx.add=(he,en)=>{if(typeof he!=='string'||typeof en!=='string'||!en||T.HEB.test(en))return;he=he.trim().replace(/\s+/g,' ');if(he&&T.HEB.test(T.trn(he))){X.set(he,en);cache.clear()}};
   return tx;
 })();
 const A4C='חתימה על מכתב Artists4Ceasefire: הפסקת אש, סיוע ושחרור החטופים';
@@ -4555,7 +4567,7 @@ Ginnifer Goodwin;שחקנית
 Emmy Rossum;שחקנית
 Maureen Lipman;שחקנית
 Anthony Edwards;שחקן
-Howard Stern;שדרן רדיו;;הבעת תמיכה בישראל בתוכנית הרדיו שלו`},
+Howard Stern;שדרן רדיו;;הגן על ישראל בתוכנית הרדיו שלו (יולי 2014)`},
 {s:'I',l:3,b:'',d:`Zach Sage Fox;קומיקאי ומשפיען;;תוכן פרו-ישראלי קבוע ברשתות
 Melinda Strauss;יוצרת תוכן TikTok;;תוכן פרו-ישראלי ב-TikTok
 Loay Alshareef;יוטיובר ומשפיען;;תוכן פרו-ישראלי
@@ -4757,7 +4769,7 @@ Pablo Chill-E;ראפר צ'יליאני;;תמיכה פומבית בעניין ה�
 Illapu;להקה צ'יליאנית;;תמיכה פומבית בעניין הפלסטיני
 Camila Moreno;זמרת-יוצרת צ'יליאנית;;תמיכה פומבית בעניין הפלסטיני
 Movimiento Original;הרכב היפ-הופ צ'יליאני;;תמיכה פומבית בעניין הפלסטיני
-Alex Anwandter;זמר צ'יליאני;;תמיכה פומבית בעניין הפלסטיני
+Alex Anwandter;זמר צ'יליאני;;שמו פורסם ברשימת המשתתפים בפסטיבל הסולידריות Chile canta Palestina למען נפגעי עזה (אוקטובר 2023)
 Yousra;שחקנית מצרייה;;כינתה את הסבל בעזה פשע נגד האנושות
 Ahmed El-Sakka;שחקן מצרי;;גינה את תוכניות עקירת הפלסטינים מעזה
 Tarek Lotfy;שחקן מצרי;;גינה את תוכניות עקירת הפלסטינים מעזה
@@ -4808,7 +4820,7 @@ Pink;זמרת;2;ביקרה את נאומי Free Palestine של Macklemore: אנ�
 Zach Kornfeld;יוטיובר, The Try Guys;;אירח את Creators for Palestine, תוכן על ההבדל בין יהדות לציונות
 Markiplier;יוטיובר;1;אישר שתרם בעילום שם להתרמה לארגוני סיוע לפלסטינים
 Khaby Lame;יוצר תוכן TikTok;1;הביע סולידריות עם הפלסטינים בשייח׳ ג׳ראח (2021)
-Subhi Taha;יוצר תוכן;;העלאת מודעות לפלסטין בחשבונות שלו
+Subhi Taha;יוצר תוכן;;נכלל בסקירה של חשבונות שמעלים מודעות לפלסטין
 Trevor Noah;קומיקאי ומנחה;;ביקר את ישראל ב-Daily Show: לא קרב הוגן (2021)
 Erin Hattamer;קומיקאית ויוצרת תוכן TikTok;;ארגנה את קמפיין Pass the Hat להתרמה למשפחות פלסטיניות
 Hank Green;יוטיובר וסופר;1;שיתף ותרם לקמפיין Pass the Hat למשפחות פלסטיניות
@@ -4829,7 +4841,7 @@ Naseeruddin Shah;שחקן הודי;;התבטא בפומבי בעד פלסטין
 Nora Fatehi;שחקנית ורקדנית בבוליווד;;התבטאה בפומבי בעד פלסטין
 Waad Al-Kateab;במאית;;מכתב הקורא לבריטניה לעצור את מכירת הנשק לישראל
 Daniela Shejade;מוזיקאית צ'יליאנית;;תמיכה פומבית בעניין הפלסטיני
-C-Funk;מוזיקאי צ'יליאני;;תמיכה פומבית בעניין הפלסטיני`},
+C-Funk;מוזיקאי צ'יליאני;;שמו פורסם ברשימת המשתתפים בפסטיבל הסולידריות Chile canta Palestina למען נפגעי עזה (אוקטובר 2023)`},
 {s:'I',l:3,b:'',d:`Adela Cojab;פעילה ומגישת פודקאסט;;פעילות נגד אנטישמיות ולמען ישראל ברשתות
 Shai Davidai;מרצה ופעיל רשת;;תמיכה קולנית בישראל ובסטודנטים יהודים
 Noy Leyb;יוצר תוכן;;תיעד את שירות המילואים שלו בעזה
@@ -4883,7 +4895,7 @@ Dave Chappelle;קומיקאי;2;כינה את המתרחש בעזה רצח עם
 Mehdi Hasan;עיתונאי ומגיש;2;ביקורת מתמשכת על המלחמה בעזה
 Chris Smalls;פעיל עובדים;3;השתתף במשט לעזה
 Shaun King;פעיל רשת;2;תוכן פרו-פלסטיני קבוע
-Linda Sarsour;פעילה;3;ארגון הפגנות ותמיכה ב-BDS`},
+Linda Sarsour;פעילה;3;תמיכה בתנועת ה-BDS`},
 {s:'I',l:2,b:'',d:`Bill Maher;מנחה וקומיקאי;3;מונולוגים חוזרים בעד העמדה הישראלית
 Jon Lovitz;קומיקאי;2;התבטאויות בתמיכה בישראל
 Quentin Tarantino;במאי;3;מתגורר בישראל וביקר בבסיס צבאי
@@ -6764,8 +6776,8 @@ Tones and I|https://www.buzzfeed.com/beccamonaghan/ed-sheeran-macklemore-palesti
 Xavier Dolan|https://www.buzzfeed.com/beccamonaghan/ed-sheeran-macklemore-palestine-support
 Michael Malarkey|https://www.aljazeera.com/news/longform/2025/9/25/who-are-the-artists-speaking-out-against-israels-war-on-gaza
 Gustaf Skarsgård|https://www.svenskafreds.se/upptack/fred-och-sakerhet/pressmeddelande-21-organisationer-laste-barnens-namn-i-tio-timmar-hann-inte-ens-lasa-halften/
-Alex Anwandter|https://www.elciudadano.com/?p=1089194
-C-Funk|https://www.elciudadano.com/?p=1089194
+Alex Anwandter|https://www.emol.com/noticias/Espectaculos/2023/10/25/1111009/artistas-festival-solidario-victimas-gaza.html
+C-Funk|https://www.emol.com/noticias/Espectaculos/2023/10/25/1111009/artistas-festival-solidario-victimas-gaza.html
 Subhi Taha|https://scoopempire.com/%EF%BB%BFfrom-bella-hadid-to-khaby-lame-here-are-the-accounts-raising-awareness-about-palestine/
 Hank Green|https://goodgoodgood.co/articles/erin-hattamer-tiktok-pass-the-hat
 John Green|https://goodgoodgood.co/articles/erin-hattamer-tiktok-pass-the-hat
@@ -7465,6 +7477,7 @@ const scanEl=$('scan');
       let o=map.get(r.name);
       if(!o){o={name:r.name,prof:r.prof,p:0,i:0,pb:'',ib:''};map.set(r.name,o)}
       const basis=String(r.basis||'');
+      if(WS_T.add){WS_T.add(basis,r.basis_en);WS_T.add(r.prof,r.prof_en)}
       if(r.side==='P'){if(lv>o.p){o.p=lv;o.pb=basis}}else{if(lv>o.i){o.i=lv;o.ib=basis}}
       if(typeof r.url==='string'&&/^https:\/\//.test(r.url))o.url=r.url;
       if(typeof r.added==='string')o.added=r.added.slice(0,10);

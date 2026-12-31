@@ -3,9 +3,11 @@
   {
    "added": "2026-11-22",
    "basis": "פרש מסיבוב ההופעות של אד שירן בעקבות הרחקת מקלמור והזכיר רצח עם וכיבוש (ספטמבר 2026)",
+   "basis_en": "Left Ed Sheeran's tour after Macklemore was dropped, citing genocide and occupation (September 2026)",
    "level": 2,
    "name": "Aaron Rowe",
    "prof": "זמר",
+   "prof_en": "singer",
    "reg": "UK",
    "side": "P",
    "url": "https://www.aljazeera.com/news/2026/9/16/the-artists-who-pulled-out-of-ed-sheerans-tour-over-palestine"
@@ -13,9 +15,11 @@
   {
    "added": "2026-11-22",
    "basis": "אמר בריאיון ל-GQ שלדעתו מתרחש בעזה רצח עם ושהוא רוצה פלסטין חופשית (ספטמבר 2026)",
+   "basis_en": "Told GQ that he believes a genocide is taking place in Gaza and that he wants a free Palestine (September 2026)",
    "level": 2,
    "name": "Adam Brody",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "NA",
    "side": "P",
    "url": "https://www.jpost.com/diaspora/article-910011"
@@ -23,9 +27,11 @@
   {
    "added": "2026-12-13",
    "basis": "לבש באירוע פרס בוקר חולצה בכיתוב \"אני מתנגד לרצח עם, אני תומך בסאלי רוני\" (דצמבר 2026)",
+   "basis_en": "Wore a shirt reading \"I oppose genocide, I support Sally Rooney\" at a Booker Prize event (December 2026)",
    "level": 2,
    "name": "Alfred Enoch",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "UK",
    "side": "P",
    "url": "https://www.ibtimes.co.uk/i-oppose-genocide-i-support-sally-rooney-alfred-enoch-slams-uk-curbs-booker-prize-handwritten-1838247"
@@ -33,9 +39,11 @@
   {
    "added": "2026-12-20",
    "basis": "משתתפת בקונצרט התרמה לתיאטרון הלאומי הפלסטיני אל-חכוואתי בירושלים",
+   "basis_en": "Taking part in a benefit concert for the Palestinian National Theatre El-Hakawati in Jerusalem",
    "level": 1,
    "name": "Ali Stroker",
    "prof": "שחקנית",
+   "prof_en": "actress",
    "reg": "NA",
    "side": "P",
    "url": "https://en.royanews.tv/news/77328"
@@ -43,9 +51,11 @@
   {
    "added": "2026-12-06",
    "basis": "מתעד תקיפות מתנחלים וצבא בגדה ומכנה אותן טיהור אתני; משרד הפנים פועל לשלול את דרכונו (דצמבר 2026)",
+   "basis_en": "Documents attacks by settlers and the army in the West Bank and calls them ethnic cleansing; the Interior Ministry is moving to revoke his passport (December 2026)",
    "level": 2,
    "name": "Andrey X",
    "prof": "יוצר תוכן ופעיל",
+   "prof_en": "content creator and activist",
    "reg": "IL",
    "side": "P",
    "url": "https://meduza.io/en/feature/2026/12/03/andrey-khrzhanovsky-moved-from-russia-to-israel-in-2022-and-became-an-activist-in-the-west-bank-now-israel-is-threatening-to-revoke-his-citizenship-meduza-spoke-to-him"
@@ -53,9 +63,11 @@
   {
    "added": "2026-12-06",
    "basis": "תרמה נעליים למכירה הפומבית Step Up For Gaza של Small Steps Project למען ילדי עזה (2025)",
+   "basis_en": "Donated shoes to the Small Steps Project's Step Up For Gaza auction for the children of Gaza (2025)",
    "level": 1,
    "name": "Anya Chalotra",
    "prof": "שחקנית",
+   "prof_en": "actress",
    "reg": "UK",
    "side": "P",
    "url": "https://en.royanews.tv/news/65654/Celebrities-rally-for-Gaza-children-in-auction-to-deliver-shoes"
@@ -63,9 +75,11 @@
   {
    "added": "2026-12-06",
    "basis": "הניפה דגל פלסטין בהופעה ברייקיאוויק, אחרי שבעבר הביעה תמיכה בישראל (דצמבר 2026)",
+   "basis_en": "Waved a Palestinian flag at a show in Reykjavik, after voicing support for Israel in the past (December 2026)",
    "level": 2,
    "name": "Azealia Banks",
    "prof": "ראפרית",
+   "prof_en": "rapper",
    "reg": "NA",
    "side": "P",
    "url": "https://www.newarab.com/news/azealia-banks-waves-palestine-flag-despite-past-israel-support"
@@ -73,9 +87,11 @@
   {
    "added": "2026-12-31",
    "basis": "השתתף בסרטון הקורא לצעדה למען עזה בגשר גלאטה ומכנה את הנעשה רצח עם (דצמבר 2026)",
+   "basis_en": "Appeared in a video calling people to the Gaza march on the Galata Bridge and describing events there as genocide (December 2026)",
    "level": 2,
    "name": "Bekir Develi",
    "prof": "מנחה",
+   "prof_en": "TV host",
    "reg": "ME",
    "side": "P",
    "url": "https://www.aa.com.tr/tr/gundem/unlu-isimlerden-1-ocakta-galata-koprusundeki-gazzeye-destek-yuruyusune-katilim-cagrisi/4176151"
@@ -83,9 +99,11 @@
   {
    "added": "2026-11-22",
    "basis": "פרשה מסיבוב ההופעות של אד שירן במחאה על השתקת מקלמור והופיעה בסיבוב Free Palestine בדבלין",
+   "basis_en": "Left Ed Sheeran's tour in protest at the silencing of Macklemore and played the Free Palestine tour in Dublin",
    "level": 2,
    "name": "Beoga",
    "prof": "להקה",
+   "prof_en": "band",
    "reg": "UK",
    "side": "P",
    "url": "https://www.aljazeera.com/news/2026/9/16/the-artists-who-pulled-out-of-ed-sheerans-tour-over-palestine"
@@ -93,9 +111,11 @@
   {
    "added": "2026-12-06",
    "basis": "פרסמה באינסטגרם תמונה עם שלט שלפיו עזה עוברת רצח עם וקראה להציל את ילדי עזה (דצמבר 2026)",
+   "basis_en": "Posted a photo on Instagram of a sign saying Gaza is undergoing genocide and called for saving the children of Gaza (December 2026)",
    "level": 2,
    "name": "Beren Saat",
    "prof": "שחקנית",
+   "prof_en": "actress",
    "reg": "ME",
    "side": "P",
    "url": "https://msdrnews.com/132163/%D8%A8%D9%8A%D8%B1%D9%8A%D9%86-%D8%B3%D8%A7%D8%AA-%D8%AA%D8%B1%D9%81%D8%B9-%D8%B5%D9%88%D8%AA%D9%87%D8%A7-%D9%85%D8%AC%D8%AF%D8%AF%D8%A7-%D8%BA%D8%B2%D8%A9-%D8%AA%D8%AA%D8%B9%D8%B1%D8%B6-%D9%84%D8%A5%D8%A8%D8%A7%D8%AF%D8%A9-%D8%AC%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A3%D9%86%D9%82%D8%B0%D9%88%D8%A7-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86"
@@ -103,9 +123,11 @@
   {
    "added": "2026-12-31",
    "basis": "השתתפה בסרטון הקורא לצעדה למען עזה בגשר גלאטה ומכנה את הנעשה רצח עם (דצמבר 2026)",
+   "basis_en": "Appeared in a video calling people to the Gaza march on the Galata Bridge and describing events there as genocide (December 2026)",
    "level": 2,
    "name": "Bergüzar Korel",
    "prof": "שחקנית",
+   "prof_en": "actress",
    "reg": "ME",
    "side": "P",
    "url": "https://www.aa.com.tr/tr/gundem/unlu-isimlerden-1-ocakta-galata-koprusundeki-gazzeye-destek-yuruyusune-katilim-cagrisi/4176151"
@@ -113,9 +135,11 @@
   {
    "added": "2026-12-06",
    "basis": "כתב Free Palestine and Permanent Ceasefire now ושמעולם לא תמך בכיבוש, בהתנצלות פומבית (מרץ 2024)",
+   "basis_en": "Wrote \"Free Palestine and Permanent Ceasefire now\" and that he never supported the occupation, in a public apology (March 2024)",
    "level": 2,
    "name": "Blake Ibanez",
    "prof": "גיטריסט מטאל, Power Trip",
+   "prof_en": "metal guitarist, Power Trip",
    "reg": "NA",
    "side": "P",
    "url": "https://lambgoat.com/news/41920/power-trip-guitarist-blake-ibanez-issues-apology-for-calling-someone-a-terrorist/"
@@ -123,9 +147,11 @@
   {
    "added": "2026-12-06",
    "basis": "חתם על מכתב CCFP שדוחה את האשמת ישראל ברצח עם בעזה (ספטמבר 2026)",
+   "basis_en": "Signed the CCFP letter rejecting the accusation that Israel is committing genocide in Gaza (September 2026)",
    "level": 2,
    "name": "Bob Ezrin",
    "prof": "מפיק מוזיקלי",
+   "prof_en": "music producer",
    "reg": "NA",
    "side": "I",
    "url": "https://www.creativecommunityforpeace.com/blog/2026/09/08/rejectlie/"
@@ -133,9 +159,11 @@
   {
    "added": "2026-12-06",
    "basis": "ענד סיכת Jews Against Genocide בצבעי דגל פלסטין בבכורה בברודוויי (נובמבר 2026)",
+   "basis_en": "Wore a Jews Against Genocide pin in the colors of the Palestinian flag at a Broadway premiere (November 2026)",
    "level": 2,
    "name": "Brandon Flynn",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "NA",
    "side": "P",
    "url": "https://nypost.com/2026/12/05/us-news/actors-in-broadway-holocaust-hit-here-there-are-blueberries-openly-bash-boycott-israel/"
@@ -143,9 +171,11 @@
   {
    "added": "2026-12-06",
    "basis": "הניפה דגלי פלסטין על הבמה בפסטיבל רדינג; השיר Dehumanized נכתב בעקבות האזהרות שקיבלה",
+   "basis_en": "Raised Palestinian flags on stage at Reading Festival; the song Dehumanized was written after the warnings the band received",
    "level": 2,
    "name": "Bring Me the Horizon",
    "prof": "להקת מטאלקור",
+   "prof_en": "metalcore band",
    "reg": "UK",
    "side": "P",
    "url": "https://metalinjection.net/news/oli-sykes-says-band-was-told-waving-palestinian-flags-at-reading-festival-would-likely-carry-career-ending-consequences"
@@ -153,9 +183,11 @@
   {
    "added": "2026-12-06",
    "basis": "הצהירה שאינה תומכת ברצח עם ושהיא מאמינה בפלסטין חופשית, והתנצלה על הופעה במועדון פרו-ישראלי (אוגוסט 2024)",
+   "basis_en": "Stated that it does not support genocide and believes in a free Palestine, and apologized for playing at a pro-Israel club (August 2024)",
    "level": 2,
    "name": "Cancer Bats",
    "prof": "להקת הארדקור-פאנק",
+   "prof_en": "hardcore punk band",
    "reg": "NA",
    "side": "P",
    "url": "https://www.theprp.com/2024/08/11/news/cancer-bats-issue-statement-after-receiving-backlash-for-playing-venue-with-pro-israel-views/"
@@ -163,9 +195,11 @@
   {
    "added": "2026-12-06",
    "basis": "שמה הופיע ברשימת יוזמת No Music for Genocide לחסימת הפצת מוזיקה בישראל (ספטמבר 2025)",
+   "basis_en": "Her name appeared on the list of the No Music for Genocide initiative to block music distribution in Israel (September 2025)",
    "level": 3,
    "name": "Carole King",
    "prof": "זמרת",
+   "prof_en": "singer",
    "reg": "NA",
    "side": "P",
    "url": "https://www.timesofisrael.com/upstaged-by-war-israeli-film-and-music-artists-battle-global-boycott-calls/"
@@ -173,9 +207,11 @@
   {
    "added": "2026-12-31",
    "basis": "השתתף בסרטון הקורא לצעדה למען עזה בגשר גלאטה ומכנה את הנעשה רצח עם (דצמבר 2026)",
+   "basis_en": "Appeared in a video calling people to the Gaza march on the Galata Bridge and describing events there as genocide (December 2026)",
    "level": 2,
    "name": "Celal Al",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "ME",
    "side": "P",
    "url": "https://www.aa.com.tr/tr/gundem/unlu-isimlerden-1-ocakta-galata-koprusundeki-gazzeye-destek-yuruyusune-katilim-cagrisi/4176151"
@@ -183,9 +219,11 @@
   {
    "added": "2026-12-27",
    "basis": "הודיע על שיר למען פלסטין וקרא להצטרף לצעדה למען עזה באיסטנבול (דצמבר 2026)",
+   "basis_en": "Announced a song for Palestine and urged people to join the Gaza march in Istanbul (December 2026)",
    "level": 2,
    "name": "Ceza",
    "prof": "ראפר",
+   "prof_en": "rapper",
    "reg": "ME",
    "side": "P",
    "url": "https://www.yirmidort.tv/gundem/istanbul-yeni-yila-gazze-icin-uyanacak-305101"
@@ -193,9 +231,11 @@
   {
    "added": "2026-11-22",
    "basis": "הופיע בסרטון של יוזמת Together for Palestine שקרא להפסקת אש בעזה",
+   "basis_en": "Appeared in a Together for Palestine video calling for a ceasefire in Gaza",
    "level": 1,
    "name": "Cillian Murphy",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "UK",
    "side": "P",
    "url": "https://www.aljazeera.net/arts/2026/11/12/%D9%84%D8%A5%D8%BA%D8%A7%D8%AB%D8%A9-%D8%BA%D8%B2%D8%A9-%D8%A8%D9%8A%D9%84%D9%8A-%D8%A5%D9%8A%D9%84%D9%8A%D8%B4-%D8%AA%D8%AF%D8%B9%D9%88-%D9%84%D9%84%D8%AA%D8%A8%D8%B1%D8%B9-%D9%88%D8%AD%D9%81%D9%84"
@@ -203,9 +243,11 @@
   {
    "added": "2026-12-27",
    "basis": "אמר לקונסול ישראלי ב-2015 שהוא תומך גדול של ישראל, לפי ציוץ של הקונסול",
+   "basis_en": "Told an Israeli consul in 2015 that he is a big supporter of Israel, according to a tweet by the consul",
    "level": 2,
    "name": "Clint Eastwood",
    "prof": "שחקן ובמאי",
+   "prof_en": "actor and director",
    "reg": "NA",
    "side": "I",
    "url": "https://www.algemeiner.com/2026/12/23/clint-eastwood-hollywood-legend-self-described-big-supporter-israel-dies-96/"
@@ -213,9 +255,11 @@
   {
    "added": "2026-12-06",
    "basis": "מיס ישראל 2026; פעילה בהסברה פרו-ישראלית ברשתות ומרצה בכנסים בארה\"ב ובישראל",
+   "basis_en": "Miss Israel 2026; active in pro-Israel advocacy on social media and speaks at conferences in the US and Israel",
    "level": 3,
    "name": "Danielle Yablonka",
    "prof": "מלכת יופי",
+   "prof_en": "beauty queen",
    "reg": "IL",
    "side": "I",
    "url": "https://www.jpost.com/israel-news/article-916413"
@@ -223,9 +267,11 @@
   {
    "added": "2026-12-06",
    "basis": "חתמה על מכתב CCFP שדוחה את האשמת ישראל ברצח עם בעזה (ספטמבר 2026)",
+   "basis_en": "Signed the CCFP letter rejecting the accusation that Israel is committing genocide in Gaza (September 2026)",
    "level": 2,
    "name": "Dara Horn",
    "prof": "סופרת",
+   "prof_en": "author",
    "reg": "NA",
    "side": "I",
    "url": "https://www.creativecommunityforpeace.com/blog/2026/09/08/rejectlie/"
@@ -233,9 +279,11 @@
   {
    "added": "2026-12-20",
    "basis": "חתמה על מכתב פתוח הקורא לשחרור מרואן ברגותי",
+   "basis_en": "Signed an open letter calling for the release of Marwan Barghouti",
    "level": 2,
    "name": "Delia Smith",
    "prof": "מגישת בישול",
+   "prof_en": "TV cook",
    "reg": "UK",
    "side": "P",
    "url": "https://morningstaronline.co.uk/article/global-campaign-launched-free-jailed-palestinian-leader-barghouti"
@@ -243,9 +291,11 @@
   {
    "added": "2026-12-31",
    "basis": "השתתפה בסרטון הקורא לצעדה למען עזה בגשר גלאטה ומכנה את הנעשה רצח עם (דצמבר 2026)",
+   "basis_en": "Appeared in a video calling people to the Gaza march on the Galata Bridge and describing events there as genocide (December 2026)",
    "level": 2,
    "name": "Demet Şener",
    "prof": "דוגמנית ושחקנית",
+   "prof_en": "model and actress",
    "reg": "ME",
    "side": "P",
    "url": "https://www.aa.com.tr/tr/gundem/unlu-isimlerden-1-ocakta-galata-koprusundeki-gazzeye-destek-yuruyusune-katilim-cagrisi/4176151"
@@ -253,9 +303,11 @@
   {
    "added": "2026-12-20",
    "basis": "הגן על ישראל ב-AmericaFest וכינה את טענות רצח העם בעזה \"שקר עצום\"",
+   "basis_en": "Defended Israel at AmericaFest and called the claims of genocide in Gaza a \"giant lie\"",
    "level": 2,
    "name": "Dennis Prager",
    "prof": "פרשן",
+   "prof_en": "commentator",
    "reg": "NA",
    "side": "I",
    "url": "https://minneapolisbulletin.com/dennis-prager-defends-israel-and-rejects-gaza-genocide-allegations-at-americafest/"
@@ -263,9 +315,11 @@
   {
    "added": "2026-12-27",
    "basis": "אמר שהשתתף בסרט \"פלסטין 36\" בשל המתרחש בעזה, אף שסוכנו הבריטי לא תמך בכך",
+   "basis_en": "Said he took part in the film \"Palestine 36\" because of what is happening in Gaza, although his British agent did not support it",
    "level": 2,
    "name": "Dhafer L'Abidine",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "ME",
    "side": "P",
    "url": "https://www.alwatanvoice.com/arabic/news/2026/12/16/1554269.html"
@@ -273,9 +327,11 @@
   {
    "added": "2026-11-22",
    "basis": "השתתף במופע סיבוב Free Palestine של מקלמור בפריז (אוקטובר 2026)",
+   "basis_en": "Took part in Macklemore's Free Palestine tour show in Paris (October 2026)",
    "level": 2,
    "name": "DJ Habibeats",
    "prof": "די-ג'יי",
+   "prof_en": "DJ",
    "reg": "NA",
    "side": "P",
    "url": "https://www.ibtimes.co.uk/macklemore-says-speaking-out-palestine-simply-human-after-being-dropped-ed-sheeran-tour-1829246"
@@ -283,9 +339,11 @@
   {
    "added": "2026-12-20",
    "basis": "חתם על קריאת קמפיין Free Marwan לשחרור מרואן ברגותי",
+   "basis_en": "Signed the Free Marwan campaign's call to release Marwan Barghouti",
    "level": 2,
    "name": "Don Cheadle",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "NA",
    "side": "P",
    "url": "https://www.aa.com.tr/en/world/more-than-20-marvel-universe-actors-join-campaign-for-release-of-palestinian-politician-marwan-barghouti/4037326"
@@ -293,9 +351,11 @@
   {
    "added": "2026-11-29",
    "basis": "השתתף בערב סולידריות עם ישראל ב-UCLA ושר את התקווה על הבמה (אוקטובר 2026)",
+   "basis_en": "Took part in a solidarity evening with Israel at UCLA and sang Hatikvah on stage (October 2026)",
    "level": 2,
    "name": "Dustin Hoffman",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "NA",
    "side": "I",
    "url": "https://www.timesofisrael.com/hollywood-stars-gather-at-ucla-for-celebration-of-jewish-ties-to-israel/"
@@ -303,9 +363,11 @@
   {
    "added": "2026-12-06",
    "basis": "השתתפה בחולצת צדקה Free Palestine שהכנסותיה נתרמו ל-Medical Aid for Palestinians (יולי 2025)",
+   "basis_en": "Took part in a Free Palestine charity shirt whose proceeds went to Medical Aid for Palestinians (July 2025)",
    "level": 2,
    "name": "Dying Wish",
    "prof": "להקת מטאלקור",
+   "prof_en": "metalcore band",
    "reg": "NA",
    "side": "P",
    "url": "https://www.metalsucks.net/2025/07/19/fit-for-an-autopsy-the-callous-daoboys-and-more-join-forces-for-free-palestine-charity-shirt/"
@@ -313,9 +375,11 @@
   {
    "added": "2026-12-06",
    "basis": "אמר בהופעה שהמצב בעזה קטסטרופלי, בלתי מוצדק ולא מידתי, וגינה גם את טבח 7 באוקטובר (ספטמבר 2026)",
+   "basis_en": "Said at a show that the situation in Gaza is catastrophic, unjustified and disproportionate, and also condemned the October 7 massacre (September 2026)",
    "level": 1,
    "name": "Ed Sheeran",
    "prof": "זמר",
+   "prof_en": "singer",
    "reg": "UK",
    "side": "P",
    "url": "https://www.concierto.cl/2026/09/lo-que-esta-pasando-en-gaza-la-respuesta-de-ed-sheeran-respecto-a-su-polemica-con-palestina"
@@ -323,9 +387,11 @@
   {
    "added": "2026-12-20",
    "basis": "חתמו על קריאת קמפיין Free Marwan לשחרור מרואן ברגותי",
+   "basis_en": "Signed the Free Marwan campaign's call to release Marwan Barghouti",
    "level": 2,
    "name": "Emma Corrin",
    "prof": "שחקן/ית",
+   "prof_en": "actor",
    "reg": "UK",
    "side": "P",
    "url": "https://www.aa.com.tr/en/world/more-than-20-marvel-universe-actors-join-campaign-for-release-of-palestinian-politician-marwan-barghouti/4037326"
@@ -333,9 +399,11 @@
   {
    "added": "2026-12-27",
    "basis": "חתמה ב-2012 על מכתב שקרא לתיאטרון הגלוב לבטל את הזמנת תיאטרון הבימה",
+   "basis_en": "Signed a 2012 letter urging the Globe theatre to cancel its invitation to the Habima theatre",
    "level": 3,
    "name": "Emma Thompson",
    "prof": "שחקנית",
+   "prof_en": "actress",
    "reg": "UK",
    "side": "P",
    "url": "https://www.timesofisrael.com/oscar-winner-emma-thompson-calls-for-israeli-theaters-ban-at-festival"
@@ -343,9 +411,11 @@
   {
    "added": "2026-12-27",
    "basis": "קרא להצטרף לצעדה למען עזה באיסטנבול ודיבר על \"רצח עם\" (דצמבר 2026)",
+   "basis_en": "Urged people to join the Gaza march in Istanbul and spoke of \"genocide\" (December 2026)",
    "level": 2,
    "name": "Emre Belözoğlu",
    "prof": "מאמן כדורגל",
+   "prof_en": "football manager",
    "reg": "ME",
    "side": "P",
    "url": "https://www.yozgatgazetesi.com/iha-haberleri/teknik-direktoerlerden-ve-sanatcilardan-gazze-yuerueyuesuene-destek-cagrisi-329298.html"
@@ -353,9 +423,11 @@
   {
    "added": "2026-12-31",
    "basis": "השתתף בסרטון הקורא לצעדה למען עזה בגשר גלאטה ומכנה את הנעשה רצח עם (דצמבר 2026)",
+   "basis_en": "Appeared in a video calling people to the Gaza march on the Galata Bridge and describing events there as genocide (December 2026)",
    "level": 2,
    "name": "Ertem Şener",
    "prof": "שדר ספורט",
+   "prof_en": "sports broadcaster",
    "reg": "ME",
    "side": "P",
    "url": "https://www.aa.com.tr/tr/gundem/unlu-isimlerden-1-ocakta-galata-koprusundeki-gazzeye-destek-yuruyusune-katilim-cagrisi/4176151"
@@ -363,9 +435,11 @@
   {
    "added": "2026-12-31",
    "basis": "השתתף בסרטון הקורא לצעדה למען עזה בגשר גלאטה ומכנה את הנעשה רצח עם (דצמבר 2026)",
+   "basis_en": "Appeared in a video calling people to the Gaza march on the Galata Bridge and describing events there as genocide (December 2026)",
    "level": 2,
    "name": "Feyyaz Şerifoğlu",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "ME",
    "side": "P",
    "url": "https://www.aa.com.tr/tr/gundem/unlu-isimlerden-1-ocakta-galata-koprusundeki-gazzeye-destek-yuruyusune-katilim-cagrisi/4176151"
@@ -373,9 +447,11 @@
   {
    "added": "2026-12-06",
    "basis": "הקליט עם בריאן אינו סשן התרמה ל-Together for Palestine ואמר שהפלסטינים חווים אלימות ורצח עם (דצמבר 2026)",
+   "basis_en": "Recorded a fundraising session with Brian Eno for Together for Palestine and said Palestinians are experiencing violence and genocide (December 2026)",
    "level": 2,
    "name": "Fred again..",
    "prof": "מפיק מוזיקלי",
+   "prof_en": "music producer",
    "reg": "UK",
    "side": "P",
    "url": "https://djmag.com/news/fred-again-and-brian-eno-record-live-session-together-palestine-vinyl-fundraiser"
@@ -383,9 +459,11 @@
   {
    "added": "2026-12-06",
    "basis": "הוציאה חולצה עם דגל פלסטין שהכנסותיה ליוניסף לילדי עזה, וקראה להפסקת אש",
+   "basis_en": "Released a shirt with a Palestinian flag, with proceeds to UNICEF for the children of Gaza, and called for a ceasefire",
    "level": 1,
    "name": "Gama Bomb",
    "prof": "להקת ת'ראש מטאל",
+   "prof_en": "thrash metal band",
    "reg": "UK",
    "side": "P",
    "url": "https://www.metalsucks.net/?p=439676"
@@ -393,9 +471,11 @@
   {
    "added": "2026-12-31",
    "basis": "פרש מסגל אירלנד לקראת המשחקים מול ישראל ואמר שיהיה זה שגוי להשתתף בהם (ספטמבר 2026)",
+   "basis_en": "Withdrew from the Ireland squad ahead of the matches against Israel and said it would be wrong to take part in them (September 2026)",
    "level": 3,
    "name": "Gavin Bazunu",
    "prof": "כדורגלן",
+   "prof_en": "footballer",
    "reg": "UK",
    "side": "P",
    "url": "https://www.irishtimes.com/sport/soccer/2026/09/26/it-would-be-wrong-to-participate-gavin-bazunu-on-decision-to-withdraw-from-squad-for-israel-match/"
@@ -403,9 +483,11 @@
   {
    "added": "2026-12-06",
    "basis": "חתם על מכתב Musicians for Palestine שקרא להפסקת אש, לסיוע הומניטרי ולסיום המצור (נובמבר 2023)",
+   "basis_en": "Signed the Musicians for Palestine letter calling for a ceasefire, humanitarian aid and an end to the siege (November 2023)",
    "level": 1,
    "name": "Guy Picciotto",
    "prof": "מוזיקאי פוסט-הארדקור, Fugazi",
+   "prof_en": "post-hardcore musician, Fugazi",
    "reg": "NA",
    "side": "P",
    "url": "https://www.loudersound.com/news/rage-against-the-machine-mogwai-pulp-call-for-gaza-ceasefire"
@@ -413,9 +495,11 @@
   {
    "added": "2026-12-31",
    "basis": "השתתפה בסרטון הקורא לצעדה למען עזה בגשר גלאטה ומכנה את הנעשה רצח עם (דצמבר 2026)",
+   "basis_en": "Appeared in a video calling people to the Gaza march on the Galata Bridge and describing events there as genocide (December 2026)",
    "level": 2,
    "name": "Hande Erçel",
    "prof": "שחקנית",
+   "prof_en": "actress",
    "reg": "ME",
    "side": "P",
    "url": "https://www.aa.com.tr/tr/gundem/unlu-isimlerden-1-ocakta-galata-koprusundeki-gazzeye-destek-yuruyusune-katilim-cagrisi/4176151"
@@ -423,9 +507,11 @@
   {
    "added": "2026-12-31",
    "basis": "השתתפה בסרטון הקורא לצעדה למען עזה בגשר גלאטה ומכנה את הנעשה רצח עם (דצמבר 2026)",
+   "basis_en": "Appeared in a video calling people to the Gaza march on the Galata Bridge and describing events there as genocide (December 2026)",
    "level": 2,
    "name": "Hatice Şendil",
    "prof": "שחקנית",
+   "prof_en": "actress",
    "reg": "ME",
    "side": "P",
    "url": "https://www.aa.com.tr/tr/gundem/unlu-isimlerden-1-ocakta-galata-koprusundeki-gazzeye-destek-yuruyusune-katilim-cagrisi/4176151"
@@ -433,9 +519,11 @@
   {
    "added": "2026-12-06",
    "basis": "השתתפה בחולצת צדקה Free Palestine שהכנסותיה נתרמו ל-Medical Aid for Palestinians (יולי 2025)",
+   "basis_en": "Took part in a Free Palestine charity shirt whose proceeds went to Medical Aid for Palestinians (July 2025)",
    "level": 2,
    "name": "He Is Legend",
    "prof": "להקת מטאל",
+   "prof_en": "metal band",
    "reg": "NA",
    "side": "P",
    "url": "https://www.metalsucks.net/2025/07/19/fit-for-an-autopsy-the-callous-daoboys-and-more-join-forces-for-free-palestine-charity-shirt/"
@@ -443,9 +531,11 @@
   {
    "added": "2026-12-20",
    "basis": "קראה בראיון ל-EFE \"לעצור את רצח העם\" וטענה בעבר לאפרטהייד",
+   "basis_en": "Called to \"stop the genocide\" in an interview with EFE and has previously alleged apartheid",
    "level": 2,
    "name": "Honey Thaljieh",
    "prof": "כדורגלנית לשעבר",
+   "prof_en": "former footballer",
    "reg": "ME",
    "side": "P",
    "url": "https://www.wireisrael.com/news/fifa-official-criticizes-israel-16"
@@ -453,9 +543,11 @@
   {
    "added": "2026-12-06",
    "basis": "הניף דגל פלסטין על המגרש אחרי ניצחון מצרים במונדיאל והקדיש אותו לעם הפלסטיני (יולי 2026)",
+   "basis_en": "Raised a Palestinian flag on the pitch after Egypt's World Cup win and dedicated it to the Palestinian people (July 2026)",
    "level": 2,
    "name": "Hossam Hassan",
    "prof": "מאמן כדורגל",
+   "prof_en": "football manager",
    "reg": "ME",
    "side": "P",
    "url": "https://sports.yahoo.com/articles/egypt-coach-waves-palestinian-flag-202251263.html"
@@ -463,9 +555,11 @@
   {
    "added": "2026-12-20",
    "basis": "חתם על קריאת קמפיין Free Marwan לשחרור מרואן ברגותי",
+   "basis_en": "Signed the Free Marwan campaign's call to release Marwan Barghouti",
    "level": 2,
    "name": "Hugo Weaving",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "OC",
    "side": "P",
    "url": "https://www.aa.com.tr/en/world/more-than-20-marvel-universe-actors-join-campaign-for-release-of-palestinian-politician-marwan-barghouti/4037326"
@@ -473,9 +567,11 @@
   {
    "added": "2026-12-20",
    "basis": "חתם על מכתב פתוח הקורא לשחרור מרואן ברגותי",
+   "basis_en": "Signed an open letter calling for the release of Marwan Barghouti",
    "level": 2,
    "name": "Ian McKellen",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "UK",
    "side": "P",
    "url": "https://morningstaronline.co.uk/article/global-campaign-launched-free-jailed-palestinian-leader-barghouti"
@@ -483,9 +579,11 @@
   {
    "added": "2026-12-31",
    "basis": "הניף דגל פלסטין בחגיגות ראיו וייקאנו ואמר שהרגיש שזה הדבר הנכון לעשות (מאי 2026)",
+   "basis_en": "Waved a Palestinian flag at Rayo Vallecano's celebrations and said it felt like the right thing to do (May 2026)",
    "level": 2,
    "name": "Ilias Akhomach",
    "prof": "כדורגלן",
+   "prof_en": "footballer",
    "reg": "EU",
    "side": "P",
    "url": "https://www.football-espana.net/2026/05/27/rayo-vallecano-winger-ilias-akhomach-on-palestine-flag-gesture-i-felt-it-was-the-right-thing-to-do"
@@ -493,9 +591,11 @@
   {
    "added": "2026-12-06",
    "basis": "פרשה מפסטיבל Download במחאה על קשרי נותן החסות ברקליס לישראל, בסולידריות עם פלסטין (יוני 2024)",
+   "basis_en": "Withdrew from Download Festival in protest at sponsor Barclays' ties to Israel, in solidarity with Palestine (June 2024)",
    "level": 3,
    "name": "Ithaca",
    "prof": "להקת מטאלקור",
+   "prof_en": "metalcore band",
    "reg": "UK",
    "side": "P",
    "url": "https://www.metalsucks.net/2024/06/11/ithaca-the-latest-band-to-back-out-of-download-festival-in-protest-of-sponsors-israeli-ties/"
@@ -503,9 +603,11 @@
   {
    "added": "2026-12-13",
    "basis": "אמר Free Palestine בטקס The Game Awards וקרא להחרים את Xbox במסגרת BDS (דצמבר 2026)",
+   "basis_en": "Said \"Free Palestine\" at The Game Awards and called for a boycott of Xbox as part of BDS (December 2026)",
    "level": 3,
    "name": "Jake Strasser",
    "prof": "מעצב משחקים",
+   "prof_en": "game designer",
    "reg": "OC",
    "side": "P",
    "url": "https://aftermath.site/big-walk-game-awards-free-palestine/"
@@ -513,9 +615,11 @@
   {
    "added": "2026-12-06",
    "basis": "חתמה ראשונה על מכתב לאולמות שדחו את סיבוב Free Palestine של מקלמור, שמזכיר רצח עם (נובמבר 2026)",
+   "basis_en": "First signatory of a letter to venues that turned down Macklemore's Free Palestine tour, which mentions genocide (November 2026)",
    "level": 2,
    "name": "Jane Fonda",
    "prof": "שחקנית",
+   "prof_en": "actress",
    "reg": "NA",
    "side": "P",
    "url": "https://www.thewrap.com/culture-lifestyle/culture/macklemore-free-palestine-tour-venues-blocked-jane-fonda-open-letter/"
@@ -523,9 +627,11 @@
   {
    "added": "2026-12-06",
    "basis": "אמר בפודקאסט שההיסטוריה לא תשפוט זאת בעין יפה ולעג למי שטוענים שאין זה רצח עם (דצמבר 2026)",
+   "basis_en": "Said on his podcast that history will not look kindly on this and mocked those who claim it is not genocide (December 2026)",
    "level": 2,
    "name": "Joe Rogan",
    "prof": "פודקאסטר",
+   "prof_en": "podcaster",
    "reg": "NA",
    "side": "P",
    "url": "https://www.ynetnews.com/culture/article/rjwezwlxxx"
@@ -533,9 +639,11 @@
   {
    "added": "2026-12-06",
    "basis": "לפי ישראל היום חתם על עצומות תמיכה בזכות ישראל להגן על עצמה ומתנגד לחרם התרבותי; יופיע בתל אביב",
+   "basis_en": "According to Israel Hayom, signed petitions supporting Israel's right to defend itself and opposes the cultural boycott; due to perform in Tel Aviv",
    "level": 2,
    "name": "John Malkovich",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "NA",
    "side": "I",
    "url": "https://www.israelhayom.co.il/culture/stage/article/21320633"
@@ -543,9 +651,11 @@
   {
    "added": "2026-12-27",
    "basis": "ביקור תמיכה בישראל ובחיילי צה\"ל בדצמבר 2023; התחייבה לתרום 500 אלף דולר למד\"א",
+   "basis_en": "Visited Israel and IDF soldiers in support in December 2023; pledged to donate $500,000 to Magen David Adom",
    "level": 3,
    "name": "Julia Haart",
    "prof": "מעצבת אופנה וכוכבת ריאליטי",
+   "prof_en": "fashion designer and reality TV star",
    "reg": "NA",
    "side": "I",
    "url": "https://www.wireisrael.com/news/julia-haart-mda-donation-20"
@@ -553,9 +663,11 @@
   {
    "added": "2026-12-06",
    "basis": "פרשה מהקדם-אירוויזיון הפולני בגלל עזה ואמרה שישראל לא צריכה להשתתף בתחרות (דצמבר 2026)",
+   "basis_en": "Withdrew from Poland's Eurovision selection over Gaza and said Israel should not take part in the contest (December 2026)",
    "level": 3,
    "name": "Justyna Steczkowska",
    "prof": "זמרת",
+   "prof_en": "singer",
    "reg": "EU",
    "side": "P",
    "url": "https://www.israelhayom.co.il/culture/music/article/21985446"
@@ -563,9 +675,11 @@
   {
    "added": "2026-11-29",
    "basis": "הניף דגל פלסטין ועשה מחוות הזדהות במשחק בשיקטאש מול הפועל באר שבע (נובמבר 2026)",
+   "basis_en": "Waved a Palestinian flag and made gestures of solidarity at the Besiktas match against Hapoel Be'er Sheva (November 2026)",
    "level": 2,
    "name": "Kassoum Ouattara",
    "prof": "כדורגלן",
+   "prof_en": "footballer",
    "reg": "OT",
    "side": "P",
    "url": "https://www.middleeastmonitor.com/20261128-gaza-mural-on-rubble-honors-besiktas-players-solidarity-with-palestinians/"
@@ -573,9 +687,11 @@
   {
    "added": "2026-12-06",
    "basis": "תרמה נעליים חתומות למכירה פומבית של Small Steps Project למען ילדים בעזה (דצמבר 2026)",
+   "basis_en": "Donated signed shoes to a Small Steps Project auction for children in Gaza (December 2026)",
    "level": 1,
    "name": "Kate Moss",
    "prof": "דוגמנית",
+   "prof_en": "model",
    "reg": "UK",
    "side": "P",
    "url": "https://www.newarab.com/news/kate-winslet-lewis-hamilton-donate-shoes-aid-gaza-children"
@@ -583,9 +699,11 @@
   {
    "added": "2026-12-06",
    "basis": "תרמה נעליים חתומות למכירה פומבית של Small Steps Project למען ילדים בעזה (דצמבר 2026)",
+   "basis_en": "Donated signed shoes to a Small Steps Project auction for children in Gaza (December 2026)",
    "level": 1,
    "name": "Kate Winslet",
    "prof": "שחקנית",
+   "prof_en": "actress",
    "reg": "UK",
    "side": "P",
    "url": "https://www.newarab.com/news/kate-winslet-lewis-hamilton-donate-shoes-aid-gaza-children"
@@ -593,9 +711,11 @@
   {
    "added": "2026-12-06",
    "basis": "השתתפה בקמפיין חרם תרבותי ב-2015 וחתמה ב-2025 על התחייבות להחרים מוסדות תרבות ישראליים",
+   "basis_en": "Took part in a cultural boycott campaign in 2015 and in 2025 signed a pledge to boycott Israeli cultural institutions",
    "level": 3,
    "name": "Kathleen Chalfant",
    "prof": "שחקנית",
+   "prof_en": "actress",
    "reg": "NA",
    "side": "P",
    "url": "https://nypost.com/2026/12/05/us-news/actors-in-broadway-holocaust-hit-here-there-are-blueberries-openly-bash-boycott-israel/"
@@ -603,9 +723,11 @@
   {
    "added": "2026-11-20",
    "basis": "פוסט באינסטגרם שבו כתב שישראל טבחה באלפי ילדים פלסטינים (מאי 2025)",
+   "basis_en": "Instagram post in which he wrote that Israel has slaughtered thousands of Palestinian children (May 2025)",
    "level": 2,
    "name": "Kayvan Novak",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "UK",
    "side": "P",
    "url": "https://www.newarab.com/news/british-actor-kayvan-novak-condemns-massacring-gaza-children"
@@ -613,9 +735,11 @@
   {
    "added": "2026-12-31",
    "basis": "השתתף בסרטון הקורא לצעדה למען עזה בגשר גלאטה ומכנה את הנעשה רצח עם (דצמבר 2026)",
+   "basis_en": "Appeared in a video calling people to the Gaza march on the Galata Bridge and describing events there as genocide (December 2026)",
    "level": 2,
    "name": "Kenan İmirzalıoğlu",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "ME",
    "side": "P",
    "url": "https://www.aa.com.tr/tr/gundem/unlu-isimlerden-1-ocakta-galata-koprusundeki-gazzeye-destek-yuruyusune-katilim-cagrisi/4176151"
@@ -623,9 +747,11 @@
   {
    "added": "2026-12-27",
    "basis": "ביקר ילדים מעזה בקהיר וקרא להפסקת ההתקפות ולהמשך התמיכה בעזה (דצמבר 2026)",
+   "basis_en": "Visited children from Gaza in Cairo and called for an end to the attacks and continued support for Gaza (December 2026)",
    "level": 1,
    "name": "Kerem Aktürkoğlu",
    "prof": "כדורגלן",
+   "prof_en": "footballer",
    "reg": "ME",
    "side": "P",
    "url": "https://www.trthaber.com/haber/turkiye/kerem-akturkoglu-misirda-gazzeli-cocuklarla-futbol-oynadi-967779.html"
@@ -633,9 +759,11 @@
   {
    "added": "2026-12-20",
    "basis": "חתם על קריאת קמפיין Free Marwan לשחרור מרואן ברגותי",
+   "basis_en": "Signed the Free Marwan campaign's call to release Marwan Barghouti",
    "level": 2,
    "name": "Kingsley Ben-Adir",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "UK",
    "side": "P",
    "url": "https://www.aa.com.tr/en/world/more-than-20-marvel-universe-actors-join-campaign-for-release-of-palestinian-politician-marwan-barghouti/4037326"
@@ -643,9 +771,11 @@
   {
    "added": "2026-12-06",
    "basis": "משך שיר מהקדם-אירוויזיון הפולני כדי להפנות תשומת לב לסבל האזרחים בעזה (דצמבר 2026)",
+   "basis_en": "Withdrew a song from Poland's Eurovision selection to draw attention to the suffering of civilians in Gaza (December 2026)",
    "level": 2,
    "name": "Kizo",
    "prof": "ראפר",
+   "prof_en": "rapper",
    "reg": "EU",
    "side": "P",
    "url": "https://eurovoix.com/2026/12/02/pawbeats-ft-justyna-steczkowska-kizo-withdraw-from-krajowe-preselekcje-do-eurowizji-2027/"
@@ -653,9 +783,11 @@
   {
    "added": "2026-12-20",
    "basis": "משתתפת בקונצרט התרמה לתיאטרון הלאומי הפלסטיני אל-חכוואתי בירושלים",
+   "basis_en": "Taking part in a benefit concert for the Palestinian National Theatre El-Hakawati in Jerusalem",
    "level": 1,
    "name": "Lauren Patten",
    "prof": "שחקנית",
+   "prof_en": "actress",
    "reg": "NA",
    "side": "P",
    "url": "https://en.royanews.tv/news/77328"
@@ -663,9 +795,11 @@
   {
    "added": "2026-12-06",
    "basis": "תרם נעליים למכירה הפומבית Step Up For Gaza של Small Steps Project למען ילדי עזה (2025)",
+   "basis_en": "Donated shoes to the Small Steps Project's Step Up For Gaza auction for the children of Gaza (2025)",
    "level": 1,
    "name": "Laurence Fishburne",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "NA",
    "side": "P",
    "url": "https://en.royanews.tv/news/65654/Celebrities-rally-for-Gaza-children-in-auction-to-deliver-shoes"
@@ -673,9 +807,11 @@
   {
    "added": "2026-12-06",
    "basis": "תרם נעליים חתומות למכירה פומבית של Small Steps Project למען ילדים בעזה (דצמבר 2026)",
+   "basis_en": "Donated signed shoes to a Small Steps Project auction for children in Gaza (December 2026)",
    "level": 1,
    "name": "Liam Hemsworth",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "OC",
    "side": "P",
    "url": "https://www.newarab.com/news/kate-winslet-lewis-hamilton-donate-shoes-aid-gaza-children"
@@ -683,9 +819,11 @@
   {
    "added": "2026-11-29",
    "basis": "אמרה שהיא מקללת את רצח העם בעזה, לאחר מחאת אוהדי בשיקטאש (נובמבר 2026)",
+   "basis_en": "Said she curses the genocide in Gaza, following a protest by Besiktas fans (November 2026)",
    "level": 2,
    "name": "Linet",
    "prof": "זמרת",
+   "prof_en": "singer",
    "reg": "ME",
    "side": "P",
    "url": "https://www.ynetnews.com/culture/article/rkoq9dok7x"
@@ -693,9 +831,11 @@
   {
    "added": "2026-12-06",
    "basis": "הצהיר על הבמה I'm Jewish, I'm pro-Palestine בתגובה לצעקות אנטישמיות מהקהל (אוקטובר 2026)",
+   "basis_en": "Declared on stage \"I'm Jewish, I'm pro-Palestine\" in response to antisemitic shouts from the audience (October 2026)",
    "level": 2,
    "name": "Lucas Zelnick",
    "prof": "קומיקאי",
+   "prof_en": "comedian",
    "reg": "NA",
    "side": "P",
    "url": "https://townhall.com/news/mattvespa/2026/12/03/pro-palestine-jewish-comedian-was-aghast-over-an-audience-members-outburst-n2685539"
@@ -703,9 +843,11 @@
   {
    "added": "2026-11-22",
    "basis": "פרשה מסיבוב ההופעות של אד שירן בהזדהות עם מקלמור שהורחק בשל אמירת Free Palestine (ספטמבר 2026)",
+   "basis_en": "Left Ed Sheeran's tour in solidarity with Macklemore, who was dropped for saying \"Free Palestine\" (September 2026)",
    "level": 1,
    "name": "Lukas Graham",
    "prof": "להקה",
+   "prof_en": "band",
    "reg": "EU",
    "side": "P",
    "url": "https://www.aljazeera.com/news/2026/9/16/the-artists-who-pulled-out-of-ed-sheerans-tour-over-palestine"
@@ -713,9 +855,11 @@
   {
    "added": "2026-12-20",
    "basis": "חתמה על מכתב פתוח הקורא לשחרור מרואן ברגותי",
+   "basis_en": "Signed an open letter calling for the release of Marwan Barghouti",
    "level": 2,
    "name": "Margaret Atwood",
    "prof": "סופרת",
+   "prof_en": "author",
    "reg": "NA",
    "side": "P",
    "url": "https://morningstaronline.co.uk/article/global-campaign-launched-free-jailed-palestinian-leader-barghouti"
@@ -723,9 +867,11 @@
   {
    "added": "2026-12-06",
    "basis": "קומיקאי ופעיל הסברה פרו-ישראלי; פרסם סרטון הגנה על תושבי יהודה ושומרון מול הסאטירה",
+   "basis_en": "Comedian and pro-Israel advocate; posted a video defending residents of Judea and Samaria against the satire",
    "level": 3,
    "name": "Matan Peretz",
    "prof": "קומיקאי",
+   "prof_en": "comedian",
    "reg": "IL",
    "side": "I",
    "url": "https://www.israelnationalnews.com/news/437752"
@@ -733,9 +879,11 @@
   {
    "added": "2026-12-06",
    "basis": "ביטל את הקרנת סרטו בפסטיבל קולנוע דרום בשדרות; המארגנים ייחסו זאת לסיבות פוליטיות (ספטמבר 2025)",
+   "basis_en": "Cancelled the screening of his film at the Cinema South festival in Sderot; the organizers attributed this to political reasons (September 2025)",
    "level": 3,
    "name": "Michel Gondry",
    "prof": "במאי",
+   "prof_en": "director",
    "reg": "EU",
    "side": "P",
    "url": "https://fr.timesofisrael.com/boycott-disrael-michel-gondry-retire-son-film-du-festival-cinema-south/"
@@ -743,9 +891,11 @@
   {
    "added": "2026-12-27",
    "basis": "הוציא בנובמבר 2023 את השיר \"יא פלסטיני\" לאות סולידריות עם הפלסטינים",
+   "basis_en": "Released the song \"Ya Falastini\" in November 2023 as a sign of solidarity with the Palestinians",
    "level": 2,
    "name": "Mohamed Mounir",
    "prof": "זמר",
+   "prof_en": "singer",
    "reg": "ME",
    "side": "P",
    "url": "https://www.alwatanvoice.com/arabic/news/2026/12/22/1554314.html"
@@ -753,9 +903,11 @@
   {
    "added": "2026-12-27",
    "basis": "נשא עם חבריו לטרבזונספור כרזת תמיכה בפלסטין לפני משחק (דצמבר 2026)",
+   "basis_en": "Carried a banner supporting Palestine with his Trabzonspor teammates before a match (December 2026)",
    "level": 2,
    "name": "Mohamed Salah",
    "prof": "כדורגלן",
+   "prof_en": "footballer",
    "reg": "ME",
    "side": "P",
    "url": "https://www.egyptindependent.com/mohamed-salah-trabzonspor-stars-show-support-for-palestine-during-kocaelispor-match"
@@ -763,9 +915,11 @@
   {
    "added": "2026-12-06",
    "basis": "חתם על מכתב שקרא לאולמות בארה\"ב לארח את סיבוב Free Palestine של מקלמור (נובמבר 2026)",
+   "basis_en": "Signed a letter urging US venues to host Macklemore's Free Palestine tour (November 2026)",
    "level": 2,
    "name": "MORGXN",
    "prof": "זמר",
+   "prof_en": "singer",
    "reg": "NA",
    "side": "P",
    "url": "https://music.mxdwn.com/2026/11/30/news/janelle-monae-kneecap-aurora-more-sign-open-letter-denouncing-venues-that-didnt-book-macklemores-free-palestine-tour/"
@@ -773,9 +927,11 @@
   {
    "added": "2026-12-06",
    "basis": "חתמה על מכתב CCFP שדוחה את האשמת ישראל ברצח עם בעזה (ספטמבר 2026)",
+   "basis_en": "Signed the CCFP letter rejecting the accusation that Israel is committing genocide in Gaza (September 2026)",
    "level": 2,
    "name": "Nancy Spielberg",
    "prof": "מפיקה",
+   "prof_en": "producer",
    "reg": "NA",
    "side": "I",
    "url": "https://www.creativecommunityforpeace.com/blog/2026/09/08/rejectlie/"
@@ -783,9 +939,11 @@
   {
    "added": "2026-12-27",
    "basis": "סיפרה שנענשה על תמיכתה בפלסטינים ואמרה שתמשיך לפעול למענם (דצמבר 2026)",
+   "basis_en": "Said she was punished for supporting the Palestinians and will keep working for them (December 2026)",
    "level": 2,
    "name": "Nesreen Tafesh",
    "prof": "שחקנית",
+   "prof_en": "actress",
    "reg": "ME",
    "side": "P",
    "url": "https://shaamtimes.com/2026/12/23/%D8%A8%D8%B9%D8%AF-%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%D8%A7%D8%AA-%D9%86%D8%B3%D8%B1%D9%8A%D9%86-%D8%B7%D8%A7%D9%81%D8%B4-%D9%86%D8%AC%D9%85%D8%A7%D8%AA-%D8%AF%D9%81%D8%B9%D9%86-%D8%AB%D9%85%D9%86"
@@ -793,9 +951,11 @@
   {
    "added": "2026-12-27",
    "basis": "השתתף בצעדה למען עזה בשנה שעברה והזמין את הציבור לצעדה ב-1 בינואר",
+   "basis_en": "Took part in last year's Gaza march and invited the public to the march on January 1",
    "level": 2,
    "name": "Okan Buruk",
    "prof": "מאמן כדורגל",
+   "prof_en": "football manager",
    "reg": "ME",
    "side": "P",
    "url": "https://www.yozgatgazetesi.com/iha-haberleri/teknik-direktoerlerden-ve-sanatcilardan-gazze-yuerueyuesuene-destek-cagrisi-329298.html"
@@ -803,9 +963,11 @@
   {
    "added": "2026-12-31",
    "basis": "השתתף בסרטון הקורא לצעדה למען עזה בגשר גלאטה ומכנה את הנעשה רצח עם (דצמבר 2026)",
+   "basis_en": "Appeared in a video calling people to the Gaza march on the Galata Bridge and describing events there as genocide (December 2026)",
    "level": 2,
    "name": "Orhan Gencebay",
    "prof": "זמר",
+   "prof_en": "singer",
    "reg": "ME",
    "side": "P",
    "url": "https://www.aa.com.tr/tr/gundem/unlu-isimlerden-1-ocakta-galata-koprusundeki-gazzeye-destek-yuruyusune-katilim-cagrisi/4176151"
@@ -813,9 +975,11 @@
   {
    "added": "2026-12-31",
    "basis": "השתתף בסרטון הקורא לצעדה למען עזה בגשר גלאטה ומכנה את הנעשה רצח עם (דצמבר 2026)",
+   "basis_en": "Appeared in a video calling people to the Gaza march on the Galata Bridge and describing events there as genocide (December 2026)",
    "level": 2,
    "name": "Ozan Akbaba",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "ME",
    "side": "P",
    "url": "https://www.aa.com.tr/tr/gundem/unlu-isimlerden-1-ocakta-galata-koprusundeki-gazzeye-destek-yuruyusune-katilim-cagrisi/4176151"
@@ -823,9 +987,11 @@
   {
    "added": "2026-12-20",
    "basis": "חתם על עצומה הקוראת לשחרור מרואן ברגותי",
+   "basis_en": "Signed a petition calling for the release of Marwan Barghouti",
    "level": 2,
    "name": "Paul Simon",
    "prof": "זמר",
+   "prof_en": "singer",
    "reg": "NA",
    "side": "P",
    "url": "https://www.timesofisrael.com/over-200-cultural-figures-call-for-release-of-palestinian-terror-convict-marwan-barghouti/"
@@ -833,9 +999,11 @@
   {
    "added": "2026-12-06",
    "basis": "משך שיר מהקדם-אירוויזיון הפולני כדי להפנות תשומת לב לסבל האזרחים בעזה (דצמבר 2026)",
+   "basis_en": "Withdrew a song from Poland's Eurovision selection to draw attention to the suffering of civilians in Gaza (December 2026)",
    "level": 2,
    "name": "Pawbeats",
    "prof": "מפיק מוזיקלי",
+   "prof_en": "music producer",
    "reg": "EU",
    "side": "P",
    "url": "https://eurovoix.com/2026/12/02/pawbeats-ft-justyna-steczkowska-kizo-withdraw-from-krajowe-preselekcje-do-eurowizji-2027/"
@@ -843,9 +1011,11 @@
   {
    "added": "2026-11-29",
    "basis": "נאם בוועידת BDS@20 בברצלונה, שיבח את תנועת ה-BDS וקרא לסיום האפרטהייד והכיבוש (נובמבר 2026)",
+   "basis_en": "Spoke at the BDS@20 conference in Barcelona, praised the BDS movement and called for an end to apartheid and occupation (November 2026)",
    "level": 3,
    "name": "Pep Guardiola",
    "prof": "מאמן כדורגל",
+   "prof_en": "football manager",
    "reg": "EU",
    "side": "P",
    "url": "https://www.aljazeera.com/sports/2026/11/26/pep-guardiola-calls-on-world-to-disobey-horror-over-gaza-and-praises-bds"
@@ -853,9 +1023,11 @@
   {
    "added": "2026-12-06",
    "basis": "הראשונה שפרשה מ-Download בחרם ברקליס: לא נשתתף באירוע שנותן החסות שלו מרוויח מרצח עם",
+   "basis_en": "The first to withdraw from Download over the Barclays boycott: we will not take part in an event whose sponsor profits from genocide",
    "level": 3,
    "name": "Pest Control",
    "prof": "להקת ת'ראש-הארדקור",
+   "prof_en": "hardcore thrash band",
    "reg": "UK",
    "side": "P",
    "url": "https://www.loudersound.com/news/scowl-speed-zulu-pest-control-pull-out-of-download"
@@ -863,9 +1035,11 @@
   {
    "added": "2026-12-06",
    "basis": "חתם על מכתב CCFP שדוחה את האשמת ישראל ברצח עם בעזה (ספטמבר 2026)",
+   "basis_en": "Signed the CCFP letter rejecting the accusation that Israel is committing genocide in Gaza (September 2026)",
    "level": 2,
    "name": "Peter Himmelman",
    "prof": "זמר",
+   "prof_en": "singer",
    "reg": "NA",
    "side": "I",
    "url": "https://www.creativecommunityforpeace.com/blog/2026/09/08/rejectlie/"
@@ -873,9 +1047,11 @@
   {
    "added": "2026-12-20",
    "basis": "חתם על מכתב פתוח הקורא לשחרור מרואן ברגותי",
+   "basis_en": "Signed an open letter calling for the release of Marwan Barghouti",
    "level": 2,
    "name": "Philip Pullman",
    "prof": "סופר",
+   "prof_en": "author",
    "reg": "UK",
    "side": "P",
    "url": "https://www.theguardian.com/world/2025/dec/03/leading-cultural-figures-call-for-release-jailed-palestinian-leader-marwan-barghouti"
@@ -883,9 +1059,11 @@
   {
    "added": "2026-11-22",
    "basis": "השתתפה במופע סיבוב Free Palestine של מקלמור בפריז (אוקטובר 2026)",
+   "basis_en": "Took part in Macklemore's Free Palestine tour show in Paris (October 2026)",
    "level": 2,
    "name": "Pomme",
    "prof": "זמרת",
+   "prof_en": "singer",
    "reg": "EU",
    "side": "P",
    "url": "https://www.ibtimes.co.uk/macklemore-says-speaking-out-palestine-simply-human-after-being-dropped-ed-sheeran-tour-1829246"
@@ -893,9 +1071,11 @@
   {
    "added": "2026-12-06",
    "basis": "הכריזה Free Palestine והודיעה שתגייס כסף למען הפלסטינים בסיבוב הפרידה שלה (מאי 2025)",
+   "basis_en": "Declared \"Free Palestine\" and announced it would raise money for Palestinians on its farewell tour (May 2025)",
    "level": 2,
    "name": "Refused",
    "prof": "להקת הארדקור",
+   "prof_en": "hardcore band",
    "reg": "EU",
    "side": "P",
    "url": "https://loudwire.com/refused-debate-effectiveness-festival-boycott-support-palestine/"
@@ -903,9 +1083,11 @@
   {
    "added": "2026-12-20",
    "basis": "חתם על מכתב פתוח הקורא לשחרור מרואן ברגותי",
+   "basis_en": "Signed an open letter calling for the release of Marwan Barghouti",
    "level": 2,
    "name": "Richard Eyre",
    "prof": "במאי",
+   "prof_en": "director",
    "reg": "UK",
    "side": "P",
    "url": "https://www.theguardian.com/world/2025/dec/03/leading-cultural-figures-call-for-release-jailed-palestinian-leader-marwan-barghouti"
@@ -913,9 +1095,11 @@
   {
    "added": "2026-12-20",
    "basis": "חתם על קריאת קמפיין Free Marwan לשחרור מרואן ברגותי",
+   "basis_en": "Signed the Free Marwan campaign's call to release Marwan Barghouti",
    "level": 2,
    "name": "Rob Delaney",
    "prof": "קומיקאי",
+   "prof_en": "comedian",
    "reg": "NA",
    "side": "P",
    "url": "https://www.aa.com.tr/en/world/more-than-20-marvel-universe-actors-join-campaign-for-release-of-palestinian-politician-marwan-barghouti/4037326"
@@ -923,9 +1107,11 @@
   {
    "added": "2026-12-20",
    "basis": "אמרה שהיא מגנה את \"רצח העם\" בפלסטין; הופיעה בקונצרט סולידריות לפלסטין בברצלונה",
+   "basis_en": "Said she condemns the \"genocide\" in Palestine; performed at a solidarity concert for Palestine in Barcelona",
    "level": 2,
    "name": "Rosalía",
    "prof": "זמרת",
+   "prof_en": "singer",
    "reg": "EU",
    "side": "P",
    "url": "https://en.royanews.tv/news/77425/Spanish-singer-Rosal%C3%ADa-added-to-antisemitism-database-over-Palestine-stance"
@@ -933,9 +1119,11 @@
   {
    "added": "2026-12-06",
    "basis": "פרסמה הודעה שגינתה את מעשי הזוועה של חמאס ב-7 באוקטובר וכינתה אותו ארגון טרור (אוקטובר 2023)",
+   "basis_en": "Issued a statement condemning Hamas's atrocities on October 7 and calling it a terrorist organization (October 2023)",
    "level": 1,
    "name": "Rush",
    "prof": "להקת רוק",
+   "prof_en": "rock band",
    "reg": "NA",
    "side": "I",
    "url": "https://blabbermouth.net/news/geddy-lee-explains-why-it-was-important-for-rush-to-speak-out-on-israel-hamas-war"
@@ -943,9 +1131,11 @@
   {
    "added": "2026-12-31",
    "basis": "התעטף בדגל פלסטין בחגיגות האליפות של גלאטסראיי (מאי 2026)",
+   "basis_en": "Draped himself in a Palestinian flag at Galatasaray's title celebrations (May 2026)",
    "level": 2,
    "name": "Sacha Boey",
    "prof": "כדורגלן",
+   "prof_en": "footballer",
    "reg": "EU",
    "side": "P",
    "url": "https://www.thecanary.co/global/2026/05/16/sacha-boey-raises-palestinian/"
@@ -953,9 +1143,11 @@
   {
    "added": "2026-12-06",
    "basis": "פרשה מפסטיבל Download בגלל חסות בנק ברקליס וכתבה Free Palestine (יוני 2024)",
+   "basis_en": "Withdrew from Download Festival over Barclays bank's sponsorship and wrote \"Free Palestine\" (June 2024)",
    "level": 3,
    "name": "Scowl",
    "prof": "להקת הארדקור",
+   "prof_en": "hardcore band",
    "reg": "NA",
    "side": "P",
    "url": "https://www.loudersound.com/news/scowl-speed-zulu-pest-control-pull-out-of-download"
@@ -963,9 +1155,11 @@
   {
    "added": "2026-12-13",
    "basis": "סיים את נאום הזכייה שלו בטקס The Game Awards במילים Free Palestine (דצמבר 2026)",
+   "basis_en": "Ended his acceptance speech at The Game Awards with the words \"Free Palestine\" (December 2026)",
    "level": 2,
    "name": "Sean Velasco",
    "prof": "מעצב משחקים",
+   "prof_en": "game designer",
    "reg": "NA",
    "side": "P",
    "url": "https://aftermath.site/big-walk-game-awards-free-palestine/"
@@ -973,9 +1167,11 @@
   {
    "added": "2026-12-27",
    "basis": "הוציא שיר על עזה שהכנסותיו לסיוע לפלסטינים והודיע שיצטרף לצעדה למען עזה",
+   "basis_en": "Released a song about Gaza with proceeds going to aid for Palestinians and announced he would join the Gaza march",
    "level": 2,
    "name": "Semicenk",
    "prof": "זמר",
+   "prof_en": "singer",
    "reg": "ME",
    "side": "P",
    "url": "https://www.hurriyet.com.tr/gundem/istanbulda-4uncu-yuruyus-cagrisi-gazze-icin-1-ocakta-galata-koprusune-43422299"
@@ -983,9 +1179,11 @@
   {
    "added": "2026-12-27",
    "basis": "דיבר על ילדי פלסטין במסיבת העיתונאים של הצעדה למען עזה (דצמבר 2026)",
+   "basis_en": "Spoke about the children of Palestine at the press conference for the Gaza march (December 2026)",
    "level": 2,
    "name": "Serkan Çayoğlu",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "ME",
    "side": "P",
    "url": "https://www.yozgatgazetesi.com/iha-haberleri/teknik-direktoerlerden-ve-sanatcilardan-gazze-yuerueyuesuene-destek-cagrisi-329298.html"
@@ -993,9 +1191,11 @@
   {
    "added": "2026-12-06",
    "basis": "תרמה נעליים חתומות למכירה פומבית של Small Steps Project למען ילדים בעזה (דצמבר 2026)",
+   "basis_en": "Donated signed shoes to a Small Steps Project auction for children in Gaza (December 2026)",
    "level": 1,
    "name": "Sia",
    "prof": "זמרת",
+   "prof_en": "singer",
    "reg": "OC",
    "side": "P",
    "url": "https://www.newarab.com/news/kate-winslet-lewis-hamilton-donate-shoes-aid-gaza-children"
@@ -1003,9 +1203,11 @@
   {
    "added": "2026-12-06",
    "basis": "השתתפה בחולצת צדקה Free Palestine שהכנסותיה נתרמו ל-Medical Aid for Palestinians (יולי 2025)",
+   "basis_en": "Took part in a Free Palestine charity shirt whose proceeds went to Medical Aid for Palestinians (July 2025)",
    "level": 2,
    "name": "Silent Planet",
    "prof": "להקת מטאלקור",
+   "prof_en": "metalcore band",
    "reg": "NA",
    "side": "P",
    "url": "https://www.metalsucks.net/2025/07/19/fit-for-an-autopsy-the-callous-daoboys-and-more-join-forces-for-free-palestine-charity-shirt/"
@@ -1013,9 +1215,11 @@
   {
    "added": "2026-12-06",
    "basis": "תרם נעליים חתומות למכירה פומבית של Small Steps Project למען ילדים בעזה (דצמבר 2026)",
+   "basis_en": "Donated signed shoes to a Small Steps Project auction for children in Gaza (December 2026)",
    "level": 1,
    "name": "Simon Pegg",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "UK",
    "side": "P",
    "url": "https://www.newarab.com/news/kate-winslet-lewis-hamilton-donate-shoes-aid-gaza-children"
@@ -1023,9 +1227,11 @@
   {
    "added": "2026-12-31",
    "basis": "השתתף בסרטון הקורא לצעדה למען עזה בגשר גלאטה ומכנה את הנעשה רצח עם (דצמבר 2026)",
+   "basis_en": "Appeared in a video calling people to the Gaza march on the Galata Bridge and describing events there as genocide (December 2026)",
    "level": 2,
    "name": "Sinan Albayrak",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "ME",
    "side": "P",
    "url": "https://www.aa.com.tr/tr/gundem/unlu-isimlerden-1-ocakta-galata-koprusundeki-gazzeye-destek-yuruyusune-katilim-cagrisi/4176151"
@@ -1033,9 +1239,11 @@
   {
    "added": "2026-12-31",
    "basis": "השתתפה בסרטון הקורא לצעדה למען עזה בגשר גלאטה ומכנה את הנעשה רצח עם (דצמבר 2026)",
+   "basis_en": "Appeared in a video calling people to the Gaza march on the Galata Bridge and describing events there as genocide (December 2026)",
    "level": 2,
    "name": "Sinem Kobal",
    "prof": "שחקנית",
+   "prof_en": "actress",
    "reg": "ME",
    "side": "P",
    "url": "https://www.aa.com.tr/tr/gundem/unlu-isimlerden-1-ocakta-galata-koprusundeki-gazzeye-destek-yuruyusune-katilim-cagrisi/4176151"
@@ -1043,9 +1251,11 @@
   {
    "added": "2026-12-31",
    "basis": "השתתפה בסרטון הקורא לצעדה למען עזה בגשר גלאטה ומכנה את הנעשה רצח עם (דצמבר 2026)",
+   "basis_en": "Appeared in a video calling people to the Gaza march on the Galata Bridge and describing events there as genocide (December 2026)",
    "level": 2,
    "name": "Sinem Ünsal",
    "prof": "שחקנית",
+   "prof_en": "actress",
    "reg": "ME",
    "side": "P",
    "url": "https://www.aa.com.tr/tr/gundem/unlu-isimlerden-1-ocakta-galata-koprusundeki-gazzeye-destek-yuruyusune-katilim-cagrisi/4176151"
@@ -1053,9 +1263,11 @@
   {
    "added": "2026-12-06",
    "basis": "פרשה מפסטיבל Download בגלל חסות ברקליס ומעורבות הבנק במלחמה בעזה (יוני 2024)",
+   "basis_en": "Withdrew from Download Festival over Barclays' sponsorship and the bank's involvement in the war in Gaza (June 2024)",
    "level": 3,
    "name": "Speed",
    "prof": "להקת הארדקור",
+   "prof_en": "hardcore band",
    "reg": "OC",
    "side": "P",
    "url": "https://www.loudersound.com/news/scowl-speed-zulu-pest-control-pull-out-of-download"
@@ -1063,9 +1275,11 @@
   {
    "added": "2026-12-31",
    "basis": "אמר שהניסיון למנוע מישראל נשק להגנתה מביש, ומתנגד לחרם עליה (נובמבר 2026)",
+   "basis_en": "Said the attempt to deny Israel weapons for its defense is shameful, and opposes a boycott of it (November 2026)",
    "level": 2,
    "name": "Steven Van Zandt",
    "prof": "גיטריסט ושחקן",
+   "prof_en": "guitarist and actor",
    "reg": "NA",
    "side": "I",
    "url": "https://www.timesofisrael.com/stevenvanzandt3933622-2/"
@@ -1073,9 +1287,11 @@
   {
    "added": "2026-12-06",
    "basis": "כתב שהוא תומך בישראל ללא סייג ובזכותה להגן על עצמה מול חמאס (אוקטובר 2023)",
+   "basis_en": "Wrote that he supports Israel unreservedly and its right to defend itself against Hamas (October 2023)",
    "level": 2,
    "name": "Steven Wilson",
    "prof": "מוזיקאי רוק מתקדם",
+   "prof_en": "progressive rock musician",
    "reg": "UK",
    "side": "I",
    "url": "https://blabbermouth.net/news/steven-wilson-we-are-living-through-sad-and-terrible-times"
@@ -1083,9 +1299,11 @@
   {
    "added": "2026-12-06",
    "basis": "השתתפה בחולצת צדקה Free Palestine שהכנסותיה נתרמו ל-Medical Aid for Palestinians (יולי 2025)",
+   "basis_en": "Took part in a Free Palestine charity shirt whose proceeds went to Medical Aid for Palestinians (July 2025)",
    "level": 2,
    "name": "Stray From The Path",
    "prof": "להקת הארדקור",
+   "prof_en": "hardcore band",
    "reg": "NA",
    "side": "P",
    "url": "https://www.metalsucks.net/2025/07/19/fit-for-an-autopsy-the-callous-daoboys-and-more-join-forces-for-free-palestine-charity-shirt/"
@@ -1093,9 +1311,11 @@
   {
    "added": "2026-11-22",
    "basis": "השתתף במופע סיבוב Free Palestine של מקלמור בפריז (אוקטובר 2026)",
+   "basis_en": "Took part in Macklemore's Free Palestine tour show in Paris (October 2026)",
    "level": 2,
    "name": "Tamer Nafar",
    "prof": "ראפר",
+   "prof_en": "rapper",
    "reg": "ME",
    "side": "P",
    "url": "https://www.ibtimes.co.uk/macklemore-says-speaking-out-palestine-simply-human-after-being-dropped-ed-sheeran-tour-1829246"
@@ -1103,9 +1323,11 @@
   {
    "added": "2026-12-06",
    "basis": "השתתפה בחולצת צדקה Free Palestine שהכנסותיה נתרמו ל-Medical Aid for Palestinians (יולי 2025)",
+   "basis_en": "Took part in a Free Palestine charity shirt whose proceeds went to Medical Aid for Palestinians (July 2025)",
    "level": 2,
    "name": "The Callous Daoboys",
    "prof": "להקת מטאלקור",
+   "prof_en": "metalcore band",
    "reg": "NA",
    "side": "P",
    "url": "https://www.metalsucks.net/2025/07/19/fit-for-an-autopsy-the-callous-daoboys-and-more-join-forces-for-free-palestine-charity-shirt/"
@@ -1113,9 +1335,11 @@
   {
    "added": "2026-12-06",
    "basis": "הסולן קרא Freedom for Palestine והלהקה פרשה דגל ענק בפסטיבל When We Were Young (אוקטובר 2025)",
+   "basis_en": "The singer shouted \"Freedom for Palestine\" and the band unfurled a giant flag at the When We Were Young festival (October 2025)",
    "level": 2,
    "name": "The Used",
    "prof": "להקת פוסט-הארדקור",
+   "prof_en": "post-hardcore band",
    "reg": "NA",
    "side": "P",
    "url": "https://www.aol.com/news/destroy-american-fascism-blink-182-162736823.html"
@@ -1123,9 +1347,11 @@
   {
    "added": "2026-12-31",
    "basis": "השתתף בסרטון הקורא לצעדה למען עזה בגשר גלאטה ומכנה את הנעשה רצח עם (דצמבר 2026)",
+   "basis_en": "Appeared in a video calling people to the Gaza march on the Galata Bridge and describing events there as genocide (December 2026)",
    "level": 2,
    "name": "Tolgahan Sayışman",
    "prof": "שחקן",
+   "prof_en": "actor",
    "reg": "ME",
    "side": "P",
    "url": "https://www.aa.com.tr/tr/gundem/unlu-isimlerden-1-ocakta-galata-koprusundeki-gazzeye-destek-yuruyusune-katilim-cagrisi/4176151"
@@ -1133,9 +1359,11 @@
   {
    "added": "2026-12-27",
    "basis": "הנחתה את גאלת ידידי מד\"א במיאמי והתראיינה נגד האשמות רצח עם ואפרטהייד (דצמבר 2026)",
+   "basis_en": "Hosted the Friends of Magen David Adom gala in Miami and gave an interview rejecting accusations of genocide and apartheid (December 2026)",
    "level": 3,
    "name": "Tovah Feldshuh",
    "prof": "שחקנית",
+   "prof_en": "actress",
    "reg": "NA",
    "side": "I",
    "url": "https://www.foxnews.com/entertainment/nobody-wants-this-actress-feldshuh-takes-hollywood-anti-israel-rhetoric-three-greatest-myths"
@@ -1143,9 +1371,11 @@
   {
    "added": "2026-12-27",
    "basis": "פרש מהזירה בבלפסט בחלוק בדוגמת כאפייה וקרא Free Palestine (דצמבר 2026)",
+   "basis_en": "Retired from the ring in Belfast in a keffiyeh-patterned robe and shouted \"Free Palestine\" (December 2026)",
    "level": 2,
    "name": "Tyrone McKenna",
    "prof": "מתאגרף",
+   "prof_en": "boxer",
    "reg": "UK",
    "side": "P",
    "url": "https://en.yenisafak.com/world/tyrone-mckenna-ends-boxing-career-in-keffiyeh-robe-chants-free-palestine-3727020"
@@ -1153,9 +1383,11 @@
   {
    "added": "2026-12-06",
    "basis": "הציע שירותי מאסטרינג בתמורה לתרומות לסיוע הומניטרי בעזה (אוקטובר 2023)",
+   "basis_en": "Offered mastering services in exchange for donations to humanitarian aid in Gaza (October 2023)",
    "level": 1,
    "name": "Will Putney",
    "prof": "מפיק מטאל וגיטריסט",
+   "prof_en": "metal producer and guitarist",
    "reg": "NA",
    "side": "P",
    "url": "https://www.theprp.com/2023/10/30/news/will-putney-fit-for-an-autopsy-etc-sparks-heated-discussion-with-his-plans-to-benefit-those-in-crisis-in-gaza/"
@@ -1163,9 +1395,11 @@
   {
    "added": "2026-11-22",
    "basis": "הופיע בחולצת Free Palestine בשתי הופעות באצטדיון ג'ילט (אוקטובר 2026)",
+   "basis_en": "Performed in a Free Palestine shirt at two shows at Gillette Stadium (October 2026)",
    "level": 2,
    "name": "Zach Bryan",
    "prof": "זמר קאנטרי",
+   "prof_en": "country singer",
    "reg": "NA",
    "side": "P",
    "url": "https://www.timesofisrael.com/country-star-zach-bryan-performs-in-free-palestine-shirt-at-gillette-stadium/"
@@ -1173,9 +1407,11 @@
   {
    "added": "2026-12-31",
    "basis": "הציגה סמל אבטיח על המחבט בווימבלדון לאחר שנאסר עליה לענוד סיכת פלסטין (יולי 2026)",
+   "basis_en": "Displayed a watermelon symbol on her racket at Wimbledon after being barred from wearing a Palestine pin (July 2026)",
    "level": 2,
    "name": "Zeynep Sönmez",
    "prof": "טניסאית",
+   "prof_en": "tennis player",
    "reg": "ME",
    "side": "P",
    "url": "https://www.aljazeera.com/news/2026/7/9/who-is-zeynep-sonmez-the-wimbledon-with-the-palestine-watermelon-racket"
@@ -1183,9 +1419,11 @@
   {
    "added": "2026-12-06",
    "basis": "הודיעה על החרמת פסטיבל Download במסגרת חרם ברקליס (יוני 2024)",
+   "basis_en": "Announced a boycott of Download Festival as part of the Barclays boycott (June 2024)",
    "level": 3,
    "name": "Zulu",
    "prof": "להקת הארדקור",
+   "prof_en": "hardcore band",
    "reg": "NA",
    "side": "P",
    "url": "https://www.loudersound.com/news/scowl-speed-zulu-pest-control-pull-out-of-download"
